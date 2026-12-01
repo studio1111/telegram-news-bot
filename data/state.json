@@ -1,10 +1,6 @@
 {
   "schema_version": 6,
   "seen": [
-    "51991db5d00afd60b36caeab796f25b7cc063aac5f80726b5c498ba0772d16b4",
-    "65a97b2ecdf1ee73525f22a27a01f1754e91cf05db666d1165505d417ff65297",
-    "6c9c9fe09c6cd028216556d52ab511481a2dff0c75b68fe1cf4d00ad9fb99d4a",
-    "6f469f20592593242777e108aac77e460d7d20e9a8918dc66625368e769575ee",
     "792e54d359a91055cf7a375a176e3eb5ed08c29e50f0ee0780a2c7ce8fda64bc",
     "85fcbeea514714c5263027fa74bbc2e7aaa66bda1a96e233d9e917981b7abb3a",
     "998d1582950d4931336cd3346f12892bb8930ef5bcf6130a0e59adf4d13d428c",
@@ -5000,7 +4996,11 @@
     "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
     "https://www.theverge.com/tech/1036045/ifixit-teardown-apple-homeview-smart-home-hub",
     "https://www.theverge.com/tech/1036494/shelly-neo-smart-home-water-valve-sensor-shut-off",
-    "https://www.theverge.com/tech/1036941/instagram-now-lets-you-edit-your-stories-after-you-post-them"
+    "https://www.theverge.com/tech/1036941/instagram-now-lets-you-edit-your-stories-after-you-post-them",
+    "570c857763aae71d6674fd86b2179acb9b59010cb313dce592bc6fc31f0e979c",
+    "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+    "51991db5d00afd60b36caeab796f25b7cc063aac5f80726b5c498ba0772d16b4",
+    "65a97b2ecdf1ee73525f22a27a01f1754e91cf05db666d1165505d417ff65297"
   ],
   "published_stories": [
     {
@@ -22040,7 +22040,7 @@
     },
     {
       "item_id": "d0f28b20f8df4ec759f06b74bdb46611a689dd56bf98d68354b318560214e251",
-      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
       "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
       "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new one. Has that time [&#8230;]",
       "source": "The Verge",
@@ -22062,22 +22062,6 @@
       "source": "The Verge",
       "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_BLACK_FRIDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
       "published_at": "2026-11-27T11:52:34+00:00",
-      "categories": [
-        "Black Friday",
-        "Cyber Monday",
-        "Deals",
-        "Gadgets",
-        "Verge Shopping"
-      ]
-    },
-    {
-      "item_id": "570c857763aae71d6674fd86b2179acb9b59010cb313dce592bc6fc31f0e979c",
-      "title": "The SE 3 is the Apple Watch most people should buy on Black Friday",
-      "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
-      "summary": "During Black Friday, the Apple Watch SE 3 is on sale in the 40mm / GPS configuration at Amazon, Walmart, and Target starting around $179 ($70 off), $20 less than its previous lowest price. The 44mm variant, meanwhile, is on sale at Amazon, Walmart, and Target starting at around $209 (also $70 off), also beating [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257945_Applewatch_Series_11_AKrales_0052.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "published_at": "2026-11-27T11:30:00+00:00",
       "categories": [
         "Black Friday",
         "Cyber Monday",
@@ -22258,11 +22242,11 @@
     },
     {
       "item_id": "e0c734807fec1510d0de086f04a584709e00fffde84a4460ec346530d9749d97",
-      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
       "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve seen. Below, we’ve rounded up a range of great stuff [&#8230;]",
+      "summary": "Between holiday travel, gifts, and the rising cost of almost everything, expenses can quickly add up this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the best Cyber Monday deals we’ve seen… as long as you act fast. Below, we’ve rounded up a [&#8230;]",
       "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/hoto.jpg?quality=90&strip=all&crop=0,0,100,100",
       "published_at": "2026-11-28T01:30:00+00:00",
       "categories": [
         "Black Friday",
@@ -23581,13 +23565,13 @@
       "item_id": "150b3210df884fb77f2b49e4e39ee3a52060b9d039c915e874ea6f29d5b8852f",
       "title": "Most adults would rather quit social media than comply with digital ID age checks",
       "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
-      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.",
+      "summary": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age-checking rules.",
       "source": "TechCrunch",
       "image_url": "",
       "published_at": "2026-11-30T15:57:46+00:00",
       "categories": [
         "Privacy",
-        "TC",
+        "Security",
         "age verification",
         "cybersecurity",
         "privacy"
@@ -23608,9 +23592,9 @@
     },
     {
       "item_id": "b131f2545ff2812efb536e4cfe6bcd645c36ec14f4b909e3c0f34a723b6e5807",
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
       "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
       "source": "TechCrunch",
       "image_url": "",
       "published_at": "2026-11-30T15:45:19+00:00",
@@ -23618,11 +23602,11 @@
         "AI",
         "Government & Policy",
         "China",
-        "Gigabyte",
         "malaysia",
         "nvidia",
         "Singapore",
-        "taiwan"
+        "taiwan",
+        "Gigabyte"
       ]
     },
     {
@@ -23646,9 +23630,10 @@
       "image_url": "",
       "published_at": "2026-11-30T15:30:00+00:00",
       "categories": [
-        "Media & Entertainment",
         "Apps",
-        "apple music"
+        "Media & Entertainment",
+        "apple music",
+        "apple music replay"
       ]
     },
     {
@@ -23721,7 +23706,6 @@
         "AI",
         "Media & Entertainment",
         "Apple",
-        "media",
         "siri ai"
       ]
     },
@@ -23791,7 +23775,7 @@
       "item_id": "d7be22d551584022c7ab4dd884d3742b9b99f33f2ef63808e877aca7f3c56235",
       "title": "This startup uses AI to predict building and bridge collapses from space",
       "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
       "source": "TechCrunch",
       "image_url": "",
       "published_at": "2026-11-30T14:23:06+00:00",
@@ -23799,8 +23783,7 @@
         "AI",
         "Space",
         "Startups",
-        "insurance",
-        "startup"
+        "insurance"
       ]
     },
     {
@@ -23824,13 +23807,14 @@
       "item_id": "6f0cef9babaf1f2a27d98715c7eff0cf01377c0e8fa383227fe29f42ef9c23c3",
       "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
       "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
       "source": "TechCrunch",
       "image_url": "",
       "published_at": "2026-11-30T14:11:43+00:00",
       "categories": [
         "AI",
         "Hardware",
+        "Startups",
         "Coatue Management",
         "CPU",
         "semiconductor chips",
@@ -23901,6 +23885,543 @@
       "published_at": "2026-11-30T13:15:00+00:00",
       "categories": [
         "Apple"
+      ]
+    },
+    {
+      "item_id": "5eecb09f26214bd7a4b7f6aae11cc0f1296a61d6da546684baa1c7ef09ac0d3c",
+      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+      "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-01T06:00:00+00:00",
+      "categories": [
+        "Venture",
+        "Africa"
+      ]
+    },
+    {
+      "item_id": "a847b84373d9f6c9c07a8bd6c407cc4f75d9955209816aacee617c4aea391e87",
+      "title": "The best last-minute deals to grab for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+      "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the discounts you may have missed — be sure to check out our guide to Cyber Monday 2026. Cyber Monday is drawing to a [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-01T06:00:00+00:00",
+      "categories": [
+        "Black Friday",
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "351361e65c5da8ee5205cca47e9d68e31f5939be5e94dc5531f33303f2a6a3f7",
+      "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+      "summary": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Gen 2 are on sale in select colors at multiple retailers and directly from Bose, which offers several exclusive shades. Specifically, the mint (Amazon, Best Buy), green (Amazon, Best Buy), and brown (Amazon, Best [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268702_Bose_QuietComfort_Headphones_Gen_2_review_JHIGGINS_716A9403.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-01T03:12:56+00:00",
+      "categories": [
+        "Black Friday",
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "986af2f2aa00452d1cc98f3f69b7e9837e14eaf1a6403b0fe1bfef8e0b2ddf89",
+      "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
+      "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+      "summary": "Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick up a Switch 2 with a copy of Mario Kart World for $50 off, which is a rare discount and a [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0175_f1b8d7.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-01T02:46:53+00:00",
+      "categories": [
+        "Black Friday",
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "fb0560d632236f6fcb8f1bd94f979820c684d788cb49e7f554a29c1e383d8011",
+      "title": "You could add hours to your MacBook's battery life with a browser switch",
+      "url": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+      "summary": "Apple has claimed Safari is kinder to your battery than Chrome for years now.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/you-can-add-hours-to-your-macbooks-battery-life-with-a-browser-switch/l-intro-1795627825.jpg",
+      "published_at": "2026-12-01T01:30:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "d00fadc9a44836501c0094e3ab1b44ac4ad7e5e7aa3848bdf41708d339ba7994",
+      "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+      "summary": "Cyber Monday can be a great time to get some holiday shopping done, but sifting through thousands upon thousands of discounts can take a while. Luckily for you, we’ve revisited our past holiday gift guides and rounded up the best discounts on the litany of presents we’ve recommended over the past several years. Our picks [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/LR6B6928.jpeg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-01T01:00:00+00:00",
+      "categories": [
+        "Black Friday",
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "a8b87c4725dcae74b9f0ae33e32610f4c3876599f0087903967ee0a484b9d7fa",
+      "title": "8 Useful Chrome 157 Features For Googlebook You Should Know About",
+      "url": "https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/",
+      "summary": "Google is playing catch-up, releasing some features that should've been in Googlebook OS from day one.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/8-useful-chrome-157-features-for-googlebook-you-should-know-about/l-intro-1795627315.jpg",
+      "published_at": "2026-12-01T00:30:00+00:00",
+      "categories": [
+        "Laptops",
+        "Google"
+      ]
+    },
+    {
+      "item_id": "414f62bf934e15c4faf6d5ca0e522723750e2e51b5d7afec3c1767fd10b05ec1",
+      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+      "url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+      "summary": "Looking for a compact, capable gaming controller at an excellent price? The 8BitDo Ultimate 2 Bluetooth is currently on sale for between $45 and $48 at Amazon, depending on color, and $52.49 at Best Buy, a nice discount from its usual price of $69.99. With TMR joysticks, adjustable trigger pull distances, and customizable back buttons, [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/8bitdo_ultimate_2_1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "categories": [
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Gaming",
+        "PC Gaming",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "7946cf27172453433c0b86d2f6b6b15e93b021760f9fd4dc7425264909edb645",
+      "title": "3 ways to get your phone ready for a holiday road trip",
+      "url": "https://www.engadget.com/2328190/ways-get-your-phone-ready-holiday-road-trip/",
+      "summary": "Your smartphone powers navigation, entertainment and emergency resources on the road, so make sure it's ready to travel.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/3-ways-to-get-your-phone-ready-for-a-holiday-road-trip/l-intro-1795621274.jpg",
+      "published_at": "2026-12-01T00:00:00+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "ddbdb967db8fda72667f8e87887dbef7486f778db4fa3063dc26c2d4b807401f",
+      "title": "Apple's Spotlight can do a lot more than just search for apps",
+      "url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+      "summary": "Spotlight can search the corners of your Apple devices quickly and fetch information online, all in one place.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/apples-spotlight-can-do-a-lot-more-than-just-search-for-apps/l-intro-1795616655.jpg",
+      "published_at": "2026-11-30T23:30:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "0277ccd6836765a89e7ea0708ca78b447e66f1ece8751fde28e5a4ba0a531151",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T23:27:25+00:00",
+      "categories": [
+        "Security",
+        "Allstate",
+        "outages"
+      ]
+    },
+    {
+      "item_id": "6197c902d75db9cbc8f4f4efff46ff9ae348231de60c26ce35f34e30a6a14a9b",
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
+      "summary": "I have an unhealthy love for the Asus ROG Flow Z13. I was so intrigued by the chunky “Surface Pro for gamers” tablet / laptop hybrid when I reviewed it that it’s lived rent-free in my head ever since. It’s a pricey Windows tablet built for gaming, and it uses a specialized AMD APU with [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/257597_Asus_ROG_Flow_Z13_2025_ADiBenedetto_0003.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-11-30T23:10:39+00:00",
+      "categories": [
+        "Black Friday",
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Gaming",
+        "Laptops",
+        "PC Gaming",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "d9c809fea0e3acf03d2642ea07560ce72b1b8f14dc68eaf76d1f25198c78986e",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299208/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-11-30T23:06:28+00:00",
+      "categories": [
+        "AI",
+        "Analysis",
+        "Anthropic",
+        "Report"
+      ]
+    },
+    {
+      "item_id": "a37b68e8bdaab8acc3e704ecbb0b604909568b6e18cde1c8e341ba195218fe67",
+      "title": "When are solar panels worth the investment in your home?",
+      "url": "https://www.engadget.com/2328186/when-home-solar-panels-worth-investment/",
+      "summary": "It's worth doing the math before making the switch to solar.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/when-are-solar-panels-worth-the-investment-in-your-home/l-intro-1795623892.jpg",
+      "published_at": "2026-11-30T23:00:00+00:00",
+      "categories": [
+        "Tomorrow"
+      ]
+    },
+    {
+      "item_id": "a99c4966015b2a884f8722bccea4336996d209e639e0fa4ef5d4119e09d2acf3",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T22:40:40+00:00",
+      "categories": [
+        "Apps",
+        "Gadgets",
+        "gift guide"
+      ]
+    },
+    {
+      "item_id": "9ffe458d98227a3db4b6cdedd197918f6886fb452ef082e372fa3e44c2ed3dbc",
+      "title": "These TVs are selling for less than half price this Cyber Monday, with up to $1,200 off",
+      "url": "https://www.engadget.com/2331653/cyber-monday-2026-tv-deals/",
+      "summary": "Still looking for deals? Samsung's 65-inch S84H OLED and a 50-inch Toshiba Fire TV have both dropped below half price.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/these-tvs-are-selling-for-less-than-half-price-this-cyber-monday-with-up-to-1200-off/l-intro-1796076447.jpg",
+      "published_at": "2026-11-30T22:10:30+00:00",
+      "categories": [
+        "TV & Movies"
+      ]
+    },
+    {
+      "item_id": "ee215d4e5fb1c3bb29b276ccb896afd40384a0fd7909a40cd3dde78b27c1f904",
+      "title": "Cursor has been officially Grok-ified",
+      "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+      "summary": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/cursor-has-been-officially-grok-ified/l-intro-1796076026.jpg",
+      "published_at": "2026-11-30T22:01:43+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "e8a4ad23c1247e87c76d9706ee2b98088388885ea33d4ae19da7efd0cdd36b0d",
+      "title": "A spyware app was reportedly on the App Store for six months",
+      "url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
+      "summary": "UltraMob could access an iPhone's mic, photos, videos and even WhatsApp chats.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/l-intro-1796074585.jpg",
+      "published_at": "2026-11-30T21:42:31+00:00",
+      "categories": [
+        "Apps"
+      ]
+    },
+    {
+      "item_id": "ee2b27d88832f8a33b56a4281e7e7100047faafa26ae9b42de0ff9a52512cc65",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T21:17:40+00:00",
+      "categories": [
+        "AI",
+        "sam altman",
+        "OpenAI",
+        "greg brockman",
+        "ai safety"
+      ]
+    },
+    {
+      "item_id": "b052e80dc704611737bac9ab8b57be1f5649ddc408230a39d754bc56f7a33bfd",
+      "title": "Apple Calendar users are getting two new features with iOS 27.3",
+      "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+      "summary": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/apple-calendar-users-are-getting-two-new-features-with-ios-27-3/l-intro-1795622010.jpg",
+      "published_at": "2026-11-30T21:00:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "7e78e016967c5e5b53b310e02fcff9ac74e590f63943085b812d83793ad5951e",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T20:59:55+00:00",
+      "categories": [
+        "Hardware",
+        "Jensen Huang",
+        "Megaspeed",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "8735df14a30f29ade8a39454c53038137a3fe35fab8ddb13342c18c8ce76d2d8",
+      "title": "Google is adding a new way to opt out of its AI training programs",
+      "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+      "summary": "Keep your search history without giving Google yet more data.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/l-intro-1796072158.jpg",
+      "published_at": "2026-11-30T20:57:05+00:00",
+      "categories": [
+        "Google"
+      ]
+    },
+    {
+      "item_id": "0d938fb08f0e95867abb4f5f290a36d852e0b5af109f49017accba758f2ac726",
+      "title": "Paramount+ Premium's Cyber Monday deal drops its monthly fee to $2.99 for two months",
+      "url": "https://www.engadget.com/2331475/paramount-plus-premium-cyber-monday-savings-2026/",
+      "summary": "Paramount+ is offering a steep Cyber Monday discount, but it ends today. Here's what to know before you sign up and a few codes worth trying.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/paramount-premiums-cyber-monday-deal-drops-its-monthly-fee-to-2-99-for-two-months/l-intro-1796070457.jpg",
+      "published_at": "2026-11-30T20:40:00+00:00",
+      "categories": [
+        "Streaming"
+      ]
+    },
+    {
+      "item_id": "034df5d3f9189f68bdc12679e155f9799bb0738322c5e557ac096642c5c7a51f",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T20:09:28+00:00",
+      "categories": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "item_id": "6c6b531b9b0a30c447d3a52beb9b3ed85030af0776e03a75b9414c36a45267e1",
+      "title": "Our favorite headphones are down $112 for Cyber Monday",
+      "url": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/",
+      "summary": "Cyber Monday has our favorite Sony noise-canceling headphones at a lower price than usual.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/our-favorite-headphones-are-down-112-for-cyber-monday/l-intro-1796066438.jpg",
+      "published_at": "2026-11-30T20:08:08+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "a80583120bca4cb68218e81f73dc830f7c342855d9c52c5143e36d4a1c8cba91",
+      "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
+      "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+      "summary": "The legal action revolves around the effectiveness of Comet's Browsing History Access Setting toggle.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/perplexity-hit-with-class-action-lawsuit-over-comet-browsers-privacy-lapse/l-intro-1796067175.jpg",
+      "published_at": "2026-11-30T19:33:48+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "78bcd47c604218c103e0c79e0382e488975462bbdbe420c7744413c373859632",
+      "title": "Wine gets native Apple Silicon support for all of your Windows emulation needs",
+      "url": "https://www.engadget.com/2331352/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/",
+      "summary": "This should improve performance, as it will no longer require Rosetta 2.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/wine-gets-native-apple-silicon-support-for-all-of-your-windows-emulation-needs/l-intro-1796066990.jpg",
+      "published_at": "2026-11-30T19:31:06+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "43546b609bfa216445a3cc7f2926709c817c67c7146f32b60723203337b0edff",
+      "title": "DDR6 RAM is coming, and it won't look like what's in your PC right now",
+      "url": "https://www.engadget.com/2328072/ddr6-ram-coming-wont-look-like-whats-in-your-pc/",
+      "summary": "The latest RAM technology is still a few years out, though.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/ddr6-ram-is-coming-and-it-wont-look-like-whats-in-your-pc-right-now/l-intro-1795620681.jpg",
+      "published_at": "2026-11-30T19:30:00+00:00",
+      "categories": [
+        "Computing"
+      ]
+    },
+    {
+      "item_id": "6ecf32d9cb5f91f48018d7a51e49185187804a75fd8f576557d56d2aa7c19fc7",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T19:14:57+00:00",
+      "categories": [
+        "Media & Entertainment",
+        "TC",
+        "Automattic",
+        "Exclusive",
+        "Layoffs",
+        "matt mullenweg",
+        "WordPress"
+      ]
+    },
+    {
+      "item_id": "cc2c902e09b3de26c59ba73ebebcba50db90e865ea9cf4ef5a7540b1e0b08c1d",
+      "title": "RuneScape developer tells players to change their passwords after a data breach",
+      "url": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/",
+      "summary": "Jagex temporarily took login servers offline after it detected unauthorized access to some systems.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/runescape-developer-tells-players-to-change-their-passwords-after-a-data-breach/l-intro-1796065315.jpg",
+      "published_at": "2026-11-30T19:03:23+00:00",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "item_id": "c5f3dbbf7aa297b33372c183981c219d7eba9c4650cddbe9c0881b74c5d88787",
+      "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+      "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+      "summary": "Fraimic is an E Ink display that works surprisingly well for artwork, but stick to the masterpieces.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/fraimic-review-a-compelling-ai-art-frame-that-doesnt-need-a-subscription/l-intro-1796062877.jpg",
+      "published_at": "2026-11-30T19:00:00+00:00",
+      "categories": [
+        "Home"
+      ]
+    },
+    {
+      "item_id": "9f5a5f0ffb99b0a3479ef226b1a56afa6f8e2dc0add12d760cc53498ca32d3e0",
+      "title": "Five useful features you will only find on Apple devices",
+      "url": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
+      "summary": "One of Apple's biggest strengths is how well all its products work with each other.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/five-useful-features-you-will-only-find-on-apple-devices/l-intro-1795618416.jpg",
+      "published_at": "2026-11-30T19:00:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "3c7c7e773b8108cd05c395f2a9d242bc34bff4ee0a05db2739dd22f0f6a049de",
+      "title": "iOS 27 lets you turn on two cameras on FaceTime calls – here's how",
+      "url": "https://www.engadget.com/2327928/how-to-use-two-cameras-facetime-ios-27/",
+      "summary": "Wish your face didn't disappear from a FaceTime call every time you switch over to your phone's rear camera? A new iOS 27 feature changes that.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/ios-27-lets-you-turn-on-two-cameras-on-facetime-calls-heres-how/l-intro-1795585707.jpg",
+      "published_at": "2026-11-30T18:15:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "dd1fc011e689126b2de0b47a861a9dd3a53f1c2cfdc879617d437000c61fd4aa",
+      "title": "We finally have a trailer for the mysterious Star Wars: Starfighter",
+      "url": "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
+      "summary": "Ryan Gosling plays a guy named Kade Auberon, who may or may not be a Jedi.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/l-intro-1796062119.jpg",
+      "published_at": "2026-11-30T18:09:15+00:00",
+      "categories": [
+        "TV & Movies"
+      ]
+    },
+    {
+      "item_id": "263869e82383fc336c845bcae952649d234c7e64ddfdd51b5e3c1d45dc1332d3",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T17:28:24+00:00",
+      "categories": [
+        "Security",
+        "cyberattack",
+        "cybersecurity",
+        "privacy"
+      ]
+    },
+    {
+      "item_id": "bbf53080f516e8664e1f92359750b7bc79606bc1a26c8d13566aa1d1a518a039",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "categories": [
+        "AI",
+        "chemistry",
+        "Exclusive",
+        "google gemini",
+        "molecule.one"
+      ]
+    },
+    {
+      "item_id": "e69e47e3310487f9f813a26a7d02dd2e0857f2ed97bae1440061b19d01ed77c5",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T16:44:41+00:00",
+      "categories": [
+        "AI",
+        "Privacy",
+        "Google",
+        "Google Search",
+        "privacy"
+      ]
+    },
+    {
+      "item_id": "e5489b8bfb163eb871193451b0ede4dab7442b34c0730f79d648aca259c67419",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T16:15:45+00:00",
+      "categories": [
+        "AI",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "c28ba9cb9781851f35562ba2967d1f4c7e85323ff4044ef34f1267c85945614f",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "summary": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-11-30T16:05:58+00:00",
+      "categories": [
+        "Gadgets",
+        "Hardware",
+        "Amazon",
+        "e-readers",
+        "Kindle",
+        "Kobo"
       ]
     }
   ]
