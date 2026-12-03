@@ -25107,6 +25107,656 @@
         "social media",
         "Threads"
       ]
+    },
+    {
+      "item_id": "4e3b5b2ffc0949851bc23a5a88be6efcb10abdb7e6d4cbdbf28f0d27db47f22d",
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T02:27:25+00:00",
+      "categories": [
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Report",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "416904215a223d36af14b52d317ae0c383c38ea98a99fe4e774f86d9f469195b",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T02:10:36+00:00",
+      "categories": [
+        "AI",
+        "TC",
+        "OpenAI"
+      ]
+    },
+    {
+      "item_id": "b5b617039ea4fe529d3912187d48ed32cee3ccd8df919594fea1c4b565e692a4",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T01:44:59+00:00",
+      "categories": [
+        "Startups",
+        "TC",
+        "Exclusive"
+      ]
+    },
+    {
+      "item_id": "85e2011e00e7df420efe3156a607e5b67f5de5dae6633e2a6c475f002b16039a",
+      "title": "California is suing Kalshi for, you guessed it, running 'an illegal sports gambling platform'",
+      "url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
+      "summary": "The golden state says Kalshi's prediction market is gambling by another name.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/california-is-suing-kalshi-for-you-guessed-it-running-an-illegal-sports-gambling-platform/l-intro-1796253685.jpg",
+      "published_at": "2026-12-02T23:28:42+00:00",
+      "categories": [
+        "Big Tech"
+      ]
+    },
+    {
+      "item_id": "b56c7001a39c5ec403bdf489763be170c873c33e0efa8740eedfa6bcba9bd18a",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T23:27:44+00:00",
+      "categories": [
+        "Entertainment",
+        "Gaming",
+        "News"
+      ]
+    },
+    {
+      "item_id": "f39fb619e2e36794865b43382f570d7af031fc15b779400a22c511e415da5e0e",
+      "title": "The iPhone Duo might have more hinge issues",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T23:04:30+00:00",
+      "categories": [
+        "Apple",
+        "Foldable Phones",
+        "iPhone",
+        "Mobile",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "c1eb0792eee37fbcd25868e06ed3b93278e1e17b5d4dd430b81d6ff52c99a1f5",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T22:44:41+00:00",
+      "categories": [
+        "Hardware",
+        "Apple",
+        "hardware",
+        "In Brief",
+        "iPhone Duo"
+      ]
+    },
+    {
+      "item_id": "13562c240740022e0a8c1c44a8ab9adca3cb3bb9dfea68972ace3282ab48828a",
+      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&strip=all&crop=0,0,100,74.66384180791",
+      "published_at": "2026-12-02T22:02:39+00:00",
+      "categories": [
+        "Apps",
+        "Google",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "9a9115b0514507fabb3d52b2f41de0071ed9675b61cda3fd5c3c1593dae0a88d",
+      "title": "Flock cuts over a quarter of its workforce after many cities ditch its contentious cameras",
+      "url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+      "summary": "\"The past year has been the most challenging we've faced,\" Flock's leaders told employees.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/l-intro-1796247730.jpg",
+      "published_at": "2026-12-02T21:43:33+00:00",
+      "categories": [
+        "Big Tech"
+      ]
+    },
+    {
+      "item_id": "b3b5b19f726cb16681c4a07c984f9f1356571254397a1e2628872f2636575039",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T21:42:03+00:00",
+      "categories": [
+        "Startups",
+        "TC",
+        "Jeff Dean"
+      ]
+    },
+    {
+      "item_id": "5fccb8997acb7baee71db0c3c3870872fb175776145b1469cb448197d8d47b53",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T21:41:32+00:00",
+      "categories": [
+        "Transportation",
+        "robotaxis",
+        "Waymo"
+      ]
+    },
+    {
+      "item_id": "119f0d6686e0eee8efb560749aabaffc1838ad903cea19190798bee20431b197",
+      "title": "Amazon will pay $20 million to settle California lawsuit over trash",
+      "url": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/",
+      "summary": "The company was accused of improperly disposing of hazardous and medical waste.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/l-intro-1796246862.jpg",
+      "published_at": "2026-12-02T21:29:51+00:00",
+      "categories": [
+        "Amazon"
+      ]
+    },
+    {
+      "item_id": "163ebd17b0f83ded77ae9c48977a5004afb4a4d1fc01b8c886a4efb840a01592",
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if you don’t consider yourself particularly creative. Right now, you can buy [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/268504_Cricut_Joy_2_SVasani_0003.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T21:00:00+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "e11bbdc6c400d96cec84c4bc6d3e708080d0a5e65351a6c9b4e7c11c5e3eaf69",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T20:53:33+00:00",
+      "categories": [
+        "Apps",
+        "Media & Entertainment",
+        "Spotify",
+        "spotify wrapped"
+      ]
+    },
+    {
+      "item_id": "ed18a9901e6509bc53b9b16c1751dd78e6f51234d371f46573b42f54df17ed6c",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T20:46:53+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "bernie sanders"
+      ]
+    },
+    {
+      "item_id": "e00caec9a9ff889a4f4bd634707f77172b814d8d76fb6f5ec73baea2cd057da1",
+      "title": "New York wins court order blocking Kalshi for users under 21",
+      "url": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+      "summary": "The state's attorney general is pursuing a permanent injunction against the prediction market with a lawsuit filed in July.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/new-york-wins-court-order-blocking-kalshi-for-users-under-21/l-intro-1796243856.jpg",
+      "published_at": "2026-12-02T20:38:48+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "bd8ddaeb908c5c961c7086e961ea27ce1ae723cc2b8157e190033828836047b2",
+      "title": "Flock to lay off 28% of its staff",
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T19:39:10+00:00",
+      "categories": [
+        "Privacy",
+        "Security",
+        "Layoffs",
+        "flock safety"
+      ]
+    },
+    {
+      "item_id": "ad09a0dbb37cb6ea95f5ce02d7d198413f88d0a901944c196e80040033d671a3",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T19:29:16+00:00",
+      "categories": [
+        "AI",
+        "cybersecurity",
+        "In Brief",
+        "Perplexity"
+      ]
+    },
+    {
+      "item_id": "b0643f5a2dc4ac87ff1def8372b8f192ae38eae713bf0890c4be1584ff16e19e",
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T19:10:51+00:00",
+      "categories": [
+        "Apps",
+        "Social",
+        "social media",
+        "decentralized web"
+      ]
+    },
+    {
+      "item_id": "ff3825797fe1ac4c6a8ebc5341fc52b47e6c712228864747b64dbb058098a206",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T19:08:06+00:00",
+      "categories": [
+        "Security",
+        "cybersecurity",
+        "data breach",
+        "Exclusive",
+        "telehealth",
+        "therapy"
+      ]
+    },
+    {
+      "item_id": "f2028bf87070db0b2ee907a75b3b31b5f05b2fba0c9cb8c5a1aa0a4c986f7d18",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T19:01:43+00:00",
+      "categories": [
+        "AI",
+        "Google",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "7ccf9dd1336fe56759f3a3f594b8a5f5925b55c92573f66acf1d29e5728a203a",
+      "title": "Xbox is cracking down on achievement stacking",
+      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record should mean something,\" Xbox CTO Scott Van Vliet [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_4_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T19:00:00+00:00",
+      "categories": [
+        "Entertainment",
+        "Gaming",
+        "News",
+        "Xbox"
+      ]
+    },
+    {
+      "item_id": "880bc057f62e7f9231035b6e260b37d9de6ed5d0e21073b94fac03c22d5cf20f",
+      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bose-soundlink-max-roundup.png?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T18:52:33+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "f7119c5c0c9a6d729660ad247edb3f57cfbd24120470aa77796cc6d4d821c009",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T18:35:45+00:00",
+      "categories": [
+        "Media & Entertainment",
+        "Apps",
+        "Gaming",
+        "Social",
+        "Twitch"
+      ]
+    },
+    {
+      "item_id": "4bb21b3a6114f6336c3fa05629e5d5cc9ef58bbe0e1b849b49079ca4b0cfef12",
+      "title": "Sony has integrated newfangled Walkman tech into its latest external DAC",
+      "url": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
+      "summary": "The device has a 3.5mm headphone jack and a gold-plated USB-C plug.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/l-intro-1796235920.jpg",
+      "published_at": "2026-12-02T18:26:13+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "d5165e124244f0467703bb253f8ccca600596a38fcc649c28022d890b1db72d4",
+      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T18:23:07+00:00",
+      "categories": [
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Report",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "2526ba9cc360fd00d861664512b36865d6e9a4697e4bece3f7d0875f5e48ccc6",
+      "title": "Want to do your own peptide research? There’s a data problem",
+      "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data. This is usually the first ask when it comes to evaluating any kind of health claim. [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS538_PEPTIDES.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-02T18:00:00+00:00",
+      "categories": [
+        "Column",
+        "Health",
+        "Optimizer",
+        "Science"
+      ]
+    },
+    {
+      "item_id": "b909b4ead48869ce70c8e7064e0041fc3c2023e104d31118c02c431f1bf294d1",
+      "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+      "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+      "summary": "AISI expected its test to hold \"for a lot longer.\"",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
+      "published_at": "2026-12-02T17:28:50+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "ebb0e271b208118d3217dab2561347e4c24a8149de8c48da360c00acd746ff7d",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T17:02:00+00:00",
+      "categories": [
+        "AI",
+        "ai coding",
+        "conference"
+      ]
+    },
+    {
+      "item_id": "c1ab213181c6a9fda5193a371c3a805fe36a3f794c811620e60da18cb69de255",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T17:00:02+00:00",
+      "categories": [
+        "Apps",
+        "Media & Entertainment",
+        "accessibility",
+        "Android",
+        "Google"
+      ]
+    },
+    {
+      "item_id": "58a5f351cf4e59c668abd2e0e79224d043d3c1392ad08eec9fff5497155f1485",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T16:55:23+00:00",
+      "categories": [
+        "AI",
+        "Enterprise",
+        "Government & Policy",
+        "AI chips",
+        "China",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "9f853ed24a678be0ccf1fcce659f50285bd1474f2f0ec99d251c5e5e0bd0dddb",
+      "title": "We just crossed an ominous global warming threshold",
+      "url": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
+      "summary": "The average world temperature was 2 degrees Celsius above the preindustrial era this past month.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/we-just-crossed-an-ominous-global-warming-threshold/l-intro-1796230338.jpg",
+      "published_at": "2026-12-02T16:54:28+00:00",
+      "categories": [
+        "Science"
+      ]
+    },
+    {
+      "item_id": "42fcd2728ad057e4cbf9ee0bfdb4e9a646d9e407965fccebb37bfeb4c425fe8b",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "categories": [
+        "AI",
+        "Apps",
+        "Social",
+        "Instagram"
+      ]
+    },
+    {
+      "item_id": "0b3a3ed05929fbe441f232b7f3fe23b63b2bb0264b0f602065b14453a114e46c",
+      "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+      "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+      "summary": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/l-intro-1796166701.jpg",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "categories": [
+        "AI",
+        "Meta"
+      ]
+    },
+    {
+      "item_id": "584c37cd93c5f7eb8f678410f125110036f2543841225f4babcfe728a5d462a3",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "summary": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T14:50:26+00:00",
+      "categories": [
+        "Transportation",
+        "bird",
+        "Bolt",
+        "micromobility"
+      ]
+    },
+    {
+      "item_id": "85b37e7960c86a996b0437c2a4cdbf7a28b38372453ea6270faea1b2a0cf6fd5",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T14:35:00+00:00",
+      "categories": [
+        "AI",
+        "ChatGPT",
+        "dots",
+        "OpenAI"
+      ]
+    },
+    {
+      "item_id": "bf33ed83540ac68ad4df2ec2f9c22f313609e55bf199a196f52146c7aec771d2",
+      "title": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier",
+      "url": "https://www.engadget.com/2333031/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/",
+      "summary": "Pro and Plus users can also start using the company's redesigned mobile app.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/openai-brings-its-dots-personal-agents-to-users-of-its-20-per-month-plus-tier/l-intro-1796170664.jpg",
+      "published_at": "2026-12-02T14:30:00+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "13e47fd532d5149361972fe75d6024ad9f6ad675c93fe79bfb628fd2ff0b1cdb",
+      "title": "Facebook adds Messenger support to CarPlay",
+      "url": "https://www.engadget.com/2333368/facebook-adds-messenger-support-to-carplay/",
+      "summary": "Meta just boosted your CarPlay communications options with the addition of Facebook Messenger.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/facebook-adds-messenger-support-to-carplay/l-intro-1796220485.jpg",
+      "published_at": "2026-12-02T14:13:02+00:00",
+      "categories": [
+        "Apple",
+        "Meta"
+      ]
+    },
+    {
+      "item_id": "d1c57fd0259769e7e482393eddbf3566c912621f2a1b798a629522ab5e940f3d",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "categories": [
+        "AI",
+        "Enterprise",
+        "Amazon",
+        "Anthropic",
+        "AWS",
+        "Claude"
+      ]
+    },
+    {
+      "item_id": "06218123fef88af169979e38daee6486eb057579fc7164ba81d304139caddf45",
+      "title": "The Kindle Scribe is getting gesture navigation and a task switcher",
+      "url": "https://www.engadget.com/2332993/the-kindle-scribe-is-getting-gesture-navigation-and-task-switcher/",
+      "summary": "Amazon says the E Ink tablet will also support voice-dictated notes in 2027",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/the-kindle-scribe-is-getting-gesture-navigation-and-a-task-switcher/l-intro-1796259436.jpg",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "categories": [
+        "Amazon"
+      ]
+    },
+    {
+      "item_id": "e01be1d78cb75a479e04781577386ab96e7283831d13a3985f7aae7da1a8797c",
+      "title": "2026 Subaru Trailseeker Review: Everything's better as a wagon",
+      "url": "https://www.engadget.com/2333331/2026-subaru-trailseeker-ev-review/",
+      "summary": "Subaru's EV platform gets the long-roof treatment and is better for it.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/2026-subaru-trailseeker-review-everythings-better-as-a-wagon/l-intro-1796217441.jpg",
+      "published_at": "2026-12-02T13:30:00+00:00",
+      "categories": [
+        "Reviews"
+      ]
+    },
+    {
+      "item_id": "107d5ed9df8488b734e2acafe2fc117743b4f75739e9695ad05b120f58ab53ad",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-02T13:01:50+00:00",
+      "categories": [
+        "AI",
+        "Accenture",
+        "Mukesh Ambani",
+        "reliance jio",
+        "Jio Platforms"
+      ]
+    },
+    {
+      "item_id": "ebb76266083e367622e0fc36e08c1ce2c32d22385053dbcd5eb0ee7af15aaf08",
+      "title": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes",
+      "url": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+      "summary": "Spotify Wrapped has arrived on schedule to help you reflect on the music you listened to in 2026.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/l-intro-1796204036.jpg",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "5a841f847adf7307cedfb18d571b228bd09b0eefa37e7454a9f5da43d919452f",
+      "title": "Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video",
+      "url": "https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/",
+      "summary": "Fuijfilm has finally launched the X-T6 mirrorless camera four years after the debut of its popular X-T5.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/l-intro-1796217549.jpg",
+      "published_at": "2026-12-02T12:35:43+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "135944d48bbf4d755d78752ba0b4f804cf2808f9ad95996d267bc54b7e5d83f7",
+      "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+      "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+      "summary": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/l-intro-1796208211.jpg",
+      "published_at": "2026-12-02T10:44:40+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "8bcdc6a5c8441336a8e501266580433eee4e2c11b902005ac7fd795b6d8a7d07",
+      "title": "Lego is finally letting people buy extra Smart Bricks for $30 each",
+      "url": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+      "summary": "There's also a new $40 All-in-One Activator set that's not tied to Lego's existing Star Wars and Pokemon collabs.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/l-intro-1796160963.jpg",
+      "published_at": "2026-12-02T09:00:00+00:00",
+      "categories": [
+        "News"
+      ]
     }
   ]
 }
