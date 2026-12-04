@@ -26386,6 +26386,159 @@
       "categories": [
         "AI"
       ]
+    },
+    {
+      "item_id": "9f62efc62e8344593bd9d56661fae3ec1adf74642ed967d2fc98c4cf98de6263",
+      "title": "The Kindle is finally a great gadget",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "summary": "I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have been relatively featureless rectangles. (Plus a keyboard, once upon a time.) [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T14:00:00+00:00",
+      "categories": [
+        "Amazon",
+        "Gadgets",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "3b5e85f4fdcf254e4c003b5d59958903afd0df89a93ede673eb5dfa8fb54e19e",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T13:57:34+00:00",
+      "categories": [
+        "AI",
+        "News",
+        "Security",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "f26e9ca47cc44a6003b1e4f40c5b38fc9b14c9f877eb9a84f98d0184f2293338",
+      "title": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
+      "url": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
+      "summary": "This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/samsung-odyssey-g8-6k-review-when-more-pixels-dont-make-for-a-better-gaming-monitor/l-intro-1796316678.jpg",
+      "published_at": "2026-12-04T13:30:00+00:00",
+      "categories": [
+        "Gaming"
+      ]
+    },
+    {
+      "item_id": "9bd7572944d6b1a9f3c81419e3510e18d34129dc067aeab413bbb429a4581ca8",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "categories": [
+        "TC",
+        "AI",
+        "OpenAI",
+        "ai safety"
+      ]
+    },
+    {
+      "item_id": "ddfe7184e9d4a0594474cc02b53bf20a2492174a4019a39b1624c5ea394fc20e",
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "summary": "Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival for titles coming to Valve's PC game store. \"Next Fest has always been the plan for [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "categories": [
+        "Entertainment",
+        "Gaming",
+        "PC Gaming",
+        "Report"
+      ]
+    },
+    {
+      "item_id": "59ee6095544f6da663d50c91e2353b57fc0c0689c01137aacd7e5aa6367b3fc3",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T12:00:00+00:00",
+      "categories": [
+        "AI",
+        "Report",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "eee1388bfc2fd7585f5c316304f39fe0082b1a029efff3d939b705fce6fbd4d4",
+      "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+      "url": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+      "summary": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/l-intro-1796383578.jpg",
+      "published_at": "2026-12-04T11:32:04+00:00",
+      "categories": [
+        "Social Media"
+      ]
+    },
+    {
+      "item_id": "da5d3bfedebd73e860c0332e96a9d9134de7e80b8a89d76cda028aa745b706db",
+      "title": "Googlebooks now let you remap Caps Lock",
+      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T11:02:49+00:00",
+      "categories": [
+        "Gadgets",
+        "Google",
+        "Laptops",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "036b23d4bf4c7cfaa6eb77dd5d1e3c1f8eeaaf1118fb5b47dfb1bf16620f6c06",
+      "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+      "url": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+      "summary": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/l-intro-1796380217.jpg",
+      "published_at": "2026-12-04T10:31:34+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "27f468f37dd6b914e06079d31ecd122e9e4acf066084c77a6094cfb08a6fe2b3",
+      "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "summary": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg",
+      "published_at": "2026-12-04T09:20:18+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "3c1184a4fa7e16c40b931ecc497c43474af6c6b665f10e45a5869ec231dda86b",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T08:50:43+00:00",
+      "categories": [
+        "Startups",
+        "Exclusive",
+        "Lithuania",
+        "startup hubs",
+        "Vilnius"
+      ]
     }
   ]
 }
