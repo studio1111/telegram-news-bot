@@ -25768,7 +25768,10 @@
       "published_at": "2026-12-04T00:38:56+00:00",
       "categories": [
         "Fundraising",
-        "Venture"
+        "Startups",
+        "Venture",
+        "In Brief",
+        "t.rowe price"
       ]
     },
     {
@@ -25797,7 +25800,9 @@
       "image_url": "",
       "published_at": "2026-12-04T00:14:12+00:00",
       "categories": [
-        "AI"
+        "AI",
+        "Jensen Huang",
+        "nvidia"
       ]
     },
     {
@@ -25836,14 +25841,15 @@
       "item_id": "64c3979f9099f2da16b16564c846b99d3547d4384824d6eff1d473a9b807d4f2",
       "title": "Inference startup Baseten raises $3B at $30B valuation",
       "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
       "source": "TechCrunch",
       "image_url": "",
       "published_at": "2026-12-03T23:49:46+00:00",
       "categories": [
         "Fundraising",
         "Startups",
-        "TC"
+        "TC",
+        "In Brief"
       ]
     },
     {
@@ -26405,7 +26411,7 @@
       "item_id": "3b5e85f4fdcf254e4c003b5d59958903afd0df89a93ede673eb5dfa8fb54e19e",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
       "source": "The Verge",
       "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
       "published_at": "2026-12-04T13:57:34+00:00",
@@ -26437,10 +26443,9 @@
       "image_url": "",
       "published_at": "2026-12-04T13:00:00+00:00",
       "categories": [
-        "TC",
         "AI",
-        "OpenAI",
-        "ai safety"
+        "ai safety",
+        "OpenAI"
       ]
     },
     {
@@ -26528,7 +26533,7 @@
       "item_id": "3c1184a4fa7e16c40b931ecc497c43474af6c6b665f10e45a5869ec231dda86b",
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
       "source": "TechCrunch",
       "image_url": "",
       "published_at": "2026-12-04T08:50:43+00:00",
@@ -26538,6 +26543,238 @@
         "Lithuania",
         "startup hubs",
         "Vilnius"
+      ]
+    },
+    {
+      "item_id": "69646ffad776d8674002aa2af90565f9db7c032bce69d81ce50f754929c2deeb",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T21:42:36+00:00",
+      "categories": [
+        "NASA",
+        "News",
+        "Science",
+        "Space"
+      ]
+    },
+    {
+      "item_id": "e9aed6391cfa6fc0831a6aa9b95928dd74d49a331c7ab4583280966f24e45c04",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "ce3ba705515159b2e6e94b505e1ac2743197836e977639c62c51d0c13221af19",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T20:51:06+00:00",
+      "categories": [
+        "Government & Policy",
+        "Startups",
+        "Venture",
+        "tiger global"
+      ]
+    },
+    {
+      "item_id": "922e1116d740b33d293a601ceeaee8e76506a8416d172640cd894de9a4b161a1",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T18:52:15+00:00",
+      "categories": [
+        "AI",
+        "nvidia",
+        "Jensen Huang"
+      ]
+    },
+    {
+      "item_id": "5e0bbb1a19726c691d2e22a5c9458d3b178dd059239815ee267744263b9af644",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T18:45:03+00:00",
+      "categories": [
+        "AI",
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "52c936b6e8bb44901846b586998b0eb025cb14c41774937f3cfae5f5cbfd5f35",
+      "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
+      "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
+      "summary": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/l-intro-1796408917.jpg",
+      "published_at": "2026-12-04T18:31:49+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "22d93e7cb699811b9fd632a337cc0d69535e6addfb1341608c675f9946c87482",
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T17:53:03+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "586940266e83e549bf3a08cf6171e25bab88b785a876cc57cc4e77983e981e06",
+      "title": "US teens, and only teens, can now opt out of the Instagram algorithm",
+      "url": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+      "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796403829.jpg",
+      "published_at": "2026-12-04T17:04:48+00:00",
+      "categories": [
+        "Social Media"
+      ]
+    },
+    {
+      "item_id": "7de139dfacb54e186877b6a6f301ecda3e4e674936308ff89a0fd457fe163e36",
+      "title": "NYC bans the fastest class of e-bikes",
+      "url": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
+      "summary": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/nyc-bans-the-fastest-class-of-e-bikes/l-intro-1796402461.jpg",
+      "published_at": "2026-12-04T16:41:51+00:00",
+      "categories": [
+        "EVs and Transportation"
+      ]
+    },
+    {
+      "item_id": "215b74cb721df08827248025df252985994f734cf4059c8abb859c3bc97af856",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app. The Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T16:00:12+00:00",
+      "categories": [
+        "Apps",
+        "Audio",
+        "Gadgets",
+        "News",
+        "Sonos",
+        "Speakers",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "4081d62542c391ed309b8b69b47aa93df6db6fa8fdacd4f6291f5a8213d35b38",
+      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+      "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "categories": [
+        "Entertainment",
+        "Film",
+        "Movie Review",
+        "Netflix",
+        "Streaming"
+      ]
+    },
+    {
+      "item_id": "205cd4d019948d1d8a0153715b6f92a8a157b113102797578127f47dd8a78a8e",
+      "title": "Jensen Huang’s testimony does not compute",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T15:03:43+00:00",
+      "categories": [
+        "Nvidia",
+        "Podcasts",
+        "Policy",
+        "Politics",
+        "Tech",
+        "Vergecast"
+      ]
+    },
+    {
+      "item_id": "bb78aa4abca4e3cbb8af38dfe6785f9d0389dada36eadd14f357f64921a008f5",
+      "title": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+      "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+      "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/googlepixelwatch5vergedeals.png?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T15:01:58+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "804fdf9b654c1a401abd8292c2c3a0dfef5a65c71347ccaf3f9391f1a115b293",
+      "title": "Boox Picco just might be the no-frills tiny ereader of my dreams",
+      "url": "https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/",
+      "summary": "The Boox Picco is an ereader you really can take anywhere.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/l-intro-1796301914.jpg",
+      "published_at": "2026-12-04T14:30:00+00:00",
+      "categories": [
+        "Tablets"
+      ]
+    },
+    {
+      "item_id": "eceb74eb7a9c79ae3b7f5945bb2e12a842bbae96d4f65b78b8cf1f18f664a318",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T14:29:53+00:00",
+      "categories": [
+        "Apps",
+        "Amazon",
+        "Exclusive",
+        "goodreads",
+        "Layoffs"
+      ]
+    },
+    {
+      "item_id": "e0c3a9a584cf39f575af005c7ac2b157e7e47a93abad45c9deb7f3e5ff80551e",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T14:14:01+00:00",
+      "categories": [
+        "Climate",
+        "Government & Policy",
+        "data centers",
+        "geothermal",
+        "permitting",
+        "renewables"
       ]
     }
   ]
