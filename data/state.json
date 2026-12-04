@@ -25757,6 +25757,635 @@
       "categories": [
         "News"
       ]
+    },
+    {
+      "item_id": "02290e5114ce46003d3cf26bb522f0b431a23b55809879daf07de3075399e477",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T00:38:56+00:00",
+      "categories": [
+        "Fundraising",
+        "Venture"
+      ]
+    },
+    {
+      "item_id": "50db5aa8be5e972ff1fa0a12345c156a62d3b44204c56fa12422eb3493f2184b",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T00:35:52+00:00",
+      "categories": [
+        "AI",
+        "Enterprise",
+        "Government & Policy",
+        "AI chips",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "ae451960ff7af25561fd1c77836a6d0d8c4ca25336abcb63b61d5731a9770d99",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T00:14:12+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "2ae36e71e7c09f3264cee7d7883ba3c1a274c89c6b7e6b00c0923729ce1d3311",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T00:06:25+00:00",
+      "categories": [
+        "Autonomous Cars",
+        "Business",
+        "Electric Cars",
+        "Elon Musk",
+        "News",
+        "Robot",
+        "Tech",
+        "Tesla",
+        "Transportation"
+      ]
+    },
+    {
+      "item_id": "3d0dfc791988fce09d2c1ff99c4ccc24faa5700dc321f9df5554c57d6699fb98",
+      "title": "Sony will now let you pre-order a refurbished PlayStation 5",
+      "url": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/",
+      "summary": "Any version of the six-year-old console is all but impossible to find in stores right now.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/sony-now-requires-you-to-pre-order-a-refurbished-playstation-5/l-intro-1796341558.jpg",
+      "published_at": "2026-12-03T23:54:54+00:00",
+      "categories": [
+        "PlayStation"
+      ]
+    },
+    {
+      "item_id": "64c3979f9099f2da16b16564c846b99d3547d4384824d6eff1d473a9b807d4f2",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T23:49:46+00:00",
+      "categories": [
+        "Fundraising",
+        "Startups",
+        "TC"
+      ]
+    },
+    {
+      "item_id": "13a6c4310fcc16a05e1c409e7e36bb8d24b8ad5998fee9ade4ce42acba872758",
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T23:15:00+00:00",
+      "categories": [
+        "AI",
+        "Analysis",
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Report",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "dad315a1c57d9cb8687a575a62f8c41879393371a6f0d7a46d2413251866e8b6",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T22:59:14+00:00",
+      "categories": [
+        "AI",
+        "Security",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "8222756f0c1b7f78f448a1d005cf0058e6e6ef1dd53972ee6381d4857f4e0520",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T22:46:02+00:00",
+      "categories": [
+        "Government & Policy",
+        "Donald Trump",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "2e62d1ce2bd359be9e1120471685c4eef600ebc283aac66d0954cc1e1c4b2df0",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "categories": [
+        "AI",
+        "Startups",
+        "emergent",
+        "Google",
+        "Google Ads",
+        "Replit",
+        "vibe coding"
+      ]
+    },
+    {
+      "item_id": "958a9369f3a09c3942588c757b918bcd2b35991553cab1ed53acd57183b11443",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T22:10:01+00:00",
+      "categories": [
+        "Security",
+        "Banking",
+        "cybersecurity",
+        "data breach",
+        "Exclusive",
+        "social security numbers",
+        "tracking"
+      ]
+    },
+    {
+      "item_id": "3df58efac6216b7f06be01011f9379aac75e4d4558a12ccaee827e2e873a9b96",
+      "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+      "url": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
+      "summary": "If only the real ones were this easy to make.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/dune-3-is-getting-its-own-imax-projector-shaped-popcorn-bucket/l-intro-1796334430.jpg",
+      "published_at": "2026-12-03T21:58:26+00:00",
+      "categories": [
+        "TV & Movies"
+      ]
+    },
+    {
+      "item_id": "6e9d08f7728ade71195622550d7c7d055be104d139826553d37bb20619f53938",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T21:58:21+00:00",
+      "categories": [
+        "Transportation",
+        "SpaceX",
+        "Tesla"
+      ]
+    },
+    {
+      "item_id": "5e3c015298ec904aab920e73afac75c6abe3e14501700f24efb32396c9938f1c",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T21:47:18+00:00",
+      "categories": [
+        "News",
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "9b61d3f49ed8921604b7a992420e107d073de57efd7ac03d878c5ad15888594b",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T21:43:28+00:00",
+      "categories": [
+        "Fundraising",
+        "Startups",
+        "cognition",
+        "In Brief"
+      ]
+    },
+    {
+      "item_id": "506ac371fb85d3308ad7d77347a3f08260aada80eb93b7ca308ca1019982c6f5",
+      "title": "Congress to Jensen: Seriously?",
+      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T21:36:56+00:00",
+      "categories": [
+        "Nvidia",
+        "Policy",
+        "Politics",
+        "Report",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "73c37629e77ea843cbcafacfd025ea8c8e829485f3ea0d816117fc86cba59220",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for the Business [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T21:33:10+00:00",
+      "categories": [
+        "Creators",
+        "Entertainment",
+        "Gaming",
+        "News",
+        "Tech",
+        "Twitch"
+      ]
+    },
+    {
+      "item_id": "edcccc869096b3186eae9c2c2689df2db9fff3997edad178f954f335605d1a5e",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24202196/226408_Google_Nest_Wifi_Pro_JTuohy_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T21:28:07+00:00",
+      "categories": [
+        "Black Friday",
+        "Cyber Monday",
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "4bad38f76f761a21fd26c001bdfd55fa83136397f32eed72fdcdca1e45b1827e",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T20:22:46+00:00",
+      "categories": [
+        "AI",
+        "Energy",
+        "Environment",
+        "OpenAI",
+        "Policy",
+        "Science"
+      ]
+    },
+    {
+      "item_id": "c1a55a949d9189bfb39d4d26e309729cfd45cd3f72b144a36359407e6549673a",
+      "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
+      "url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+      "summary": "\"I made statements that were truthful.\"",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/l-intro-1796329232.jpg",
+      "published_at": "2026-12-03T20:22:20+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "eca7849b2891ee97a334dd84070c278fd0ff6861a04af731b69cae50fddac512",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-03T20:13:23+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Gaming",
+        "PlayStation",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "7b0482b23e925a3cd6772fcef89359a727571d2b9d2f65124360d118b7c41395",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T19:59:55+00:00",
+      "categories": [
+        "AI",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "f98c3cbbef2012ecaf2fe9d73232ba2c0530f6997c9c87f538155b963a44e556",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "65e7b549ece95d79a9bdb5af0993803750ac74cd446bff6b291639a1d7249732",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T19:10:41+00:00",
+      "categories": [
+        "Apps",
+        "Media & Entertainment",
+        "In Brief",
+        "YouTube TV"
+      ]
+    },
+    {
+      "item_id": "19f253c42c7730e6e809271db9011097aea216d5641596d6b18b2a0c1872124b",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T19:02:41+00:00",
+      "categories": [
+        "Transportation",
+        "cybercab",
+        "In Brief",
+        "Tesla"
+      ]
+    },
+    {
+      "item_id": "c5d9f87930644c816481ee4931c70acdd8428d841fbdc30333cf2180544e6bae",
+      "title": "Meta won't rule out a phone-like device for Muse AI",
+      "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+      "summary": "The company increasingly sees Muse as the center of a constellation of devices.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/meta-wont-rule-out-a-phone-like-device-for-muse-ai/l-intro-1796323002.jpg",
+      "published_at": "2026-12-03T18:40:11+00:00",
+      "categories": [
+        "Meta"
+      ]
+    },
+    {
+      "item_id": "24d597787725d62e79d82fd521455275e2cfd501e3c48fa2f5f7fc52785acbfe",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "categories": [
+        "Apps",
+        "Google",
+        "google labs",
+        "vibe coding"
+      ]
+    },
+    {
+      "item_id": "5544294e638dc24f24b2ccf8b227ec45c59eaef96e312f2bdd4f534c5093a4fe",
+      "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+      "url": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
+      "summary": "The price of the standard plan last went up in December 2024.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/l-intro-1796320269.jpg",
+      "published_at": "2026-12-03T17:53:29+00:00",
+      "categories": [
+        "TV & Movies",
+        "Streaming"
+      ]
+    },
+    {
+      "item_id": "806bdc2fbd680977d2d376e5c5c04bf75b872f4ec0c09ca25ed3a07a8b05a31f",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T17:40:44+00:00",
+      "categories": [
+        "Apps",
+        "Media & Entertainment",
+        "Social",
+        "Spotify",
+        "spotify wrapped"
+      ]
+    },
+    {
+      "item_id": "f4cfc3f045847f34e4ec6db39429488faa2c972dd1f135b2c1c5e2f7b04a3f17",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T17:36:34+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "578fcfb7b828adb01d6476f275593cc575e5e138d4e325d6642598c76f86b252",
+      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+      "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T17:25:40+00:00",
+      "categories": [
+        "Gaming",
+        "Apps",
+        "Backbone",
+        "playstation",
+        "Sony"
+      ]
+    },
+    {
+      "item_id": "7d02d800797c24e271d07969910f7d7894860085c92dfcbd87ea55b92d58233e",
+      "title": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
+      "url": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
+      "summary": "The trove of data includes more than 400TB of new information about our galaxy and its surroundings.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/l-intro-1796316498.jpg",
+      "published_at": "2026-12-03T16:49:16+00:00",
+      "categories": [
+        "Space"
+      ]
+    },
+    {
+      "item_id": "8eb541d72d7da440b056470248eb6a28db0ecd3756f3dafd0b747c330622e0a0",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T16:40:08+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "AI chips",
+        "In Brief",
+        "Jensen Huang",
+        "Megaspeed",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "1a80421cf124070b9952d34dc45736f8b78f4a245949d0e94bcb18c296229ad2",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T16:27:49+00:00",
+      "categories": [
+        "AI",
+        "Security",
+        "Startups",
+        "Aikido",
+        "PSG"
+      ]
+    },
+    {
+      "item_id": "ed1c2788d28cfa8511e955e025342035184ba05a2968b854b68b9d078c96fdc4",
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-03T15:48:02+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "AI chips",
+        "China",
+        "elizabeth warren",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "c8800cbcd58d032f3998f99bf154fa11a38bafc924f37c435cb4cb5f4b236671",
+      "title": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
+      "url": "https://www.engadget.com/2334218/snap-specs-review/",
+      "summary": "Hand tracking fails are incredibly frustrating on a product that costs over $2,000.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/snap-specs-review-standalone-ar-glasses-are-neat-all-the-bugs-are-not/l-intro-1796245294.jpg",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "categories": [
+        "Reviews"
+      ]
+    },
+    {
+      "item_id": "644e1d04c099cc35fbea6cf7ceb072316618ba0ea5fa35d465a01520f7fc9007",
+      "title": "Motorola Signature 27 review: Technical superiority",
+      "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/",
+      "summary": "Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/motorola-signature-27-review-technical-superiority/l-intro-1796265274.jpg",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "870249dd2dac791383a7c06cf926b71dcb79c68e85fe0c0b3b7a11191a38fdd9",
+      "title": "Plaud One review: AI earbuds (almost) done right",
+      "url": "https://www.engadget.com/2331559/plaud-one-review/",
+      "summary": "Finally, an AI wearable that makes sense.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/l-intro-1796073368.jpg",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "categories": [
+        "Headphones",
+        "Wearables"
+      ]
+    },
+    {
+      "item_id": "53add03f26404c9878ef15669c0e028caa1f036121e86b7a39c81bef4c5e1c84",
+      "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+      "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+      "summary": "After going into bankruptcy, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/character-ai-has-reached-a-deal-to-sell-whats-left-of-its-brand-and-business/l-intro-1796300983.jpg",
+      "published_at": "2026-12-03T12:31:32+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "94bd93c830b74ca4db7985100789f3a8a71dd37f86c8ddfe5ab4f470d3a0fc0e",
+      "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+      "url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+      "summary": "NVIDIA lawyer's revelations will make Jensen Huang's televised testimony today extra spicy.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/l-intro-1796297746.jpg",
+      "published_at": "2026-12-03T11:37:02+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "98262ec9df403d5351189351632e352eda9e77fbec62fffa82b8722a5b06407b",
+      "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+      "url": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+      "summary": "Huang has already been speaking publicly at NVIDIA's GTC event in Washington, DC this week.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/jensen-huang-testimony-live-updates-from-the-nvidia-ceos-senate-hearing/l-intro-1796330574.jpg",
+      "published_at": "2026-12-03T11:00:00+00:00",
+      "categories": [
+        "News",
+        "Big Tech"
+      ]
+    },
+    {
+      "item_id": "1c245772a72eab536568d18b365c447a799f0b65c52671f268b2b1c17bc7d9cf",
+      "title": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
+      "url": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+      "summary": "Nikon has unveiled the Z70, its new flagship APS-C mirrorless camera with a 41-megapixel sensor.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/l-intro-1796292856.jpg",
+      "published_at": "2026-12-03T10:15:29+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "f701ece67d15ab33235badc133448a2ffd49d9f68770d00ac8fd019840a7e086",
+      "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+      "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+      "summary": "Tech companies and US security agencies are sounding a warning about vulnerabilities in current encryption standards.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796287576.jpg",
+      "published_at": "2026-12-03T08:32:47+00:00",
+      "categories": [
+        "AI"
+      ]
     }
   ]
 }
