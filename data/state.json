@@ -26645,11 +26645,11 @@
     },
     {
       "item_id": "586940266e83e549bf3a08cf6171e25bab88b785a876cc57cc4e77983e981e06",
-      "title": "US teens, and only teens, can now opt out of the Instagram algorithm",
+      "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
       "url": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
       "summary": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
       "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796403829.jpg",
+      "image_url": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796428616.jpg",
       "published_at": "2026-12-04T17:04:48+00:00",
       "categories": [
         "Social Media"
@@ -26775,6 +26775,135 @@
         "geothermal",
         "permitting",
         "renewables"
+      ]
+    },
+    {
+      "item_id": "4b214c913f300732cea1af1a2c3c1f4d62636783447992a9f51e456b4c03f4a4",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T01:29:08+00:00",
+      "categories": [
+        "AI",
+        "TC",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "a2d760632b5641bdcd0982a83a40505f5201c6927124781ea9a2389cc325cee3",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "categories": [
+        "TC",
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "item_id": "ee6de35ff0bde4cdeee1a09fc7ed68f450ed536684af1e434e48c96694621050",
+      "title": "YouTube is cutting off AI music from subscription revenue",
+      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+      "summary": "YouTube isn't banning AI music, but it is taking a step down that path.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg",
+      "published_at": "2026-12-04T23:38:51+00:00",
+      "categories": [
+        "AI",
+        "Google"
+      ]
+    },
+    {
+      "item_id": "7299c9503f91acf8a34c97a8f88a618c089ebb88aa41083746fe01510a6946fc",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T23:32:35+00:00",
+      "categories": [
+        "News",
+        "Smart Home",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "0a5b085c63de7f47dbbcc49f2363de4b154f88561e216b887b860c74c9834749",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T22:57:28+00:00",
+      "categories": [
+        "Chips",
+        "Gadgets",
+        "News",
+        "Policy",
+        "Politics",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "bed8a41c818a40eca65770551ed5dd9318f3a5c3433eec063610227a1791d0e6",
+      "title": "Drugs aren’t good for everyone",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-04T22:57:14+00:00",
+      "categories": [
+        "Elon Musk",
+        "Policy",
+        "Politics",
+        "Tech",
+        "TL;DR"
+      ]
+    },
+    {
+      "item_id": "8dcea715567481919b5ecc4255acace7f38730921831206bf448ce49621c8325",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T22:22:13+00:00",
+      "categories": [
+        "Apps",
+        "Social",
+        "yo"
+      ]
+    },
+    {
+      "item_id": "d7845a372c60ed3fe63845933307705bf112276fca38f3a22c5c6eb96acd27e4",
+      "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+      "url": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+      "summary": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/l-intro-1796422454.jpg",
+      "published_at": "2026-12-04T22:16:37+00:00",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "item_id": "f5898ed3dafe8a869297eb767e2003cc8d79970ea09fe31af07323c6d9e348fb",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-04T22:07:35+00:00",
+      "categories": [
+        "AI",
+        "Enterprise",
+        "Hardware"
       ]
     }
   ]
