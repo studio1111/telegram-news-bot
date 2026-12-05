@@ -26905,6 +26905,394 @@
         "Enterprise",
         "Hardware"
       ]
+    },
+    {
+      "item_id": "4cd23f640e257ec977603bd51c4974c2cd5f7733b9149fcf92a4b4ba9884d75f",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T20:22:40+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Security",
+        "Anthropic",
+        "OpenAI",
+        "rsa"
+      ]
+    },
+    {
+      "item_id": "196d82b07f7fa25748250da3c13497a525e07b167397aa0c870a957f15d17dd8",
+      "title": "VRM is not VRAM, but both are crucial for your computer",
+      "url": "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/",
+      "summary": "Computing is full of acronyms, some of which are close enough to cause confusion. But VRM and VRAM, despite their similar names, are very different.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/vrm-is-not-vram-but-both-are-crucial-for-your-computer/l-intro-1796095525.jpg",
+      "published_at": "2026-12-05T20:15:00+00:00",
+      "categories": [
+        "Computing"
+      ]
+    },
+    {
+      "item_id": "ca25c0f2a3fa38d6415ab72808403d4d65f47003faf63012eb7df87c546d208d",
+      "title": "How is the Amazon Echo Time different from the rest of the lineup?",
+      "url": "https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/",
+      "summary": "Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-is-the-amazon-echo-time-different-from-the-rest-of-the-lineup/l-intro-1796076926.jpg",
+      "published_at": "2026-12-05T20:00:00+00:00",
+      "categories": [
+        "Amazon"
+      ]
+    },
+    {
+      "item_id": "1f747adc923b798eafb7372f05520c8e4f4667d714c98d01d23f5ffc81b588e9",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-05T19:49:32+00:00",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "News",
+        "OpenAI",
+        "Security",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "eec5750f75540c801fb625df305766a61d5b054bb56c675e089ef07e5fe79ee3",
+      "title": "4 easy ways to reduce your daily screen time",
+      "url": "https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/",
+      "summary": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/4-easy-ways-to-reduce-your-daily-screen-time/l-intro-1796134639.jpg",
+      "published_at": "2026-12-05T19:45:00+00:00",
+      "categories": [
+        "Mobile"
+      ]
+    },
+    {
+      "item_id": "9381d1c1f28276c223aa7be173e629f6cfb399193506ccd6d56670972a5d4dd7",
+      "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+      "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/l-intro-1796499255.jpg",
+      "published_at": "2026-12-05T19:44:38+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "c074a920f3ea7e65628a87103e3ec78f1f8a1a8ab680640e0dc14476c7335cfc",
+      "title": "3 smart home gadgets that can make winter a bit easier",
+      "url": "https://www.engadget.com/2331752/smart-home-gadgets-for-winter-ease/",
+      "summary": "Remote controls and energy efficiency help take the edge off the winter chill.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/3-smart-home-gadgets-that-can-make-winter-a-bit-easier/l-intro-1796081172.jpg",
+      "published_at": "2026-12-05T19:30:00+00:00",
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "item_id": "0dea633737b18f27c200f2c8c8088c69964e726221f7c4b4bedf98cf2a8320d6",
+      "title": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans",
+      "url": "https://www.engadget.com/2331701/nintendo-switch-2-new-controller-pokemon-pokopia-fans/",
+      "summary": "If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/this-nintendo-switch-2-controller-is-a-treat-for-pokmon-pokopia-fans/l-intro-1796062363.jpg",
+      "published_at": "2026-12-05T19:15:00+00:00",
+      "categories": [
+        "Nintendo"
+      ]
+    },
+    {
+      "item_id": "ce6c2a1302e264f9488bb0edb741468aa3ca00e240eb1c1fecf79d02a0c0c0fe",
+      "title": "What you should look for when buying workout headphones",
+      "url": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
+      "summary": "AirPods may not be the most secure choice for your daily run.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/what-you-should-look-for-when-buying-workout-headphones/l-intro-1795901655.jpg",
+      "published_at": "2026-12-05T19:00:00+00:00",
+      "categories": [
+        "Wearables"
+      ]
+    },
+    {
+      "item_id": "2617d4b567c1b5c70b2e3d2499492c51503fbdd87bed889e176165c18d81fa71",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T18:51:03+00:00",
+      "categories": [
+        "AI",
+        "Media & Entertainment",
+        "YouTube"
+      ]
+    },
+    {
+      "item_id": "e64b90b0ae838837db813cfcadaf739ab0830384603985f0421e1d362ab235ed",
+      "title": "6 products and services Microsoft discontinued in 2026",
+      "url": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
+      "summary": "Publisher, Windows 11 SE and the 2TB Xbox Series X all reached the end of the line this year.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/6-products-and-services-microsoft-discontinued-in-2026/l-intro-1796062934.jpg",
+      "published_at": "2026-12-05T18:45:00+00:00",
+      "categories": [
+        "Microsoft"
+      ]
+    },
+    {
+      "item_id": "60f6d69449e1c20c38db3168ed711e1bbb855f07ea65f8edefe22e64fcc2c70b",
+      "title": "How to set up X-Mouse Button Control on your Windows PC",
+      "url": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/",
+      "summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-set-up-x-mouse-button-control-on-your-windows-pc/l-intro-1796074264.jpg",
+      "published_at": "2026-12-05T18:30:00+00:00",
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "item_id": "691e40fbe843d5ec3e5546ee5c05f752ee2662ff53d22048716ef5777308aed8",
+      "title": "What is the 80-20 charging rule for your phone battery?",
+      "url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
+      "summary": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/what-is-the-80-20-charging-rule-for-your-phone-battery/l-intro-1795816919.jpg",
+      "published_at": "2026-12-05T18:15:00+00:00",
+      "categories": [
+        "Laptops"
+      ]
+    },
+    {
+      "item_id": "ad1d2722f1d58fe96ee240cb743967f5e94fae0b0ee0af359d0bf2f2376bad61",
+      "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+      "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+      "summary": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-a-fitbit-instead-of-a-full-smartwatch/l-intro-1795808878.jpg",
+      "published_at": "2026-12-05T18:00:00+00:00",
+      "categories": [
+        "Wearables"
+      ]
+    },
+    {
+      "item_id": "f167defd3d1f9fc21b3afde23f05500440e015fcc77370ad633e7008d0a1eaa3",
+      "title": "5 useful apps you can use on your new Mac mini",
+      "url": "https://www.engadget.com/2331674/useful-mac-mini-apps/",
+      "summary": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/5-useful-apps-you-can-use-on-your-new-mac-mini/l-intro-1796061198.jpg",
+      "published_at": "2026-12-05T17:45:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "96ba4cf8c9d719bdb590e4309a822a81c1ba6a661cb5fd170a17f92a3710473b",
+      "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
+      "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/",
+      "summary": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/l-intro-1796491577.jpg",
+      "published_at": "2026-12-05T17:31:58+00:00",
+      "categories": [
+        "Gaming"
+      ]
+    },
+    {
+      "item_id": "1e79343b4096aec3b675d72d55d28b11a74a7c2622274e9f9b23dab3879f2eb8",
+      "title": "How to get your Apple Music Replay 2026",
+      "url": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
+      "summary": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-get-your-apple-music-replay-2026/l-intro-1796187318.jpg",
+      "published_at": "2026-12-05T17:30:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "3a5f4463b80065e9a4604dfa87ac54b3edde6f32f3135bc149285477600b7b62",
+      "title": "How long and how far can the DJI Mini 4K drone fly?",
+      "url": "https://www.engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly/",
+      "summary": "For $299 it can do a lot more than you'd expect.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-long-and-how-far-can-the-dji-mini-4k-drone-fly/l-intro-1796046375.jpg",
+      "published_at": "2026-12-05T17:15:00+00:00",
+      "categories": [
+        "Big Tech"
+      ]
+    },
+    {
+      "item_id": "4f95662e9b14d620776a4b0f1c6c4a07cd4eb09332083eb042989aa00bbcf1e4",
+      "title": "10 of the coolest Chinese gadgets you won't find in the US",
+      "url": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us/",
+      "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/10-of-the-coolest-chinese-gadgets-you-wont-find-in-the-us/l-intro-1794940251.jpg",
+      "published_at": "2026-12-05T17:15:00+00:00",
+      "categories": [
+        "Accessories"
+      ]
+    },
+    {
+      "item_id": "5a72c7425e4e93c05a511f59a6b141402c0c7846c5676c55150aa542007a2a91",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T17:00:00+00:00",
+      "categories": [
+        "Hardware",
+        "Gadgets",
+        "hardware"
+      ]
+    },
+    {
+      "item_id": "516584086397637f2d467adecc9ed9bdc86f47f2857451b64572d30c5e8973df",
+      "title": "If Chrome's built-in password manager is no longer right for you, use these instead",
+      "url": "https://www.engadget.com/2331667/google-chrome-password-manager-not-right-use-these-instead-alternatives/",
+      "summary": "With multiple weak points and issues with overall security, Chrome's password manager doesn't measure up to other, more secure third-party options.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/if-chromes-built-in-password-manager-is-no-longer-right-for-you-use-these-instead/l-intro-1796058002.jpg",
+      "published_at": "2026-12-05T17:00:00+00:00",
+      "categories": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "item_id": "134ca6e3b10b96c63bf4b32fd89131ff614bd94ada7c8ec8c14b10c42e15aeab",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T16:45:11+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "21d994cb33ea2af367dff414e7698e99a991d05a5d7e0b3433811c856bfab668",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T16:15:00+00:00",
+      "categories": [
+        "Hardware",
+        "Pebble",
+        "AI agents"
+      ]
+    },
+    {
+      "item_id": "5ef198adb936fb5349c6c15a932fc55e78014bf532558b50b1b47686f3334e26",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-05T16:00:00+00:00",
+      "categories": [
+        "Entertainment",
+        "Interview",
+        "Music",
+        "Report",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "4c52fd4c09d60d9e67b17dd39b9c39b7523eb1a210008b236cae0a07db90ddb7",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-05T15:58:00+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "0f944223288ca5306564cd4925abeef52a8903ae5c2b03ff2d1ec517fb5761bd",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-05T15:18:36+00:00",
+      "categories": [
+        "Apps",
+        "TC",
+        "iphone apps",
+        "iPhone Duo"
+      ]
+    },
+    {
+      "item_id": "d77f513ee9cc26f8308c295b12726b92286a2eba8508f12e3d9f4169f7f70126",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "categories": [
+        "AI",
+        "Business",
+        "Decoder",
+        "Podcasts",
+        "Robot",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "cb0f6e95ded536e3e465dacc4650a789733043991f7e354301554a6c199dedd4",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "summary": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "categories": [
+        "Entertainment",
+        "Gaming",
+        "Report",
+        "Roundup"
+      ]
+    },
+    {
+      "item_id": "93a4d99100c2b80ecf79c3d92912fa44c7a86a1088b2d82bc86a40912b606378",
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "published_at": "2026-12-05T13:00:00+00:00",
+      "categories": [
+        "Apps",
+        "Gadgets",
+        "Installer",
+        "Streaming",
+        "Tech"
+      ]
     }
   ]
 }
