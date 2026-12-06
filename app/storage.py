@@ -4,7 +4,7 @@ import os
 import re
 from pathlib import Path
 
-STATE_SCHEMA_VERSION = 6
+STATE_SCHEMA_VERSION = 7
 MAX_SEEN = 5000
 MAX_PUBLISHED_STORIES = 500
 MAX_OUTBOX = 100
@@ -91,13 +91,6 @@ class StateStore:
                 "image_url": record.get("image_url", "") if isinstance(record.get("image_url", ""), str) else "",
                 "status": status,
             }
-            # Rubika delivery is independent of Telegram delivery. Dropping this
-            # field on load would silently lose retry state after Telegram succeeds.
-            rubika_status = record.get("rubika_status")
-            if rubika_status is not None:
-                if not isinstance(rubika_status, str) or rubika_status not in {"pending", "sent", "disabled"}:
-                    raise StateStoreError("state outbox Rubika status is invalid")
-                migrated_outbox["rubika_status"] = rubika_status
             for field in ("title", "summary", "display_title", "display_summary"):
                 if isinstance(record.get(field, ""), str) and record.get(field, "").strip():
                     migrated_outbox[field] = record[field].strip()
@@ -224,13 +217,11 @@ class StateStore:
                 or not record["url"].strip()
             ):
                 raise StateStoreError("pending_news contains an invalid record")
-        # Never evict a delivery that still needs a retry. Telegram-pending
-        # records and Telegram-sent/Rubika-pending records are operational state,
-        # not history. Only fully delivered records may be trimmed to MAX_OUTBOX.
+        # Never evict Telegram deliveries that still need a retry.
         retryable_indexes = {
             index
             for index, record in enumerate(outbox)
-            if record.get("status") != "sent" or record.get("rubika_status") == "pending"
+            if record.get("status") != "sent"
         }
         completed_indexes = [
             index
