@@ -40,6 +40,46 @@ def test_process_with_gemini_retries_transient_503(monkeypatch):
     assert ai.process_with_gemini("Title","Summary")["category"]=="technology" and calls["count"]==3
 
 
+def test_process_with_gemini_honors_retry_after_and_reuses_same_key(monkeypatch):
+    calls = []
+    sleeps = []
+
+    class RateLimited:
+        ok = False
+        status_code = 429
+        text = "rate limited"
+        headers = {"Retry-After": "7"}
+
+    def fake_post(url, **kwargs):
+        calls.append(kwargs["headers"]["x-goog-api-key"])
+        return RateLimited() if len(calls) == 1 else FakeResponse()
+
+    monkeypatch.setenv("GEMINI_API_KEY", "same-key")
+    monkeypatch.setattr(ai.requests, "post", fake_post)
+    monkeypatch.setattr(ai.time, "sleep", lambda delay: sleeps.append(delay))
+
+    result = ai.process_with_gemini("Title", "Summary")
+
+    assert result["category"] == "technology"
+    assert calls == ["same-key", "same-key"]
+    assert sleeps == [7]
+
+
+def test_gemini_transient_failure_reports_last_http_status(monkeypatch):
+    class BusyResponse:
+        ok = False
+        status_code = 503
+        text = "temporarily unavailable"
+        headers = {}
+
+    monkeypatch.setenv("GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(ai.requests, "post", lambda *a, **k: BusyResponse())
+    monkeypatch.setattr(ai.time, "sleep", lambda *_: None)
+
+    with pytest.raises(RuntimeError, match="503"):
+        ai.process_with_gemini("Title", "Summary")
+
+
 def test_process_with_gemini_rejects_missing_required_keys(monkeypatch):
     monkeypatch.setenv("GEMINI_API_KEY","test-key")
     monkeypatch.setattr(ai.requests,"post",lambda *a,**k:_response_with(json.dumps({"summary_fa":"x","category":"technology"})))
