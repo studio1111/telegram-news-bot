@@ -431,7 +431,6 @@ def main():
         pending_records = store.load_pending_news() if hasattr(store, "load_pending_news") else []
         pending_news = {}
         expired_pending_news = 0
-        expired_pending_urls = set()
         for record in pending_records:
             item = _pending_news_item(record)
             if not is_new_item(item.item_id, item.url, seen):
@@ -440,16 +439,17 @@ def main():
             # This prevents weeks-old RSS items from accumulating and starving fresh news.
             if not is_backlog_eligible_news(item.published_at, now, MAX_BACKLOG_AGE_HOURS):
                 expired_pending_news += 1
-                expired_pending_urls.add(item.url)
                 continue
             pending_news[_pending_news_key(item)] = item
         if expired_pending_news:
             print(f"[QUEUE_EXPIRED] dropped={expired_pending_news} max_age_hours={MAX_BACKLOG_AGE_HOURS}")
+        active_pending_urls = {item.url for item in pending_news.values()}
         expired_outbox = [
             record for record in outbox
-            if record.get("status") == "pending"
+            if pending_records
+            and record.get("status") == "pending"
             and record.get("url")
-            and record["url"] in expired_pending_urls
+            and record["url"] not in active_pending_urls
         ]
         if expired_outbox:
             expired_keys = {record.get("key") for record in expired_outbox}
