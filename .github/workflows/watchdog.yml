@@ -1,6 +1,9 @@
 name: News Bot Watchdog
 
 on:
+  workflow_run:
+    workflows: ["News Bot"]
+    types: [completed]
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
@@ -21,9 +24,23 @@ jobs:
       - name: Dispatch publisher if its schedule is stale
         env:
           GH_TOKEN: ${{ github.token }}
+          PUBLISHER_EVENT: ${{ github.event.workflow_run.event }}
+          PUBLISHER_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
         shell: bash
         run: |
           set -euo pipefail
+
+          if [[ -n "${PUBLISHER_EVENT:-}" ]]; then
+            if [[ "$PUBLISHER_EVENT" == "workflow_dispatch" ]]; then
+              echo "A recovery dispatch already ran; avoiding an automatic retry loop."
+              exit 0
+            fi
+            if [[ "$PUBLISHER_CONCLUSION" != "success" ]]; then
+              echo "::warning::Publisher completed with $PUBLISHER_CONCLUSION; dispatching one recovery run."
+              gh workflow run news.yml --repo "$GITHUB_REPOSITORY" --ref main
+              exit 0
+            fi
+          fi
 
           latest="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/news.yml/runs?per_page=1")"
           status="$(jq -r '.workflow_runs[0].status // "none"' <<<"$latest")"
