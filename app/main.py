@@ -382,6 +382,39 @@ def _save_state(store, seen, published_stories, outbox, pending_news=None):
             store.save(seen, records)
 
 
+
+def _retry_outbox(store, seen, published_stories, outbox, deadline):
+    """Retry Telegram-pending deliveries without involving any other platform."""
+    recovered = 0
+    for record in list(outbox):
+        if time.monotonic() >= deadline:
+            print("[DEADLINE] reached while retrying Telegram outbox")
+            break
+        if record.get("status") != "pending":
+            continue
+        try:
+            publish_rich_message(record["message"], record.get("image_url", ""))
+        except Exception as exc:
+            if _delivery_unknown(exc):
+                print(f"[OUTBOX_AMBIGUOUS] key={record['key']}: {exc}; treating Telegram as delivered to avoid a duplicate")
+            else:
+                print(f"[OUTBOX_ERROR] key={record['key']}: {exc}")
+                continue
+        record["status"] = "sent"
+        if record.get("url"):
+            seen.add(record["url"])
+            published_stories.append({
+                "title": record.get("title", ""),
+                "summary": record.get("summary", ""),
+                "url": record["url"],
+                "display_title": record.get("display_title", ""),
+                "display_summary": record.get("display_summary", ""),
+            })
+        _save_state(store, seen, published_stories, outbox)
+        recovered += 1
+        print(f"[OUTBOX_TELEGRAM_SENT] key={record['key']}")
+    return recovered
+
 def main():
     sources = json.loads(Path("data/sources.json").read_text(encoding="utf-8"))
     for source in sources:
@@ -423,6 +456,7 @@ def main():
         )
 
     try:
+        _retry_outbox(store, seen, published_stories, outbox, deadline)
 
         # A delivered outbox item may have become seen during retry. Remove it before
         # identifying which items were already queued at the beginning of this cycle.
