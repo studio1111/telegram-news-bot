@@ -142,7 +142,7 @@ def _image_url(entry) -> str:
         for media in entry.get(key, []) or []:
             url = media.get("url", "")
             if url.startswith(("http://", "https://")):
-                return url
+                return normalize_image_url(url)
     for enclosure in entry.get("enclosures", []) or []:
         url = enclosure.get("href") or enclosure.get("url") or ""
         if url.startswith(("http://", "https://")) and str(enclosure.get("type", "")).startswith("image/"):
@@ -150,7 +150,7 @@ def _image_url(entry) -> str:
     for key in ("summary", "description"):
         parser = _ImageParser(); parser.feed(entry.get(key, "") or "")
         if parser.images:
-            return parser.images[0]
+            return normalize_image_url(parser.images[0])
     for content in entry.get("content", []) or []:
         parser = _ImageParser(); parser.feed(content.get("value", "") or "")
         if parser.images:
@@ -331,6 +331,7 @@ def fetch_article_image_url(url: str) -> str:
 
 
 def validate_image_url(url: str, timeout: int = 8) -> bool:
+    url = normalize_image_url(url)
     if not url:
         return False
     response = None
