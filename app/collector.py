@@ -146,7 +146,7 @@ def _image_url(entry) -> str:
     for enclosure in entry.get("enclosures", []) or []:
         url = enclosure.get("href") or enclosure.get("url") or ""
         if url.startswith(("http://", "https://")) and str(enclosure.get("type", "")).startswith("image/"):
-            return url
+            return normalize_image_url(url)
     for key in ("summary", "description"):
         parser = _ImageParser(); parser.feed(entry.get(key, "") or "")
         if parser.images:
@@ -154,7 +154,7 @@ def _image_url(entry) -> str:
     for content in entry.get("content", []) or []:
         parser = _ImageParser(); parser.feed(content.get("value", "") or "")
         if parser.images:
-            return parser.images[0]
+            return normalize_image_url(parser.images[0])
         image = _article_image_url(content.get("value", "") or "")
         if image:
             return image
