@@ -37,7 +37,7 @@ def test_news_workflow_uses_hourly_schedule_and_75_minute_timeout():
 def test_readme_documents_watchdog_hourly_schedule_and_unbounded_candidate_collection():
     readme = Path(__file__).parents[1].joinpath("README.md").read_text(encoding="utf-8")
     assert "هر ساعت در دقیقهٔ ۸" in readme
-    assert "watchdog هر ۱۵ دقیقه" in readme
+    assert "هر ۱۵ دقیقه زمان آخرین اجرا را بررسی می‌کند" in readme
     assert "سقف تعداد در هر اجرا تعیین نشده" in readme
     assert "هر ۳۰ دقیقه (دقیقه‌های ۸ و ۳۸)" not in readme
 
