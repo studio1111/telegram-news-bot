@@ -227,3 +227,14 @@ def test_validate_image_url_uses_redirect_safe_fetch(monkeypatch):
     monkeypatch.setattr(collector, "_safe_get", safe_get)
     assert collector.validate_image_url("https://example.com/image.jpg", timeout=5)
     assert calls == [("https://example.com/image.jpg", 5), "closed"]
+
+
+def test_rss_thumbnail_url_is_normalized_before_it_enters_the_queue():
+    from app.collector import _image_url
+
+    entry = {
+        "media_content": [{
+            "url": "https://platform.theverge.com/photo.jpg?quality=90&crop=0%2C0%2C100%2C100&strip=all"
+        }]
+    }
+    assert _image_url(entry) == "https://platform.theverge.com/photo.jpg?quality=90&strip=all"
