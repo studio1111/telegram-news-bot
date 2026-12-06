@@ -181,6 +181,33 @@ def test_pending_outbox_is_retried_before_new_candidates(monkeypatch):
     assert pending["status"] == "sent"
 
 
+def test_outbox_retry_budget_preserves_time_for_fresh_news(monkeypatch):
+    outbox = [
+        {"key": "first", "url": "https://example.com/first", "message": "first", "status": "pending"},
+        {"key": "second", "url": "https://example.com/second", "message": "second", "status": "pending"},
+    ]
+    clock = [0.0]
+    calls = []
+
+    class Store:
+        def save(self, seen, records=None, outbox=None, pending_news=None):
+            pass
+
+    def publish(message, image):
+        calls.append(message)
+        clock[0] += news_main.OUTBOX_RETRY_BUDGET_SECONDS + 1
+
+    monkeypatch.setattr(news_main.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(news_main, "publish_rich_message", publish)
+
+    recovered = news_main._retry_outbox(Store(), set(), [], outbox, deadline=1000)
+
+    assert recovered == 1
+    assert calls == ["first"]
+    assert outbox[0]["status"] == "sent"
+    assert outbox[1]["status"] == "pending"
+
+
 def test_send_crash_leaves_outbox_pending_for_recovery(monkeypatch):
     now = datetime.now(timezone.utc)
     item = NewsItem("crash", "Nvidia software story", "https://example.com/crash", "s", "S", "", now, ("Technology",))
