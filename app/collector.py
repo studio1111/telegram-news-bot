@@ -8,7 +8,7 @@ import json
 import re
 import socket
 import threading
-from urllib.parse import urljoin, urlparse
+from urllib.parse import parse_qsl, urlencode, urljoin, urlparse, urlsplit, urlunsplit
 
 import feedparser
 import requests
@@ -65,11 +65,24 @@ class _ImageParser(HTMLParser):
                 self.images.append(href)
 
 
+def normalize_image_url(url: str) -> str:
+    """Remove the publisher's 100x100 thumbnail crop while preserving other parameters."""
+    if not isinstance(url, str) or not url:
+        return ""
+    parts = urlsplit(url)
+    query = [
+        (key, value)
+        for key, value in parse_qsl(parts.query, keep_blank_values=True)
+        if not (key.lower() == "crop" and value.replace(" ", "") == "0,0,100,100")
+    ]
+    return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
+
 def _article_image_urls(html: str) -> list[str]:
     found = []
 
     def add(value):
-        if isinstance(value, str) and value.startswith(("http://", "https://")) and value not in found:
+        value = normalize_image_url(value)
+        if value.startswith(("http://", "https://")) and value not in found:
             found.append(value)
 
     patterns = (
@@ -238,6 +251,9 @@ def _safe_get(url: str, timeout: int = 20):
             location = headers.get("Location")
             if not location:
                 raise ValueError("redirect without location")
+            close = getattr(response, "close", None)
+            if callable(close):
+                close()
             current = _validate_url(urljoin(current, location))
             continue
         response.raise_for_status()
@@ -259,7 +275,7 @@ def _fetch_article_html(url: str) -> str:
         data = _bounded_response(response)
         encoding = getattr(response, "encoding", None) or "utf-8"
         html = data.decode(encoding, errors="replace")
-    except (requests.RequestException, UnicodeError):
+    except (requests.RequestException, UnicodeError, ValueError):
         html = ""
     with _ARTICLE_CACHE_LOCK:
         if len(_ARTICLE_CACHE) >= _ARTICLE_CACHE_LIMIT:
@@ -317,19 +333,16 @@ def fetch_article_image_url(url: str) -> str:
 def validate_image_url(url: str, timeout: int = 8) -> bool:
     if not url:
         return False
+    response = None
     try:
-        _validate_url(url)
-        response = requests.get(
-            url,
-            timeout=timeout,
-            headers=_NO_CACHE_HEADERS,
-            allow_redirects=True,
-            stream=True,
-        )
-        response.raise_for_status()
+        response = _safe_get(url, timeout=timeout)
         return (response.headers.get("Content-Type") or "").lower().startswith("image/")
     except (requests.RequestException, ValueError):
         return False
+    finally:
+        close = getattr(response, "close", None)
+        if callable(close):
+            close()
 
 
 def resolve_article_image_url(article_url: str, preferred_image_url: str = "") -> str:
