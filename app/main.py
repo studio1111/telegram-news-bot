@@ -20,6 +20,7 @@ GEMINI_WORKERS = 8
 IMAGE_WORKERS = 8
 # Safety net: leave enough time for feed collection, image recovery, Gemini and Telegram.
 RUN_DEADLINE_SECONDS = 3300
+OUTBOX_RETRY_BUDGET_SECONDS = 300
 NEWS_WINDOW = max(NEWS_WINDOW_MINUTES, 90)
 # Gemini duplicate grouping: new stories per request and published stories shown as context.
 SEMANTIC_CHUNK = 80
@@ -384,11 +385,12 @@ def _save_state(store, seen, published_stories, outbox, pending_news=None):
 
 
 def _retry_outbox(store, seen, published_stories, outbox, deadline):
-    """Retry Telegram-pending deliveries without involving any other platform."""
+    """Retry Telegram-pending deliveries without starving fresh-news processing."""
     recovered = 0
+    retry_deadline = min(deadline, time.monotonic() + OUTBOX_RETRY_BUDGET_SECONDS)
     for record in list(outbox):
-        if time.monotonic() >= deadline:
-            print("[DEADLINE] reached while retrying Telegram outbox")
+        if time.monotonic() >= retry_deadline:
+            print("[OUTBOX_BUDGET] retry budget exhausted; remaining Telegram deliveries deferred")
             break
         if record.get("status") != "pending":
             continue
