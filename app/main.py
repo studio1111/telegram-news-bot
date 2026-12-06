@@ -443,6 +443,18 @@ def main():
             pending_news[_pending_news_key(item)] = item
         if expired_pending_news:
             print(f"[QUEUE_EXPIRED] dropped={expired_pending_news} max_age_hours={MAX_BACKLOG_AGE_HOURS}")
+        active_pending_urls = {item.url for item in pending_news.values()}
+        expired_outbox = [
+            record for record in outbox
+            if pending_records
+            and record.get("status") == "pending"
+            and record.get("url")
+            and record["url"] not in active_pending_urls
+        ]
+        if expired_outbox:
+            expired_keys = {record.get("key") for record in expired_outbox}
+            outbox[:] = [record for record in outbox if record.get("key") not in expired_keys]
+            print(f"[OUTBOX_EXPIRED] dropped={len(expired_outbox)} expired_backlog_record")
     except StateStoreError as exc:
         print(f"[STATE_ERROR] refusing to publish with untrusted state: {exc}")
         raise
