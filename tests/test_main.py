@@ -208,6 +208,37 @@ def test_outbox_retry_budget_preserves_time_for_fresh_news(monkeypatch):
     assert outbox[1]["status"] == "pending"
 
 
+def test_orphaned_outbox_retry_is_dropped_but_active_news_retry_is_kept(monkeypatch):
+    now = datetime.now(timezone.utc)
+    store = _store()
+    store.pending_news = [{
+        "item_id": "active",
+        "title": "Recent technology story",
+        "url": "https://example.com/active",
+        "summary": "recent",
+        "source": "TechCrunch",
+        "image_url": "https://example.com/active.jpg",
+        "published_at": (now - timedelta(hours=2)).isoformat(),
+        "categories": ["Technology"],
+    }]
+    outbox = [
+        {"key": "orphan", "url": "https://example.com/orphan", "message": "old", "status": "pending"},
+        {"key": "active", "url": "https://example.com/active", "message": "recent", "status": "pending"},
+    ]
+    store.load_outbox = lambda self: outbox
+    published = []
+    monkeypatch.setattr(news_main, "publish_rich_message", lambda message, image: published.append(message))
+    monkeypatch.setattr(news_main, "_collect_recent_items", lambda *a, **k: [])
+    monkeypatch.setattr(news_main, "StateStore", store)
+    monkeypatch.setattr(news_main.Path, "read_text", lambda *a, **k: "[]")
+
+    news_main.main()
+
+    assert published == ["recent"]
+    assert [record["key"] for record in outbox] == ["active"]
+    assert outbox[0]["status"] == "sent"
+
+
 def test_send_crash_leaves_outbox_pending_for_recovery(monkeypatch):
     now = datetime.now(timezone.utc)
     item = NewsItem("crash", "Nvidia software story", "https://example.com/crash", "s", "S", "", now, ("Technology",))
