@@ -9,6 +9,7 @@ import requests
 DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 TRANSIENT_GEMINI_STATUS_CODES = {429, 500, 502, 503, 504}
+MAX_GEMINI_ATTEMPTS = 4
 REQUIRED_KEYS = ("title_fa", "summary_fa", "category")
 ALLOWED_CATEGORIES = {"political", "economy", "technology", "science", "sports", "culture", "world", "general"}
 _GROUP_ID = re.compile(r"^[CH]\d+$")
@@ -50,7 +51,7 @@ def _validate(result):
 
 
 def _request_gemini_json(prompt, timeout=45):
-    """Send one prompt to Gemini (3 attempts on transient errors) and return the parsed JSON."""
+    """Send one prompt to Gemini with Retry-After-aware transient retries."""
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY is not configured")
@@ -58,15 +59,15 @@ def _request_gemini_json(prompt, timeout=45):
     model = os.environ.get("GEMINI_MODEL", DEFAULT_GEMINI_MODEL)
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
-        # Ask Gemini for raw JSON instead of hoping it skips markdown fences.
         "generationConfig": {"responseMimeType": "application/json"},
     }
     last_error = None
-    for attempt in range(3):
+    response = None
+    for attempt in range(MAX_GEMINI_ATTEMPTS):
+        retry_delay = min(30, 2 ** (attempt + 1))
         try:
             response = requests.post(
                 f"{GEMINI_API_BASE}/{model}:generateContent",
-                # Header instead of ?key= so the key never appears in URLs/logs.
                 headers={"x-goog-api-key": key},
                 json=payload,
                 timeout=timeout,
@@ -80,13 +81,22 @@ def _request_gemini_json(prompt, timeout=45):
             last_error = RuntimeError(
                 f"Gemini API transient error {response.status_code}: {response.text[:1000]}"
             )
+            retry_after = (getattr(response, "headers", {}) or {}).get("Retry-After")
+            if retry_after:
+                try:
+                    retry_delay = min(60, max(1, int(float(retry_after))))
+                except (TypeError, ValueError, OverflowError):
+                    pass
         except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
             last_error = exc
 
-        if attempt < 2:
-            time.sleep(2 * (attempt + 1))
+        if attempt + 1 < MAX_GEMINI_ATTEMPTS:
+            time.sleep(retry_delay)
     else:
-        raise RuntimeError("Gemini API temporarily unavailable after 3 attempts") from last_error
+        detail = str(last_error)[:600] if last_error else "unknown transient failure"
+        raise RuntimeError(
+            f"Gemini API temporarily unavailable after {MAX_GEMINI_ATTEMPTS} attempts: {detail}"
+        ) from last_error
 
     try:
         raw = response.json()["candidates"][0]["content"]["parts"][0]["text"]
