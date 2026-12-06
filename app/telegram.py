@@ -7,7 +7,7 @@ import time
 
 import requests
 
-from .collector import _safe_get
+from .collector import _safe_get, normalize_image_url
 
 
 TELEGRAM_MESSAGE_LIMIT = 4096
@@ -110,7 +110,7 @@ def _download_image_for_upload(image_url):
     """Download a validated source image so Telegram need not fetch its URL."""
     # Use the collector's URL validator and manually validated redirect handling.
     # Do not follow publisher redirects blindly when downloading a media URL.
-    with _safe_get(image_url, timeout=20) as response:
+    with _safe_get(normalize_image_url(image_url), timeout=20) as response:
         response.raise_for_status()
         content_type = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
         if not content_type.startswith("image/") or content_type == "image/svg+xml":
@@ -210,6 +210,7 @@ def build_rich_message_payload(html, image_url=""):
     }
 
     if image_url:
+        image_url = normalize_image_url(image_url)
         # Telegram Rich Messages require media to be declared in the
         # InputRichMessage.media field and referenced from the HTML by tg://.
         rich_message["html"] = f'<img src="tg://photo?id=hero"/>\n\n{html}'

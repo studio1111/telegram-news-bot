@@ -200,3 +200,41 @@ def test_fetch_article_published_at_reads_json_ld_metadata(monkeypatch):
     assert collector.fetch_article_published_at("https://example.com/story") == datetime(
         2026, 10, 9, 10, 30, tzinfo=timezone.utc
     )
+
+
+def test_normalize_image_url_removes_only_the_tiny_thumbnail_crop():
+    from app.collector import normalize_image_url
+
+    url = "https://platform.theverge.com/photo.jpg?quality=90&crop=0%2C0%2C100%2C100&strip=all"
+    assert normalize_image_url(url) == "https://platform.theverge.com/photo.jpg?quality=90&strip=all"
+
+
+def test_validate_image_url_uses_redirect_safe_fetch(monkeypatch):
+    import app.collector as collector
+
+    calls = []
+
+    class Response:
+        headers = {"Content-Type": "image/jpeg"}
+
+        def close(self):
+            calls.append("closed")
+
+    def safe_get(url, timeout):
+        calls.append((url, timeout))
+        return Response()
+
+    monkeypatch.setattr(collector, "_safe_get", safe_get)
+    assert collector.validate_image_url("https://example.com/image.jpg", timeout=5)
+    assert calls == [("https://example.com/image.jpg", 5), "closed"]
+
+
+def test_rss_thumbnail_url_is_normalized_before_it_enters_the_queue():
+    from app.collector import _image_url
+
+    entry = {
+        "media_content": [{
+            "url": "https://platform.theverge.com/photo.jpg?quality=90&crop=0%2C0%2C100%2C100&strip=all"
+        }]
+    }
+    assert _image_url(entry) == "https://platform.theverge.com/photo.jpg?quality=90&strip=all"

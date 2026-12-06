@@ -420,6 +420,7 @@ def main():
     for source in sources:
         source["limit"] = 0
     store = StateStore()
+    now = datetime.now(timezone.utc)
     try:
         seen = store.load()
         published_stories = store.load_records()
@@ -427,15 +428,23 @@ def main():
         outbox = store.load_outbox() if hasattr(store, "load_outbox") else []
         pending_records = store.load_pending_news() if hasattr(store, "load_pending_news") else []
         pending_news = {}
+        expired_pending_news = 0
         for record in pending_records:
             item = _pending_news_item(record)
-            if is_new_item(item.item_id, item.url, seen):
-                pending_news[_pending_news_key(item)] = item
+            if not is_new_item(item.item_id, item.url, seen):
+                continue
+            # A queued story must not bypass the 24-hour backlog horizon forever.
+            # This prevents weeks-old RSS items from accumulating and starving fresh news.
+            if not is_backlog_eligible_news(item.published_at, now, MAX_BACKLOG_AGE_HOURS):
+                expired_pending_news += 1
+                continue
+            pending_news[_pending_news_key(item)] = item
+        if expired_pending_news:
+            print(f"[QUEUE_EXPIRED] dropped={expired_pending_news} max_age_hours={MAX_BACKLOG_AGE_HOURS}")
     except StateStoreError as exc:
         print(f"[STATE_ERROR] refusing to publish with untrusted state: {exc}")
         raise
 
-    now = datetime.now(timezone.utc)
     deadline = time.monotonic() + RUN_DEADLINE_SECONDS
     published_count = ai_failed = duplicates = telegram_failed = publish_failed = 0
     duplicates = historical_duplicates

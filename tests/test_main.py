@@ -46,6 +46,40 @@ def test_backlog_keeps_unpublished_news_for_later_runs():
     assert not news_main.is_backlog_eligible_news(None, now)
 
 
+def test_main_expires_pending_news_older_than_backlog_horizon(monkeypatch):
+    now = datetime.now(timezone.utc)
+    store = _store()
+    store.pending_news = [
+        {
+            "item_id": "stale",
+            "title": "Old technology story",
+            "url": "https://example.com/stale",
+            "summary": "old",
+            "source": "TechCrunch",
+            "image_url": "https://example.com/stale.jpg",
+            "published_at": (now - timedelta(hours=48)).isoformat(),
+            "categories": ["Technology"],
+        },
+        {
+            "item_id": "recent",
+            "title": "Recent technology story",
+            "url": "https://example.com/recent",
+            "summary": "recent",
+            "source": "TechCrunch",
+            "image_url": "https://example.com/recent.jpg",
+            "published_at": (now - timedelta(hours=2)).isoformat(),
+            "categories": ["Technology"],
+        },
+    ]
+    monkeypatch.setattr(news_main, "_collect_recent_items", lambda *a, **k: [])
+    monkeypatch.setattr(news_main, "StateStore", store)
+    monkeypatch.setattr(news_main.Path, "read_text", lambda *a, **k: "[]")
+
+    news_main.main()
+
+    assert [record["url"] for record in store.pending_news] == ["https://example.com/recent"]
+
+
 def test_collection_includes_news_older_than_fresh_window(monkeypatch):
     now = datetime(2026, 10, 9, 12, 0, tzinfo=timezone.utc)
     older = NewsItem("old-but-unpublished", "Older software report", "https://example.com/older", "summary", "TechCrunch", "", now - timedelta(hours=13), ("Technology",))

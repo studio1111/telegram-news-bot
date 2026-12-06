@@ -152,3 +152,13 @@ def test_rich_message_uploads_image_when_telegram_cannot_fetch_url(monkeypatch):
     assert result["ok"] is True
     assert len(calls) == 2
 
+
+
+def test_rich_message_uses_full_size_publisher_image_url():
+    payload = build_rich_message_payload(
+        "<b>خبر</b>",
+        "https://platform.theverge.com/photo.jpg?quality=90&crop=0%2C0%2C100%2C100&strip=all",
+    )
+    assert payload["rich_message"]["media"][0]["media"]["media"] == (
+        "https://platform.theverge.com/photo.jpg?quality=90&strip=all"
+    )
