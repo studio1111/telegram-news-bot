@@ -208,19 +208,31 @@ def test_outbox_retry_budget_preserves_time_for_fresh_news(monkeypatch):
     assert outbox[1]["status"] == "pending"
 
 
-def test_orphaned_outbox_retry_is_dropped_but_active_news_retry_is_kept(monkeypatch):
+def test_outbox_retry_for_expired_news_is_dropped_but_active_retry_is_kept(monkeypatch):
     now = datetime.now(timezone.utc)
     store = _store()
-    store.pending_news = [{
-        "item_id": "active",
-        "title": "Recent technology story",
-        "url": "https://example.com/active",
-        "summary": "recent",
-        "source": "TechCrunch",
-        "image_url": "https://example.com/active.jpg",
-        "published_at": (now - timedelta(hours=2)).isoformat(),
-        "categories": ["Technology"],
-    }]
+    store.pending_news = [
+        {
+            "item_id": "expired",
+            "title": "Expired technology story",
+            "url": "https://example.com/orphan",
+            "summary": "old",
+            "source": "TechCrunch",
+            "image_url": "https://example.com/orphan.jpg",
+            "published_at": (now - timedelta(hours=48)).isoformat(),
+            "categories": ["Technology"],
+        },
+        {
+            "item_id": "active",
+            "title": "Recent technology story",
+            "url": "https://example.com/active",
+            "summary": "recent",
+            "source": "TechCrunch",
+            "image_url": "https://example.com/active.jpg",
+            "published_at": (now - timedelta(hours=2)).isoformat(),
+            "categories": ["Technology"],
+        },
+    ]
     outbox = [
         {"key": "orphan", "url": "https://example.com/orphan", "message": "old", "status": "pending"},
         {"key": "active", "url": "https://example.com/active", "message": "recent", "status": "pending"},
