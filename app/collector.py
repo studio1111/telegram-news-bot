@@ -275,7 +275,7 @@ def _fetch_article_html(url: str) -> str:
         data = _bounded_response(response)
         encoding = getattr(response, "encoding", None) or "utf-8"
         html = data.decode(encoding, errors="replace")
-    except (requests.RequestException, UnicodeError, ValueError):
+    except (requests.RequestException, UnicodeError):
         html = ""
     with _ARTICLE_CACHE_LOCK:
         if len(_ARTICLE_CACHE) >= _ARTICLE_CACHE_LIMIT:
