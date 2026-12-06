@@ -180,3 +180,56 @@ def test_legacy_state_migrates_with_empty_pending_news_queue(tmp_path):
     assert store.load_pending_news() == []
     saved = json.loads(path.read_text(encoding="utf-8"))
     assert saved["pending_news"] == []
+
+
+def test_legacy_rubika_outbox_metadata_is_removed_without_losing_telegram_state(tmp_path):
+    path = tmp_path / "state.json"
+    legacy = {
+        "schema_version": 6,
+        "seen": ["https://example.com/seen"],
+        "published_stories": [],
+        "outbox": [
+            {
+                "key": "url:https://example.com/seen",
+                "url": "https://example.com/seen",
+                "message": "خبر تلگرام",
+                "image_url": "",
+                "status": "sent",
+                "rubika_status": "pending",
+            },
+            {
+                "key": "url:https://example.com/pending",
+                "url": "https://example.com/pending",
+                "message": "خبر در انتظار تلگرام",
+                "image_url": "",
+                "status": "pending",
+                "rubika_status": "disabled",
+            },
+        ],
+        "pending_news": [],
+    }
+    path.write_text(json.dumps(legacy), encoding="utf-8")
+
+    store = StateStore(path)
+    outbox = store.load_outbox()
+    saved = json.loads(path.read_text(encoding="utf-8"))
+
+    assert store.load() == {"https://example.com/seen"}
+    assert [record["status"] for record in outbox] == ["sent", "pending"]
+    assert all("rubika_status" not in record for record in outbox)
+    assert all("rubika_status" not in record for record in saved["outbox"])
+    assert saved["schema_version"] == storage.STATE_SCHEMA_VERSION
+
+
+def test_outbox_retention_depends_only_on_telegram_delivery(tmp_path, monkeypatch):
+    monkeypatch.setattr(storage, "MAX_OUTBOX", 1)
+    store = StateStore(tmp_path / "state.json")
+    records = [
+        {"key": "sent", "url": "https://example.com/sent", "message": "sent", "status": "sent", "rubika_status": "pending"},
+        {"key": "pending", "url": "https://example.com/pending", "message": "pending", "status": "pending", "rubika_status": "disabled"},
+    ]
+
+    store.save(set(), [], records)
+
+    retained = store.load_outbox()
+    assert [record["key"] for record in retained] == ["pending"]
