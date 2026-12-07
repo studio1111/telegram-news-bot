@@ -1,56 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
-    "https://www.engadget.com/2320174/how-to-clear-cache-fire-tv/",
-    "https://www.engadget.com/2320284/how-block-ai-slop-spam-social-media-platforms/",
-    "https://www.engadget.com/2320357/why-faa-doesnt-want-airpods-in-luggage/",
-    "https://www.engadget.com/2321241/how-much-replace-tesla-battery-out-of-warranty/",
-    "https://www.engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty/",
-    "https://www.engadget.com/2326365/uber-and-lucid-start-testing-fully-driverless-rides-for-their-robotaxis-in-san-francisco/",
-    "https://www.engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist/",
-    "https://www.engadget.com/2327763/whatsapp-is-testing-stickers-with-sound/",
-    "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/",
-    "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
-    "https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/",
-    "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
-    "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-    "https://www.theverge.com/gadgets/1042841/apple-airtag-2-black-friday-deal-2026-sale",
-    "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
-    "https://www.theverge.com/news/1043078/x-parental-controls-features",
-    "https://www.theverge.com/policy/1041568/fisa-ndaa-blue-wave",
-    "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-    "https://www.theverge.com/tech/1041034/bambu-p3c-3d-printer-price-release-date",
-    "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial",
-    "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-    "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
-    "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-    "0208c308c552f1a4a059271957d567f2274cd346c9197aa3845cac29e0d29f22",
-    "02753834d7cadfb09502ff483bbfa482f4a503b477c99399ee960d657bc8236f",
-    "0a40ebda91c669bf356cdd5f5b9c2f4d81211d5ba5a75260c46d694d4ed0180a",
-    "0b9531d052d0f5f66c15c41ff94817eb327cfed8854048ead50cbdb1de02a590",
-    "13beca1f08f6159b7034a75f790e0fc735d4edbe0770603d8f11fdf6d17fdf65",
-    "15f6b62f22d6a8cc6b5668d5e3ae87982ca464ce3e46694f4318eea76587ccc8",
-    "1d1491b40e134272f19bcdf175deddbc9eb59d3d02b5743239b15ee28b371c41",
-    "1deb045d673f913b203a81d9c9a9f93c4e30820b8b30eac91562839ad05469d7",
-    "2076bb9b1297e8a29a3cfc630f683ef10034b378de0bcde26adbb280a1a2677c",
-    "221e8f4e677ad881055b0b3af2d609ca9db61501e328f8c2a6f02df4f26403ee",
-    "399f63c0204baa01adaa051616848dac8d0b4814b8a4116838f985f9ff9739ff",
-    "39de8df165b0af4f258a8ad1297e878c709758fff713c2d742a8b05f153acc54",
-    "3bd5e247103c524984ec9fa3805effa5d02497734f958c64e39fcb5a83b6792c",
-    "4187428faa1ce59db5e71393807e6cdc4662f0d1a5b272029c1f39cdce742752",
-    "498c42e4bf91ddb6e6c0d9107b30f5a9ef38656e50a405bd46aa80ee33f34989",
-    "50ea714900e50b19a63317fcda850154ee566256309a7d6e6cac7fd44c753058",
-    "58c9f8106dbe18fff42c38d6e7299ca843ed1f0b37440be62afcc804a94ddc2b",
-    "5cab5f2d590e70a29c87246fc5be7354723f999149493583f0f853e311c4d551",
-    "60190a158af987ba8b12a34f186998bb9dd2ba24c31f70f02adcc45cbce9ed41",
-    "60bdb8274f80066cc0214328f03128c8289b823b7a437705b990e62ce6e66eaf",
-    "62bb82ed60d8dc2ad74473f2d78d259a973594cebae73d950c43ad695bc20e09",
-    "6559d8867ac971abda8ea5da3042c7363283ac7762e22cd844935773563c5f45",
-    "6941f0c5b8efdf77c600c749ba7c6414f13accbc26e11b5482cce06f9e8ec69c",
-    "7139aee708e49daaee632e30118b0bb5ade6a14e5acdd323393a6ab64805e66f",
-    "7dffb87894f7be7910018b80c9a8ae2d0809780c9e706390005da253564fa153",
-    "7e97316d03cea6f038831c2041f54d0458516b866717a37a72fcfc50f148c70c",
     "80af85c1fb0937049c87f7c7626fa768015b292401d40ce4a70307a94345084e",
     "86f656a4ebc37c5a41f353222e45bab1f8c9cf32bef5fe3fe313526885eae04a",
     "88447ca3cdce55ff5723b1b66367c5c86fac7d4855146ce71c729b754157e374",
@@ -5000,30 +4950,59 @@
     "f4c65463e77afd2412fec069c4a65c92b0a279df3b073161abf87eb63fac82fa",
     "fa2cd902e54de7216f4a6f2df8e3413dd861f15a8feeed056d6fce9308d5ced8",
     "fde19a656de2d1c89149c231107a5da0598d66488d81966d05d6f62d648c7a05",
-    "fe2ec22493f340bcf6eccff1b70923f69b70322b8fd97cac92e622b5a21d2af5"
+    "fe2ec22493f340bcf6eccff1b70923f69b70322b8fd97cac92e622b5a21d2af5",
+    "78c1d03aad4d99b8f81589862b8f303db14deb4e341c2b67faf7970676dae007",
+    "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+    "9b9ab1e1d5da9ff86ad331f07e6112443232cc68f498c45869e4c48b97c34ad5",
+    "9d1bb8882255ee3249d0e0830ddd47d56c682d5bd1f758e8822732af246b32e1",
+    "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
+    "https://www.engadget.com/2320174/how-to-clear-cache-fire-tv/",
+    "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
+    "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+    "f6320b5811827e8cbc09268bdafcd677667f09c60d16a92b17b331131df7eab9",
+    "https://www.engadget.com/2320284/how-block-ai-slop-spam-social-media-platforms/",
+    "https://www.engadget.com/2320357/why-faa-doesnt-want-airpods-in-luggage/",
+    "https://www.engadget.com/2321241/how-much-replace-tesla-battery-out-of-warranty/",
+    "https://www.engadget.com/2325643/the-infamous-gta-6-hacker-has-been-released-after-pleading-guilty/",
+    "https://www.engadget.com/2326365/uber-and-lucid-start-testing-fully-driverless-rides-for-their-robotaxis-in-san-francisco/",
+    "https://www.engadget.com/2326638/commerce-department-adds-megaspeed-to-trade-blacklist/",
+    "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+    "cba37f79487382d2eb03dc73966329f71b20da983140fe69b5dcc799d68a83b9",
+    "https://www.engadget.com/2327763/whatsapp-is-testing-stickers-with-sound/",
+    "https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/",
+    "https://www.engadget.com/2328630/state-ags-are-trying-to-stop-characterai-from-auctioning-off-users-chat-histories/",
+    "https://www.engadget.com/2329049/x-is-adding-its-first-ever-parental-controls/",
+    "https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/",
+    "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+    "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+    "https://www.theverge.com/gadgets/1042841/apple-airtag-2-black-friday-deal-2026-sale",
+    "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
+    "0208c308c552f1a4a059271957d567f2274cd346c9197aa3845cac29e0d29f22",
+    "02753834d7cadfb09502ff483bbfa482f4a503b477c99399ee960d657bc8236f",
+    "abd97f497f3a05df9107e1ce79f7f6b2a46ce6ae2a50de0a3c266829eb23dfef",
+    "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
+    "https://www.theverge.com/news/1043078/x-parental-controls-features",
+    "https://www.theverge.com/policy/1041568/fisa-ndaa-blue-wave",
+    "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+    "https://www.theverge.com/tech/1041034/bambu-p3c-3d-printer-price-release-date",
+    "https://www.theverge.com/tech/1041820/huawei-guilty-trade-secrets-trial",
+    "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+    "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
+    "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
+    "0a40ebda91c669bf356cdd5f5b9c2f4d81211d5ba5a75260c46d694d4ed0180a",
+    "0b9531d052d0f5f66c15c41ff94817eb327cfed8854048ead50cbdb1de02a590",
+    "13beca1f08f6159b7034a75f790e0fc735d4edbe0770603d8f11fdf6d17fdf65",
+    "15f6b62f22d6a8cc6b5668d5e3ae87982ca464ce3e46694f4318eea76587ccc8",
+    "1d1491b40e134272f19bcdf175deddbc9eb59d3d02b5743239b15ee28b371c41",
+    "1deb045d673f913b203a81d9c9a9f93c4e30820b8b30eac91562839ad05469d7",
+    "2076bb9b1297e8a29a3cfc630f683ef10034b378de0bcde26adbb280a1a2677c",
+    "221e8f4e677ad881055b0b3af2d609ca9db61501e328f8c2a6f02df4f26403ee",
+    "399f63c0204baa01adaa051616848dac8d0b4814b8a4116838f985f9ff9739ff",
+    "39de8df165b0af4f258a8ad1297e878c709758fff713c2d742a8b05f153acc54",
+    "3bd5e247103c524984ec9fa3805effa5d02497734f958c64e39fcb5a83b6792c",
+    "4187428faa1ce59db5e71393807e6cdc4662f0d1a5b272029c1f39cdce742752"
   ],
   "published_stories": [
-    {
-      "title": "How to use your phone to find hidden cameras",
-      "summary": "When you feel wary, a quick check might provide some peace of mind.",
-      "url": "https://www.engadget.com/2300439/how-to-use-phone-find-hidden-cameras/",
-      "display_title": "چگونه با استفاده از تلفن همراه خود دوربین‌های مخفی را پیدا کنیم؟",
-      "display_summary": "نگرانی درباره وجود دوربین‌های مخفی در اقامتگاه‌های اجاره‌ای کوتاه مدت مانند ایربنبی (Airbnb) و ویه‌آربو (Vrbo) رو به افزایش است. کارشناسان پیشنهاد می‌کنند با استفاده از چراغ قوه، دوربین گوشی و برنامه‌های اسکن شبکه، محیط اطراف را برای یافتن این تجهیزات بررسی کنید."
-    },
-    {
-      "title": "Ferrari’s controversial Luce EV is sold out for 2027",
-      "summary": "The Luce, Ferrari's first electric car and one of its most polarizing models, is \"fully allocated\" through 2027, according to CEO Benedetto Vigna.",
-      "url": "https://techcrunch.com/2026/11/03/ferraris-controversial-luce-ev-is-sold-out-for-2027/",
-      "display_title": "خودروی الکتریکی جنجالی فراری مدل لوس تا سال ۲۰۲۷ کاملاً پیش‌فروش شد",
-      "display_summary": "خودروی الکتریکی «لوس (Luce)» شرکت فراری که نخستین خودروی برقی این خودروساز ایتالیایی به شمار می‌رود، با وجود انتقادهای اولیه، تمامی ظرفیت تولید خود تا پایان سال ۲۰۲۷ را پیش‌فروش کرد. به گفته «بندتو ویگنا (Benedetto Vigna)»، مدیرعامل فراری، تقاضا برای این محصول با قیمت پایه حدود ۶۱۵ هزار دلار بسیار فراتر از انتظار بوده است."
-    },
-    {
-      "title": "With World of Warcraft: Forever, Blizzard had to reconnect with what made WoW great in the first place",
-      "summary": "Making World of Warcraft: Forever was a unique challenge for Blizzard's developers.",
-      "url": "https://www.engadget.com/2305373/world-of-warcraft-forever-blizzard-had-to-reconnect-with-what-made-wow-great-in-the-first-place/",
-      "display_title": "بازی «ورلد آو وارکرفت: فوراور» (World of Warcraft: Forever): چالش بلیزارد برای بازگشت به ریشه‌های اصیل",
-      "display_summary": "شرکت بلیزارد (Blizzard) با توسعه نسخه جدید «ورلد آو وارکرفت: فوراور» (World of Warcraft: Forever) با چالش بزرگی برای بازنگری در طراحی‌های گذشته و احیای حس و حال نسخه کلاسیک سال ۲۰۰۴ روبه‌رو است. این بازی که به عنوان یک نسخه ریمستر و گسترش‌یافته از دوران کلاسیک شناخته می‌شود، با بیش از ۱۰۰۰ ماموریت جدید و تغییرات ساختاری تلاش می‌کند انتظارات بالای طرفداران را برآورده کند."
-    },
     {
       "title": "What does the H+ symbol mean on your Samsung phone?",
       "summary": "The status bar of your smartphone is littered with arcane symbols that are mostly undecipherable. We all know what 4G and 5G are, so what is H+?",
@@ -8502,42 +8481,30 @@
       "url": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
       "display_title": "چرا اتصال به برق برای بهترین عملکرد اجرای بازی در لپ‌تاپ‌ها ضروری است؟",
       "display_summary": "اجرای بازی‌های ویدیویی روی لپ‌تاپ‌های گیمینگ بدون اتصال به آداپتور برق باعث افت چشمگیر عملکرد سخت‌افزاری می‌شود. این محدودیت عمدتاً به دلیل تفاوت در میزان توان خروجی باتری و نیاز شدید پردازنده‌ها به انرژی و همچنین تنظیمات مصرف انرژی شرکت‌های سازنده است."
+    },
+    {
+      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+      "summary": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+      "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+      "display_title": "چرا تعویض خمیر حرارتی رایانه اهمیت دارد و چه زمانی باید این کار را انجام داد؟",
+      "display_summary": "خمیر حرارتی یکی از اجزای حیاتی اما اغلب فراموش‌شده در سخت‌افزار رایانه است که وظیفه انتقال حرارت از پردازنده به خنک‌کننده را بر عهده دارد. با گذشت زمان، این ماده خشک یا فرسوده می‌شود و عدم توجه به تعویض آن می‌تواند باعث افت عملکرد، داغ شدن بیش از حد و آسیب به قطعات سیستم شود."
+    },
+    {
+      "title": "The one PC part you should never buy used or refurbished",
+      "summary": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
+      "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+      "display_title": "تنها قطعه از رایانه شخصی (PC) که هرگز نباید دست‌دوم یا بازسازی‌شده بخرید",
+      "display_summary": "خرید قطعات دست‌دوم رایانه شخصی (PC) راهی عالی برای صرفه‌جویی در هزینه‌ها است، اما کارشناسان هشدار می‌دهند که واحد منبع تغذیه (PSU) هرگز نباید دست‌دوم یا بازسازی‌شده خریداری شود. خطرات ناشی از خرابی این قطعه می‌تواند به از بین رفتن کل سیستم رایانه منجر شود و ارزش تخفیف اولیه را ندارد."
+    },
+    {
+      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
+      "summary": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
+      "url": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
+      "display_title": "معرفی ۱۰ اپلیکیشن برتر متا کوئست که نحوه استفاده از هدست واقعیت مجازی را متحول می‌کنند",
+      "display_summary": "هدست‌های واقعیت مجازی متا کوئست ۳ (Meta Quest 3) و کوئست ۳اس (Quest 3S) فراتر از ابزارهای صرفاً گیمینگ هستند و طیف وسیعی از اپلیکیشن‌ها برای ورزش، سرگرمی، سفر و آموزش برای آن‌ها عرضه شده است. این گزارش به بررسی ۱۰ اپلیکیشن برتر این پلتفرم می‌پردازد که می‌توانند تجربه کاربری از هدست را به شکل چشمگیری ارتقا دهند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:0027e4a1d292e51621fcf4dbccb9599f77667c3c00106c620ca948a5b42c79d5",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-      "message": "<b>📰 عرضه اولیه سهام شرکت انتروپیک (Anthropic) می‌تواند ۱۵۶ میلیارد دلار به امور خیریه اختصاص دهد</b>\n\nعرضه اولیه سهام شرکت انتروپیک (Anthropic) علاوه بر ایجاد ثروت برای افراد، می‌تواند به یک منبع مالی عظیم ۱۵۶ میلیارد دلاری برای امور خیریه و نهادهای حمایتی تبدیل شود. این مبلغ شامل سهام صندوق منافع عمومی، تعهدات کارکنان و کمک‌های تطبیقی خود شرکت خواهد بود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>عرضه اولیه سهام (IPO) شرکت هوش مصنوعی انتروپیک (Anthropic) فراتر از سودآوری مالی برای سهامداران، پتانسیل تبدیل شدن به یکی از بزرگترین رویدادهای بشردوستانه تاریخ فناوری را دارد. با توجه به ریشه‌های رهبری این شرکت در جنبش نیکوکاری مؤثر (Effective Altruism)، ساختار این عرضه اولیه به گونه‌ای طراحی شده است که بخش قابل‌توجهی از درآمدهای حاصل از آن به امور خیریه و عام‌المنفعه اختصاص یابد. بر اساس جزئیات منتشرشده، صندوق منافع عمومی شرکت انتروپیک (Anthropic Public Benefit Fund) که ساختاری مشابه با بنیاد شرکت اوپن‌ای‌آی (OpenAI) دارد، ۵ درصد از سهام شرکت معادل حدود ۸۵۰ میلیون سهم را به خود اختصاص داده است. با توجه به قیمت فعلی هر سهم در بازار که در حدود ۹۵ دلار برآورد می‌شود، ارزش این اندوخته به حدود ۸۰ میلیارد دلار می‌رسد. همچنین، در صورت تداوم رشد چشمگیر شرکت، انتروپیک متعهد شده است که با هر بار افزایش ۵۰ درصدی ارزش سهام نسبت به قیمت عرضه اولیه، ۲ درصد دیگر به این صندوق اضافه کند. منابع مالی این صندوق قرار است صرف پژوهش‌ها و فعالیت‌های مرتبط با توسعه ایمن هوش مصنوعی و به حداکثر رساندن مزایای آن برای بشریت شود. از جمله نخستین اقدامات این صندوق، اختصاص ۲۰۰ میلیون دلار برای مطالعه تأثیر هوش مصنوعی بر نیروی کار بوده است. علاوه بر این، کارکنان انتروپیک نیز سهم قابل‌توجهی از سهام خود را برای اهداف بشردوستانه به انتخاب خود اختصاص داده‌اند و شرکت نیز برنامه‌ای برای تطبیق مالی این کمک‌ها (Matching) با ضریب ۱ به ۱ برای کارکنان جدیدتر و ۳ به ۱ برای کارکنان باسابقه تدوین کرده است. برآوردهای اولیه نشان می‌دهد که مجموع تعهدات کارکنان و کمک‌های تطبیقی شرکت انتروپیک (Anthropic) به حدود ۷۶ میلیارد دلار می‌رسد که در کنار سرمایه ۸۰ میلیارد دلاری صندوق منافع عمومی، رقم خیره‌کننده ۱۵۶ میلیارد دلار را به عنوان پتانسیل کل مشارکت‌های بشردوستانه ثبت می‌کند. این رقم قابل‌توجه، معادل حدود یک چهارم کل کمک‌های مالی خیریه در ایالات متحده آمریکا است. کارشناسان پیش‌بینی می‌کنند که این بودجه‌های کلان به نهادها و سازمان‌های پژوهشی فعال در حوزه ایمنی هوش مصنوعی و مؤسسات نیکوکاری شناخته‌شده مانند لانگ‌ویو فیلانترپی (Longview Philanthropy)، گی‌ول (GiveWell)، کوآرانتاین گیوینگ (Coefficient Giving)، انستیتو فورسایت (Foresight Institute) و گیو وات وی کن (Giving What We Can) تزریق شود. با این حال، تحقق کامل این رقم منوط به پایبندی کارکنان به تعهدات خود و زمان‌بندی دقیق عرضه سهام و اهدای آن‌ها خواهد بود.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256664479.jpg?resize=1200,800",
-      "status": "sent",
-      "title": "Anthropic’s IPO could deliver $156B to charity",
-      "summary": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion.",
-      "display_title": "عرضه اولیه سهام شرکت انتروپیک (Anthropic) می‌تواند ۱۵۶ میلیارد دلار به امور خیریه اختصاص دهد",
-      "display_summary": "عرضه اولیه سهام شرکت انتروپیک (Anthropic) علاوه بر ایجاد ثروت برای افراد، می‌تواند به یک منبع مالی عظیم ۱۵۶ میلیارد دلاری برای امور خیریه و نهادهای حمایتی تبدیل شود. این مبلغ شامل سهام صندوق منافع عمومی، تعهدات کارکنان و کمک‌های تطبیقی خود شرکت خواهد بود."
-    },
-    {
-      "key": "url:64bcb78bd0fe22bcaaae47f3dd77e6778ad01a393b466e79b6fbeae743f7e4aa",
-      "url": "https://www.engadget.com/2322205/ubisoft-lays-off-166-more-workers-opens-a-generative-ai-studio/",
-      "message": "<b>📰 یوبی‌سافت (Ubisoft) از اخراج ۱۶۶ کارمند دیگر و تأسیس استودیوی هوش مصنوعی مولد خبر داد</b>\n\nشرکت بازی‌سازی یوبی‌سافت (Ubisoft) در ادامه روند تعدیل نیروهای خود، ۱۶۶ کارمند دیگر را در استودیوهای مونترال و کبک اخراج کرد. همزمان با این تعدیل نیرو، این شرکت از راه‌اندازی یک زیرمجموعه جدید به نام مادربرین (Motherbrain) با تمرکز بر نوآوری در گیم‌پلی مبتنی بر هوش مصنوعی مولد خبر داده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت بازی‌سازی فرانسوی یوبی‌سافت (Ubisoft) در ادامه چالش‌های مالی و ساختاری خود، از اخراج ۱۶۶ نیروی کار دیگر در استودیوهای واقع در مونترال (Montreal) و کبک (Quebec City) خبر داد. بر اساس گزارش‌های منتشر شده، این تعدیل نیرو بیشتر بخش‌های تولید و پشتیبانی را در بر می‌گیرد که با پروژه‌های لغو شده یا بازنگری‌شده در ارتباط بوده‌اند. این اخراج‌ها در حالی صورت می‌گیرد که یوبی‌سافت پیش‌تر نیز در ماه ژانویه (January) دست به تعدیل نیرو زده بود و آمارها نشان می‌دهد که تعداد کل کارکنان این شرکت تنها بین ماه‌های آوریل (April) تا سپتامبر (September) حدود ۱۱۰۰ نفر کاهش یافته است. در میان اخراج‌های جدید، نام برخی از کارکنان استودیوی ونتیج (Vantage Studios) - شرکت مشترک با حمایت تنسنت (Tencent) که بر فرانچایزهای بزرگی مانند اساسینز کرید (Assassin&#x27;s Creed)، فار کرای (Far Cry) و رینبو سیکس (Rainbow Six) نظارت دارد - نیز به چشم می‌خورد. این تصمیمات در حالی اتخاذ شده که یوبی‌سافت در گزارش مالی اخیر خود از موفقیت تجاری بازسازی اساسینز کرید بلاک فلگ (Assassin&#x27;s Creed Black Flag) خبر داده و مدعی شده ساختار جدید شرکت در حال ارائه نتایج ملموس است؛ ادعایی که احتمالاً با واکنش منفی کارکنان اخراج‌شده مواجه خواهد شد. نکته قابل توجه این است که همزمان با این اخراج‌ها، یوبی‌سافت اعلام کرد در حال تأسیس یک زیرمجموعه جدید به نام مادربرین (Motherbrain) است که به‌طور اختصاصی روی «هوش مصنوعی برای نوآوری در گیم‌پلی» تمرکز خواهد کرد. تیم این استودیوی جدید پیش‌تر بازی تیم‌میتس (Teammates) را که به عنوان نخستین تجربه قابل بازی مبتنی بر هوش مصنوعی مولد یوبی‌سافت شناخته می‌شود، توسعه داده بودند. این وضعیت بحرانی تنها به یوبی‌سافت محدود نمی‌شود. صنعت بازی‌سازی این روزها شاهد ناامنی شغلی گسترده‌ای است؛ به طوری که حتی استودیوهایی مانند راک‌استار گیمز (Rockstar Games) و فایراکسیس (Firaxis) نیز با چالش‌های مشابهی روبرو هستند. با وجود فروش میلیارد دلاری بازی بسیار بزرگ اتومبیل‌دزدی بزرگ ۶ یا همان جی‌تی‌ای ۶ (Grand Theft Auto VI)، نگرانی درباره امنیت شغلی در میان توسعه‌دهندگان همچنان بالاست. نظرسنجی‌های اخیر نشان می‌دهد که یک سوم از کارکنان صنعت بازی در دو سال گذشته تجربه اخراج داشته‌اند و ۵۵ درصد از پاسخ‌دهندگان معتقدند که هوش مصنوعی مولد تأثیر منفی بر این صنعت گذاشته است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/ubisoft-lays-off-166-more-workers-opens-a-generative-ai-studio/l-intro-1795114771.jpg",
-      "status": "sent",
-      "title": "Ubisoft lays off 166 more workers, opens a generative AI studio",
-      "summary": "Even Rockstar developers fear layoffs, as GTA 6 rakes in billions of dollars.",
-      "display_title": "یوبی‌سافت (Ubisoft) از اخراج ۱۶۶ کارمند دیگر و تأسیس استودیوی هوش مصنوعی مولد خبر داد",
-      "display_summary": "شرکت بازی‌سازی یوبی‌سافت (Ubisoft) در ادامه روند تعدیل نیروهای خود، ۱۶۶ کارمند دیگر را در استودیوهای مونترال و کبک اخراج کرد. همزمان با این تعدیل نیرو، این شرکت از راه‌اندازی یک زیرمجموعه جدید به نام مادربرین (Motherbrain) با تمرکز بر نوآوری در گیم‌پلی مبتنی بر هوش مصنوعی مولد خبر داده است."
-    },
-    {
-      "key": "url:c82bfe9f57e7461a2a997e785504cd80e5334a00d3e7749f9bdff5bb51139b53",
-      "url": "https://www.engadget.com/2322144/anthropic-is-now-a-public-company-worth-more-than-1-trillion/",
-      "message": "<b>📰 شرکت انتروپیک (Anthropic) پس از عرضه اولیه بزرگ به ارزش بازار بیش از یک تریلیون دلار رسید</b>\n\nشرکت هوش مصنوعی انتروپیک (Anthropic) با انجام بزرگ‌ترین عرضه اولیه سهام در تاریخ وال‌استریت، رسماً به یک شرکت سهامی عام تبدیل شد و ارزش بازار آن از مرز یک تریلیون دلار عبور کرد. این رویداد در حالی رخ می‌دهد که بازار سهام فناوری با نگرانی‌هایی پیرامون مقررات آینده و تحولات شرکت انویدیا (NVIDIA) مواجه است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت هوش مصنوعی انتروپیک (Anthropic) در یک رویداد تاریخی، سهام خود را وارد بازار بورس کرد و به عنوان نخستین آزمایشگاه پیشرو هوش مصنوعی در جهان که سهامی عام می‌شود، شناخته شد. در جریان معاملات اولیه، ارزش بازار این شرکت حتی برای مدتی کوتاه از مرز ۲ تریلیون دلار نیز فراتر رفت و سپس در حدود ۱.۲۳ تریلیون دلار تثبیت شد. بر اساس گزارش‌های منتشرشده، سهام انتروپیک (Anthropic) با قیمت ۸۳ دلار عرضه شد و در آغاز معاملات با جهشی ۳۴ درصدی به قیمت ۱۱۱.۵ دلار رسید. در زمان نگارش این گزارش، ارزش هر سهم این شرکت در حدود ۹۵ دلار معامله می‌شود. این عرضه اولیه بزرگ‌ترین رخداد در نوع خود در تاریخ وال‌استریت به شمار می‌رود و آغاز بسیار امیدوارکننده‌ای را برای این شرکت رقم زده است. این موفقیت بزرگ در حالی به دست آمده است که سرمایه‌گذاران در ماه‌های اخیر نسبت به وضعیت کلی اکوسیستم هوش مصنوعی دچار تردید و اضطراب بوده‌اند. به عنوان نمونه، سهام شرکت انویدیا (NVIDIA) پس از استعفای مدیرعامل آن، «جنسن هوانگ (Jensen Huang)»، با روند نزولی روبرو شده است؛ این در حالی است که انویدیا (NVIDIA) اخیراً از رشد چشمگیر و دو برابری درآمد سه ماهه سوم خود به مبلغ ۱۱۵.۸ میلیارد دلار خبر داده بود. همچنین، پیروزی قاطع حزب دموکرات در انتخابات میان‌دوره‌ای ایالات متحده آمریکا باعث نگرانی سرمایه‌گذاران از احتمال وضع قوانین سخت‌گیرانه‌تر فدرال در حوزه هوش مصنوعی و مراکز داده از ماه ژانویه شده است. «دانیلا آمودی (Daniela Amodei)»، یکی از بنیان‌گذاران انتروپیک (Anthropic)، پیش از آغاز معاملات بازار و در واکنش به این دغدغه‌ها گفت: «به هرکسی که این مراسم را تماشا می‌کند و نسبت به هوش مصنوعی نگران است یا نمی‌داند چه آینده‌ای در انتظار اوست می‌گویم: این فناوری به شما نیاز دارد؛ نه به اعتماد یا استفاده شما، بلکه به صدای شما.» با این حال، پرسش اصلی این است که آیا انتروپیک (Anthropic) می‌تواند این شتاب و موفقیت را در بازار حفظ کند یا خیر. با توجه به گزارش‌هایی مبنی بر اینکه رقیب دیرینه آن، یعنی اوپن‌ای‌آی (OpenAI)، نیز برنامه‌ریزی برای عرضه اولیه سهام خود را در سال ۲۰۲۷ دنبال می‌کند و از سوی دیگر شرکت گوگل (Google) با قدرت به رقابت در حوزه مدل‌های پیشرفته بازگشته است، بازار هوش مصنوعی بیش از همیشه فشرده و رقابتی شده است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/anthropic-is-now-a-public-company-worth-more-than-1-trillion/l-intro-1795113508.jpg",
-      "status": "sent",
-      "title": "Anthropic is now a public company worth more than $1 trillion",
-      "summary": "The company was briefly valued at more than $2 trillion.",
-      "display_title": "شرکت انتروپیک (Anthropic) پس از عرضه اولیه بزرگ به ارزش بازار بیش از یک تریلیون دلار رسید",
-      "display_summary": "شرکت هوش مصنوعی انتروپیک (Anthropic) با انجام بزرگ‌ترین عرضه اولیه سهام در تاریخ وال‌استریت، رسماً به یک شرکت سهامی عام تبدیل شد و ارزش بازار آن از مرز یک تریلیون دلار عبور کرد. این رویداد در حالی رخ می‌دهد که بازار سهام فناوری با نگرانی‌هایی پیرامون مقررات آینده و تحولات شرکت انویدیا (NVIDIA) مواجه است."
-    },
     {
       "key": "url:4a00e88ad26b0eb41fe7503aecbed47f5d403a4971dba8aaafa5776c28225367",
       "url": "https://techcrunch.com/2026/11/19/u-k-government-forced-to-disclose-secret-apple-backdoor-order/",
@@ -9575,118 +9542,69 @@
     {
       "key": "url:eff9bcb4110a051921be4e947a1fb32d03022f3ec08cfbda85eac6ce9bfbd26b",
       "url": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia/",
+      "message": "<b>📰 کدام ایالت بیشترین تعداد مراکز داده فعال را در خود جای داده است؟</b>\n\nبر اساس بررسی‌ها، ایالت ویرجینیا (Virginia) بیشترین تعداد مراکز داده فعال را در ایالات متحده (United States) دارد که ریشه آن به تصمیمات اولیه اینترنت در دهه‌های گذشته بازمی‌گردد. با این حال، رشد چشمگیر این تأسیسات و ارتباط آن‌ها با توسعه هوش مصنوعی، چالش‌هایی همچون افزایش مصرف انرژی، آلودگی صوتی و اعتراضات مردمی را به همراه داشته است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در طول یک سال گذشته، مراکز داده (Data Centers) به یکی از بحث‌برانگیزترین موضوعات در سراسر ایالات متحده (United States) تبدیل شده‌اند. این ساختمان‌ها که از سرورها، تراشه‌ها، تجهیزات شبکه و سایر سخت‌افزارها انباشته شده‌اند، بخش مهمی از زیرساخت‌های پشت پرده انقلاب هوش مصنوعی (AI) را تشکیل می‌دهند و آینده‌ای با هوش مصنوعی گسترده‌تر، نیازمند مراکز داده بیشتری خواهد بود. با این حال، این تأسیسات جدید باید در جایی ساخته شوند و جوامع محلی فزاینده‌ای با استناد به نگرانی‌هایی نظیر مصرف آب، آلودگی صوتی، افزایش قبوض برق و سایر مسائل، با ساخت آن‌ها مقابله می‌کنند. بر اساس نظرسنجی مرکز تحقیقات پیو (Pew Research Center)، حدود ۴۹ درصد از آمریکایی‌ها معتقدند که مراکز داده تأثیر عمده منفی بر کیفیت زندگی ساکنان مجاور دارند. همچنین نظرسنجی مؤسسه گالوپ (Gallup) نشان می‌دهد که ۷۱ درصد با ایجاد یک مرکز داده هوش مصنوعی در منطقه محلی خود مخالف هستند. در انتخابات میان‌دوره‌ای نوامبر، رأی‌دهندگان از بیش از ۳۰ طرح محلی برای محدود کردن مراکز داده حمایت کردند. با وجود اینکه شاید در گذشته توجه زیادی به این تأسیسات نشده باشد، اما آن‌ها دهه‌هاست که وجود دارند. در واقع، طبق نقشه مرکز داده (Data Center Map) که نمای تعاملی از مراکز داده در سراسر جهان ارائه می‌دهد، تمرکز بسیار بالایی از این مراکز، یعنی حدود ۷۴۰ مورد، در ایالت ویرجینیا (Virginia) قرار دارد. رابطه ویرجینیا (Virginia) با مراکز داده به دهه‌ها قبل بازمی‌گردد. شهرستان لودون (Loudoun County) به‌ویژه شرکت‌های اولیه اینترنتی مانند ای‌اوال (AOL) را به خود جذب کرد؛ زیرا خطوط فیبر نوری برای یک تبادل اینترنتی اولیه به نام مائه-ایست (MAE-East) در دهه ۹۰ میلادی به این منطقه رسید. شرکت ای‌اوال (AOL) مقر خود را در اشبرن (Ashburn) در سال ۱۹۹۶ ساخت. در سال ۲۰۰۰، مدیر منطقه‌بندی این شهرستان حکم داد که مراکز داده می‌توانند مانند دفاتر اداری تلقی شوند، که این امر اجازه می‌داد آن‌ها بدون نیاز به جلسات عمومی یا بررسی‌های صلاحیتی در پارک‌های اداری ساخته شوند. تا سال ۲۰۰۷، این شهرستان به‌طور فعال شرکت‌های فناوری را به‌عنوان بخشی از برنامه توسعه اقتصادی خود جذب می‌کرد و در سال ۲۰۰۸، قانون‌گذاران ایالتی معافیت مالیاتی فروش روی تجهیزات مراکز داده را تصویب کردند که انگیزه دیگری برای ساخت‌وساز در این منطقه بود. توسعه بی‌سابقه مراکز داده در ویرجینیا (Virginia) هم مزایا و هم معایبی به همراه داشته است. بر اساس گزارش نیویورک تایمز (The New York Times)، شهرستان لودون (Loudoun County) در سال ۲۰۲۵ حدود ۱.۱ میلیارد دلار درآمد مالیاتی از تجهیزات کامپیوتری درون مراکز داده جمع‌آوری کرد. هیئت ناظران این شهرستان توانسته است مالیات بر دارایی مسکونی را کاهش دهد و بودجه‌ای را برای مدارس، خدمات اضطراری و جاده‌ها اختصاص دهد. با این حال، همه افراد نسبت به این مراکز داده حس مثبتی ندارند. قانون‌گذاران ایالتی درباره اینکه آیا شرکت‌ها از معافیت‌های مالیاتی بیش از حد بهره‌مند می‌شوند یا خیر، بحث کرده‌اند؛ به‌ویژه که نگرانی‌ها درباره افزایش هزینه‌های انرژی رو به رشد است. در سال ۲۰۲۶، مقامات مالیاتی یک مالیات جدید بر مصرف برق مراکز داده تصویب کردند که سقف آن ۶۰۰ میلیون دلار در سال تعیین شده و تا ژوئن ۲۰۲۸ اجرا خواهد شد. قانون‌گذاران همچنین مقررات جدیدی پیرامون میزان مصرف آب و سطوح سر و صدا وضع کردند. برخی از ساکنان از سروصدای ژنراتورهای دیزلی و توربین‌های گازی مراکز داده در نزدیکی خانه‌هایشان شکایت کرده و کیفیت زندگی خود را در خطر دیده‌اند. در سال ۲۰۲۵، هیئت مدیره لودون (Loudoun County) همچنین رأی داد تا تأیید خودکار مراکز داده را متوقف کند و به جای آن یک استثنای ویژه الزامی شود که می‌تواند سرعت توسعه را کاهش دهد. حتی در قطبی مانند ویرجینیا (Virginia)، مراکز داده همچنان موضوعی جنجالی باقی مانده‌اند و پرسش‌های بازی درباره نحوه تنظیم مقررات ساخت‌وساز آن‌ها همزمان با رشد صنعت وجود دارد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think/l-intro-1796249950.jpg",
+      "status": "sent",
       "title": "The state with the most operational data centers probably isn't where you think",
       "summary": "One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.",
       "display_title": "کدام ایالت بیشترین تعداد مراکز داده فعال را در خود جای داده است؟",
-      "display_summary": "بر اساس بررسی‌ها، ایالت ویرجینیا (Virginia) بیشترین تعداد مراکز داده فعال را در ایالات متحده (United States) دارد که ریشه آن به تصمیمات اولیه اینترنت در دهه‌های گذشته بازمی‌گردد. با این حال، رشد چشمگیر این تأسیسات و ارتباط آن‌ها با توسعه هوش مصنوعی، چالش‌هایی همچون افزایش مصرف انرژی، آلودگی صوتی و اعتراضات مردمی را به همراه داشته است.",
-      "message": "<b>📰 کدام ایالت بیشترین تعداد مراکز داده فعال را در خود جای داده است؟</b>\n\nبر اساس بررسی‌ها، ایالت ویرجینیا (Virginia) بیشترین تعداد مراکز داده فعال را در ایالات متحده (United States) دارد که ریشه آن به تصمیمات اولیه اینترنت در دهه‌های گذشته بازمی‌گردد. با این حال، رشد چشمگیر این تأسیسات و ارتباط آن‌ها با توسعه هوش مصنوعی، چالش‌هایی همچون افزایش مصرف انرژی، آلودگی صوتی و اعتراضات مردمی را به همراه داشته است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در طول یک سال گذشته، مراکز داده (Data Centers) به یکی از بحث‌برانگیزترین موضوعات در سراسر ایالات متحده (United States) تبدیل شده‌اند. این ساختمان‌ها که از سرورها، تراشه‌ها، تجهیزات شبکه و سایر سخت‌افزارها انباشته شده‌اند، بخش مهمی از زیرساخت‌های پشت پرده انقلاب هوش مصنوعی (AI) را تشکیل می‌دهند و آینده‌ای با هوش مصنوعی گسترده‌تر، نیازمند مراکز داده بیشتری خواهد بود. با این حال، این تأسیسات جدید باید در جایی ساخته شوند و جوامع محلی فزاینده‌ای با استناد به نگرانی‌هایی نظیر مصرف آب، آلودگی صوتی، افزایش قبوض برق و سایر مسائل، با ساخت آن‌ها مقابله می‌کنند. بر اساس نظرسنجی مرکز تحقیقات پیو (Pew Research Center)، حدود ۴۹ درصد از آمریکایی‌ها معتقدند که مراکز داده تأثیر عمده منفی بر کیفیت زندگی ساکنان مجاور دارند. همچنین نظرسنجی مؤسسه گالوپ (Gallup) نشان می‌دهد که ۷۱ درصد با ایجاد یک مرکز داده هوش مصنوعی در منطقه محلی خود مخالف هستند. در انتخابات میان‌دوره‌ای نوامبر، رأی‌دهندگان از بیش از ۳۰ طرح محلی برای محدود کردن مراکز داده حمایت کردند. با وجود اینکه شاید در گذشته توجه زیادی به این تأسیسات نشده باشد، اما آن‌ها دهه‌هاست که وجود دارند. در واقع، طبق نقشه مرکز داده (Data Center Map) که نمای تعاملی از مراکز داده در سراسر جهان ارائه می‌دهد، تمرکز بسیار بالایی از این مراکز، یعنی حدود ۷۴۰ مورد، در ایالت ویرجینیا (Virginia) قرار دارد. رابطه ویرجینیا (Virginia) با مراکز داده به دهه‌ها قبل بازمی‌گردد. شهرستان لودون (Loudoun County) به‌ویژه شرکت‌های اولیه اینترنتی مانند ای‌اوال (AOL) را به خود جذب کرد؛ زیرا خطوط فیبر نوری برای یک تبادل اینترنتی اولیه به نام مائه-ایست (MAE-East) در دهه ۹۰ میلادی به این منطقه رسید. شرکت ای‌اوال (AOL) مقر خود را در اشبرن (Ashburn) در سال ۱۹۹۶ ساخت. در سال ۲۰۰۰، مدیر منطقه‌بندی این شهرستان حکم داد که مراکز داده می‌توانند مانند دفاتر اداری تلقی شوند، که این امر اجازه می‌داد آن‌ها بدون نیاز به جلسات عمومی یا بررسی‌های صلاحیتی در پارک‌های اداری ساخته شوند. تا سال ۲۰۰۷، این شهرستان به‌طور فعال شرکت‌های فناوری را به‌عنوان بخشی از برنامه توسعه اقتصادی خود جذب می‌کرد و در سال ۲۰۰۸، قانون‌گذاران ایالتی معافیت مالیاتی فروش روی تجهیزات مراکز داده را تصویب کردند که انگیزه دیگری برای ساخت‌وساز در این منطقه بود. توسعه بی‌سابقه مراکز داده در ویرجینیا (Virginia) هم مزایا و هم معایبی به همراه داشته است. بر اساس گزارش نیویورک تایمز (The New York Times)، شهرستان لودون (Loudoun County) در سال ۲۰۲۵ حدود ۱.۱ میلیارد دلار درآمد مالیاتی از تجهیزات کامپیوتری درون مراکز داده جمع‌آوری کرد. هیئت ناظران این شهرستان توانسته است مالیات بر دارایی مسکونی را کاهش دهد و بودجه‌ای را برای مدارس، خدمات اضطراری و جاده‌ها اختصاص دهد. با این حال، همه افراد نسبت به این مراکز داده حس مثبتی ندارند. قانون‌گذاران ایالتی درباره اینکه آیا شرکت‌ها از معافیت‌های مالیاتی بیش از حد بهره‌مند می‌شوند یا خیر، بحث کرده‌اند؛ به‌ویژه که نگرانی‌ها درباره افزایش هزینه‌های انرژی رو به رشد است. در سال ۲۰۲۶، مقامات مالیاتی یک مالیات جدید بر مصرف برق مراکز داده تصویب کردند که سقف آن ۶۰۰ میلیون دلار در سال تعیین شده و تا ژوئن ۲۰۲۸ اجرا خواهد شد. قانون‌گذاران همچنین مقررات جدیدی پیرامون میزان مصرف آب و سطوح سر و صدا وضع کردند. برخی از ساکنان از سروصدای ژنراتورهای دیزلی و توربین‌های گازی مراکز داده در نزدیکی خانه‌هایشان شکایت کرده و کیفیت زندگی خود را در خطر دیده‌اند. در سال ۲۰۲۵، هیئت مدیره لودون (Loudoun County) همچنین رأی داد تا تأیید خودکار مراکز داده را متوقف کند و به جای آن یک استثنای ویژه الزامی شود که می‌تواند سرعت توسعه را کاهش دهد. حتی در قطبی مانند ویرجینیا (Virginia)، مراکز داده همچنان موضوعی جنجالی باقی مانده‌اند و پرسش‌های بازی درباره نحوه تنظیم مقررات ساخت‌وساز آن‌ها همزمان با رشد صنعت وجود دارد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think/l-intro-1796249950.jpg",
-      "status": "sent"
+      "display_summary": "بر اساس بررسی‌ها، ایالت ویرجینیا (Virginia) بیشترین تعداد مراکز داده فعال را در ایالات متحده (United States) دارد که ریشه آن به تصمیمات اولیه اینترنت در دهه‌های گذشته بازمی‌گردد. با این حال، رشد چشمگیر این تأسیسات و ارتباط آن‌ها با توسعه هوش مصنوعی، چالش‌هایی همچون افزایش مصرف انرژی، آلودگی صوتی و اعتراضات مردمی را به همراه داشته است."
     },
     {
       "key": "url:ef0ce72a86b0aec84b4141c139abd452af2d0d4a02e8b6cfd929cca3bef1f682",
       "url": "https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix/",
+      "message": "<b>📰 دلایل رفتن ایمیل‌ها به پوشه اسپم و روش‌های رفع آن</b>\n\nبسیاری از کاربران با مشکل عدم دریافت ایمیل یا ورود پیام‌های ارسالی به پوشه اسپم (Spam) مواجه هستند. این گزارش به بررسی دلایل فنی فیلتر شدن ایمیل‌ها و راهکارهای جلوگیری از آن می‌پردازد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اگر تا به حال منتظر یک ایمیل مهم بوده‌اید که هرگز نرسیده یا به شما گفته شده که ایمیل ارسالی‌تان هرگز دریافت نشده است، اولین جایی که باید بررسی کنید پوشه اسپم (Spam) است. ایمیل‌ها به دلایل مختلفی راهی پوشه هرزنامه می‌شوند و در حالی که این موضوع می‌تواند بسیار ناامیدکننده باشد، راهکارهایی برای جلوگیری از بروز آن وجود دارد. برخی از دلایل اصلی هدایت ایمیل‌ها به پوشه اسپم مربوط به نحوه کارکرد فیلترهای هرزنامه است. تمام سرویس‌دهندگان بزرگ ایمیل دارای نوعی سیستم فیلترینگ هستند که برای بررسی و احراز هویت هر پیام ورودی طراحی شده‌اند. این سیستم‌ها عمدتاً با بررسی آدرس آی‌پی (IP Address) فرستنده، محتوای متن ایمیل و اجرای آزمون‌های احراز هویت برای تأیید اعتبار و شهرت آدرس فرستنده عمل می‌کنند. پیوست‌ها (Attachments) نیز در این بررسی‌ها به شدت زیر ذره‌بین قرار می‌گیرند، زیرا بدافزارها و سایر نرم‌افزارهای مشکوک اغلب در آن‌ها پنهان می‌شوند. حتی ایمیل‌هایی با پیوست‌ها یا لینک‌های قانونی نیز ممکن است به عنوان اسپم علامت‌گذاری شوند. برخی ایمیل‌ها همچنین حاوی لینک‌های مخربی هستند که می‌توانند به کلاه‌برداری‌های فیشینگ (Phishing) منجر شوند که یکی از رایج‌ترین انواع اسپم است. جلوگیری از ورود ایمیل به پوشه اسپم را می‌توان از چند طریق انجام داد. احراز هویت ایمیل متکی بر استانداردهای اس‌پی‌اف (SPF مخفف Sender Policy Framework)، دی‌کی‌آی‌ام (DKIM مخفف DomainKeys Identified Mail) و دی‌مارک (DMARC مخفف Domain-based Message Authentication, Reporting and Conformance) است و اگر از دامنه شخصی خود ایمیل ارسال می‌کنید، تأیید آن‌ها با سرویس‌هایی مانند پست‌مارک (Postmark) و پاوردی‌مارک (PowerDMARC) می‌تواند به بهبود تحویل‌پذیری ایمیل‌های شما کمک کند. سبک و محتوای ایمیل‌هایی که ارسال می‌کنید نیز بر ورود آن‌ها به صندوق ورودی اصلی (Inbox) یا پوشه اسپم تأثیر دارد. پیوست‌ها ممکن است دردسرآساز باشند، اما اجتناب از فایل‌های اجرایی، فایل‌های حجیم و فایل‌های فشرده (Zip) می‌تواند کمک‌کننده باشد. این موارد همگی زنگ خطرهای اصلی هستند که می‌توانند فیلترهای اسپم را فعال کنند؛ همان‌طور که ایمیل‌هایی با قالب‌بندی یا نگارش ضعیف چنین اثری دارند. چنین ایمیل‌هایی می‌توانند فیلترهای اسپم را به این باور برسانند که توسط یک شخص واقعی ارسال نشده‌اند یا نوعی کلاه‌برداری هستند. همچنین ابزارهای آنلاین مختلفی وجود دارند که می‌توانند بررسی کنند آیا آدرس ایمیل یا دامنه شما دارای اعتبار بدی است یا خیر. در صورت داشتن اعتبار منفی، هر ایمیلی که ارسال کنید شانس کمتری برای عبور از فیلتر اسپم خواهد داشت. ساختن یک اعتبار خوب بستگی به ارسال ایمیل‌هایی دارد که کاربران آن‌ها را باز کرده و با آن‌ها تعامل داشته باشند که این امر نقشی کلیدی در جلوگیری از ورود ایمیل‌های آینده به پوشه اسپم ایفا خواهد کرد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg",
+      "status": "sent",
       "title": "Here's why your emails might be going to spam (and how you can fix it)",
       "summary": "Your emails could be landing in spam without you ever knowing. Learn why filters flag messages and what can help your emails reach the inbox.",
       "display_title": "دلایل رفتن ایمیل‌ها به پوشه اسپم و روش‌های رفع آن",
-      "display_summary": "بسیاری از کاربران با مشکل عدم دریافت ایمیل یا ورود پیام‌های ارسالی به پوشه اسپم (Spam) مواجه هستند. این گزارش به بررسی دلایل فنی فیلتر شدن ایمیل‌ها و راهکارهای جلوگیری از آن می‌پردازد.",
-      "message": "<b>📰 دلایل رفتن ایمیل‌ها به پوشه اسپم و روش‌های رفع آن</b>\n\nبسیاری از کاربران با مشکل عدم دریافت ایمیل یا ورود پیام‌های ارسالی به پوشه اسپم (Spam) مواجه هستند. این گزارش به بررسی دلایل فنی فیلتر شدن ایمیل‌ها و راهکارهای جلوگیری از آن می‌پردازد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اگر تا به حال منتظر یک ایمیل مهم بوده‌اید که هرگز نرسیده یا به شما گفته شده که ایمیل ارسالی‌تان هرگز دریافت نشده است، اولین جایی که باید بررسی کنید پوشه اسپم (Spam) است. ایمیل‌ها به دلایل مختلفی راهی پوشه هرزنامه می‌شوند و در حالی که این موضوع می‌تواند بسیار ناامیدکننده باشد، راهکارهایی برای جلوگیری از بروز آن وجود دارد. برخی از دلایل اصلی هدایت ایمیل‌ها به پوشه اسپم مربوط به نحوه کارکرد فیلترهای هرزنامه است. تمام سرویس‌دهندگان بزرگ ایمیل دارای نوعی سیستم فیلترینگ هستند که برای بررسی و احراز هویت هر پیام ورودی طراحی شده‌اند. این سیستم‌ها عمدتاً با بررسی آدرس آی‌پی (IP Address) فرستنده، محتوای متن ایمیل و اجرای آزمون‌های احراز هویت برای تأیید اعتبار و شهرت آدرس فرستنده عمل می‌کنند. پیوست‌ها (Attachments) نیز در این بررسی‌ها به شدت زیر ذره‌بین قرار می‌گیرند، زیرا بدافزارها و سایر نرم‌افزارهای مشکوک اغلب در آن‌ها پنهان می‌شوند. حتی ایمیل‌هایی با پیوست‌ها یا لینک‌های قانونی نیز ممکن است به عنوان اسپم علامت‌گذاری شوند. برخی ایمیل‌ها همچنین حاوی لینک‌های مخربی هستند که می‌توانند به کلاه‌برداری‌های فیشینگ (Phishing) منجر شوند که یکی از رایج‌ترین انواع اسپم است. جلوگیری از ورود ایمیل به پوشه اسپم را می‌توان از چند طریق انجام داد. احراز هویت ایمیل متکی بر استانداردهای اس‌پی‌اف (SPF مخفف Sender Policy Framework)، دی‌کی‌آی‌ام (DKIM مخفف DomainKeys Identified Mail) و دی‌مارک (DMARC مخفف Domain-based Message Authentication, Reporting and Conformance) است و اگر از دامنه شخصی خود ایمیل ارسال می‌کنید، تأیید آن‌ها با سرویس‌هایی مانند پست‌مارک (Postmark) و پاوردی‌مارک (PowerDMARC) می‌تواند به بهبود تحویل‌پذیری ایمیل‌های شما کمک کند. سبک و محتوای ایمیل‌هایی که ارسال می‌کنید نیز بر ورود آن‌ها به صندوق ورودی اصلی (Inbox) یا پوشه اسپم تأثیر دارد. پیوست‌ها ممکن است دردسرآساز باشند، اما اجتناب از فایل‌های اجرایی، فایل‌های حجیم و فایل‌های فشرده (Zip) می‌تواند کمک‌کننده باشد. این موارد همگی زنگ خطرهای اصلی هستند که می‌توانند فیلترهای اسپم را فعال کنند؛ همان‌طور که ایمیل‌هایی با قالب‌بندی یا نگارش ضعیف چنین اثری دارند. چنین ایمیل‌هایی می‌توانند فیلترهای اسپم را به این باور برسانند که توسط یک شخص واقعی ارسال نشده‌اند یا نوعی کلاه‌برداری هستند. همچنین ابزارهای آنلاین مختلفی وجود دارند که می‌توانند بررسی کنند آیا آدرس ایمیل یا دامنه شما دارای اعتبار بدی است یا خیر. در صورت داشتن اعتبار منفی، هر ایمیلی که ارسال کنید شانس کمتری برای عبور از فیلتر اسپم خواهد داشت. ساختن یک اعتبار خوب بستگی به ارسال ایمیل‌هایی دارد که کاربران آن‌ها را باز کرده و با آن‌ها تعامل داشته باشند که این امر نقشی کلیدی در جلوگیری از ورود ایمیل‌های آینده به پوشه اسپم ایفا خواهد کرد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg",
-      "status": "sent"
+      "display_summary": "بسیاری از کاربران با مشکل عدم دریافت ایمیل یا ورود پیام‌های ارسالی به پوشه اسپم (Spam) مواجه هستند. این گزارش به بررسی دلایل فنی فیلتر شدن ایمیل‌ها و راهکارهای جلوگیری از آن می‌پردازد."
     },
     {
       "key": "url:d166575987a070e1b5b351364bf9d9b5ec32f979462497b1f2c2e7dea1721802",
       "url": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance/",
+      "message": "<b>📰 چرا اتصال به برق برای بهترین عملکرد اجرای بازی در لپ‌تاپ‌ها ضروری است؟</b>\n\nاجرای بازی‌های ویدیویی روی لپ‌تاپ‌های گیمینگ بدون اتصال به آداپتور برق باعث افت چشمگیر عملکرد سخت‌افزاری می‌شود. این محدودیت عمدتاً به دلیل تفاوت در میزان توان خروجی باتری و نیاز شدید پردازنده‌ها به انرژی و همچنین تنظیمات مصرف انرژی شرکت‌های سازنده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>لپ‌تاپ‌های گیمینگ (Gaming Laptops) به دلیل ترکیب سخت‌افزار قدرتمند و قابلیت حمل، انتخاب محبوب بسیاری از کاربران هستند. این سیستم‌ها به پردازنده‌های مرکزی و کارت‌های گرافیکی پیشرفته‌ای مجهز شده‌اند که از پس اجرای اکثر بازی‌های مدرن برمی‌آیند. با این حال، استفاده از آن‌ها بدون اتصال به پریز برق با یک محدودیت آشکار یعنی افت قابل‌توجه عملکرد مواجه می‌شود. این افت عملکرد نشانه خرابی باتری یا سخت‌افزار نیست، بلکه یک رفتار برنامه‌ریزی‌شده از سوی سازندگان برای افزایش طول عمر باتری و مدیریت مصرف انرژی است. قطعات لپ‌تاپ‌های گیمینگ شامل پردازنده مرکزی (CPU)، پردازنده گرافیکی (GPU)، صفحه‌نمایش با نرخ تازه‌سازی بالا و سیستم خنک‌کننده به انرژی مداوم نیاز دارند. یک شارژر دیواری می‌تواند توانی بیش از ۱۰۰ وات را به صورت پیوسته تأمین کند، در حالی که باتری معمولی لپ‌تاپ تنها حدود ۴۰ تا ۹۰ وات توان ارائه می‌دهد. دو دلیل اصلی برای کاهش عملکرد لپ‌تاپ‌های گیمینگ هنگام کار با باتری وجود دارد: حالت‌های مصرف انرژی (Power Modes) و نحوه تحویل توان. لپ‌تاپ‌های گیمینگ معمولاً دارای تنظیماتی هستند که به صورت خودکار بین حالت عملکرد بالا و ذخیره انرژی جابه‌جا می‌شوند. به عنوان مثال، تست‌های انجام‌شده توسط وب‌سایت «تامز گاید» (Tom&#x27;s Guide) نشان داد که لپ‌تاپ «الن‌ویر ۱۶» (Alienware 16) بازی «سایبرپانک ۲۰۷۷» (Cyberpunk 2077) را در حالت اتصال به برق با نرخ ۹۰ تا ۱۲۰ فریم بر ثانیه اجرا می‌کند، در حالی که این رقم روی باتری به ۵۵ تا ۷۰ فریم بر ثانیه کاهش می‌یابد. دلیل دوم به ساختار باتری‌های لیتیوم یون در لپ‌تاپ‌ها مربوط می‌شود. ظرفیت بسیاری از این باتری‌ها به دلیل محدودیت‌های قانونی سازمان هوانوردی فدرال (FAA) در سقف ۱۰۰ وات‌ساعت متوقف می‌شود. این ظرفیت محدود اجازه نمی‌دهد که دستگاه در پردازش‌های سنگین توان زیادی بکشد. علاوه بر این، بازی کردن بدون اتصال به برق باعث افزایش نرخ تخلیه باتری، افزایش تعداد چرخه‌های شارژ و در نتیجه فرسایش سریع‌تر باتری می‌شود. با این وجود، بازی کردن روی باتری کاملاً غیرممکن نیست. عناوین مستقل (Indie Games) سبک و بازی‌هایی که فشار کمتری به پردازنده‌ها می‌آورند، به خوبی اجرا می‌شوند. همچنین محدود کردن نرخ فریم به ۳۰ فریم بر ثانیه یا استفاده از فناوری‌های بهینه‌سازی شرکت‌هایی مانند «انویدیا» (NVIDIA) و «ای‌ام‌دی» (AMD) می‌تواند به تعادل میان عملکرد و عمر باتری کمک کند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance/l-intro-1796241201.jpg",
+      "status": "sent",
       "title": "Why plugging in your laptop always gives the best gaming performance",
       "summary": "Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.",
       "display_title": "چرا اتصال به برق برای بهترین عملکرد اجرای بازی در لپ‌تاپ‌ها ضروری است؟",
-      "display_summary": "اجرای بازی‌های ویدیویی روی لپ‌تاپ‌های گیمینگ بدون اتصال به آداپتور برق باعث افت چشمگیر عملکرد سخت‌افزاری می‌شود. این محدودیت عمدتاً به دلیل تفاوت در میزان توان خروجی باتری و نیاز شدید پردازنده‌ها به انرژی و همچنین تنظیمات مصرف انرژی شرکت‌های سازنده است.",
-      "message": "<b>📰 چرا اتصال به برق برای بهترین عملکرد اجرای بازی در لپ‌تاپ‌ها ضروری است؟</b>\n\nاجرای بازی‌های ویدیویی روی لپ‌تاپ‌های گیمینگ بدون اتصال به آداپتور برق باعث افت چشمگیر عملکرد سخت‌افزاری می‌شود. این محدودیت عمدتاً به دلیل تفاوت در میزان توان خروجی باتری و نیاز شدید پردازنده‌ها به انرژی و همچنین تنظیمات مصرف انرژی شرکت‌های سازنده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>لپ‌تاپ‌های گیمینگ (Gaming Laptops) به دلیل ترکیب سخت‌افزار قدرتمند و قابلیت حمل، انتخاب محبوب بسیاری از کاربران هستند. این سیستم‌ها به پردازنده‌های مرکزی و کارت‌های گرافیکی پیشرفته‌ای مجهز شده‌اند که از پس اجرای اکثر بازی‌های مدرن برمی‌آیند. با این حال، استفاده از آن‌ها بدون اتصال به پریز برق با یک محدودیت آشکار یعنی افت قابل‌توجه عملکرد مواجه می‌شود. این افت عملکرد نشانه خرابی باتری یا سخت‌افزار نیست، بلکه یک رفتار برنامه‌ریزی‌شده از سوی سازندگان برای افزایش طول عمر باتری و مدیریت مصرف انرژی است. قطعات لپ‌تاپ‌های گیمینگ شامل پردازنده مرکزی (CPU)، پردازنده گرافیکی (GPU)، صفحه‌نمایش با نرخ تازه‌سازی بالا و سیستم خنک‌کننده به انرژی مداوم نیاز دارند. یک شارژر دیواری می‌تواند توانی بیش از ۱۰۰ وات را به صورت پیوسته تأمین کند، در حالی که باتری معمولی لپ‌تاپ تنها حدود ۴۰ تا ۹۰ وات توان ارائه می‌دهد. دو دلیل اصلی برای کاهش عملکرد لپ‌تاپ‌های گیمینگ هنگام کار با باتری وجود دارد: حالت‌های مصرف انرژی (Power Modes) و نحوه تحویل توان. لپ‌تاپ‌های گیمینگ معمولاً دارای تنظیماتی هستند که به صورت خودکار بین حالت عملکرد بالا و ذخیره انرژی جابه‌جا می‌شوند. به عنوان مثال، تست‌های انجام‌شده توسط وب‌سایت «تامز گاید» (Tom&#x27;s Guide) نشان داد که لپ‌تاپ «الن‌ویر ۱۶» (Alienware 16) بازی «سایبرپانک ۲۰۷۷» (Cyberpunk 2077) را در حالت اتصال به برق با نرخ ۹۰ تا ۱۲۰ فریم بر ثانیه اجرا می‌کند، در حالی که این رقم روی باتری به ۵۵ تا ۷۰ فریم بر ثانیه کاهش می‌یابد. دلیل دوم به ساختار باتری‌های لیتیوم یون در لپ‌تاپ‌ها مربوط می‌شود. ظرفیت بسیاری از این باتری‌ها به دلیل محدودیت‌های قانونی سازمان هوانوردی فدرال (FAA) در سقف ۱۰۰ وات‌ساعت متوقف می‌شود. این ظرفیت محدود اجازه نمی‌دهد که دستگاه در پردازش‌های سنگین توان زیادی بکشد. علاوه بر این، بازی کردن بدون اتصال به برق باعث افزایش نرخ تخلیه باتری، افزایش تعداد چرخه‌های شارژ و در نتیجه فرسایش سریع‌تر باتری می‌شود. با این وجود، بازی کردن روی باتری کاملاً غیرممکن نیست. عناوین مستقل (Indie Games) سبک و بازی‌هایی که فشار کمتری به پردازنده‌ها می‌آورند، به خوبی اجرا می‌شوند. همچنین محدود کردن نرخ فریم به ۳۰ فریم بر ثانیه یا استفاده از فناوری‌های بهینه‌سازی شرکت‌هایی مانند «انویدیا» (NVIDIA) و «ای‌ام‌دی» (AMD) می‌تواند به تعادل میان عملکرد و عمر باتری کمک کند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance/l-intro-1796241201.jpg",
+      "display_summary": "اجرای بازی‌های ویدیویی روی لپ‌تاپ‌های گیمینگ بدون اتصال به آداپتور برق باعث افت چشمگیر عملکرد سخت‌افزاری می‌شود. این محدودیت عمدتاً به دلیل تفاوت در میزان توان خروجی باتری و نیاز شدید پردازنده‌ها به انرژی و همچنین تنظیمات مصرف انرژی شرکت‌های سازنده است."
+    },
+    {
+      "key": "url:78c1d03aad4d99b8f81589862b8f303db14deb4e341c2b67faf7970676dae007",
+      "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+      "summary": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+      "display_title": "چرا تعویض خمیر حرارتی رایانه اهمیت دارد و چه زمانی باید این کار را انجام داد؟",
+      "display_summary": "خمیر حرارتی یکی از اجزای حیاتی اما اغلب فراموش‌شده در سخت‌افزار رایانه است که وظیفه انتقال حرارت از پردازنده به خنک‌کننده را بر عهده دارد. با گذشت زمان، این ماده خشک یا فرسوده می‌شود و عدم توجه به تعویض آن می‌تواند باعث افت عملکرد، داغ شدن بیش از حد و آسیب به قطعات سیستم شود.",
+      "message": "<b>📰 چرا تعویض خمیر حرارتی رایانه اهمیت دارد و چه زمانی باید این کار را انجام داد؟</b>\n\nخمیر حرارتی یکی از اجزای حیاتی اما اغلب فراموش‌شده در سخت‌افزار رایانه است که وظیفه انتقال حرارت از پردازنده به خنک‌کننده را بر عهده دارد. با گذشت زمان، این ماده خشک یا فرسوده می‌شود و عدم توجه به تعویض آن می‌تواند باعث افت عملکرد، داغ شدن بیش از حد و آسیب به قطعات سیستم شود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در میان قطعات مختلف رایانه (PC)، خمیر حرارتی (Thermal Paste) ماده‌ای خاکستری‌رنگ و غالباً نادیده‌گرفته‌شده است که دقیقاً بین پردازنده و خنک‌کننده قرار می‌گیرد. از آنجا که این ماده نیاز به توجه مداوم ندارد، به راحتی فراموش می‌شود، اما عمر مشخصی دارد و پس از مدتی کارایی خود را از دست می‌دهد. خرابی خمیر حرارتی می‌تواند موجب افزایش دمای رایانه، کاهش سرعت پردازش، کار کردن مداوم فن‌ها با حداکثر توان و فرسودگی زودهنگام قطعات شود. حرارت تولید شده توسط پردازنده (CPU) باید از طریق درپوش فلزی یا همان پخش‌کننده حرارتی یکپارچه (IHS) به خنک‌کننده منتقل شود. اگرچه سطوح فلزی این قطعات صاف به نظر می‌رسند، اما در مقیاس میکروسکوپی دارای ناهمواری‌ها و شیارهایی هستند که هوا را به دام انداخته و مانع انتقال مناسب گرما می‌شوند. خمیر حرارتی وظیفه پر کردن این فضای خالی ناچیز را بر عهده دارد تا تبادل حرارت با بالاترین راندمان انجام گیرد. بدون وجود خمیر مناسب، تراشه‌های مدرن با افزایش دما مواجه شده و برای جلوگیری از آسیب دیدن، به ناچار سرعت خود را کاهش می‌دهند (Thermal Throttling). تعویض خمیر حرارتی فرآیندی تخصصی اما ساده است که با رعایت نکات ایمنی به راحتی در خانه انجام می‌شود. ابتدا باید با نصب نرم‌افزارهای نظارت بر دمای پردازنده (CPU)، وضعیت سیستم را زیر نظر بگیرید. اگر متوجه افزایش تدریجی دما، صدای بلندتر فن‌ها یا کند شدن سیستم شدید، خمیر حرارتی می‌تواند یکی از مقصران اصلی باشد. البته پیش از تعویض خمیر، باید ابتدا گردوغبار موجود روی هیت‌سینک و فن‌ها را پاک کنید و مطمئن شوید که فن‌ها و پمپ خنک‌کننده مایع به درستی کار می‌کنند. همچنین لازم به ذکر است که هر زمان خک‌کننده پردازنده را جدا می‌کنید، باید خمیر قبلی را به طور کامل تعویض نمایید؛ زیرا استفاده مجدد از خمیر قدیمی باعث ایجاد حباب‌های هوا و انتقال حرارت ضعیف می‌شود. هنگام انتخاب خمیر حرارتی جدید، نیازی به هزینه‌های گزاف برای مدل‌های بسیار لوکس نیست و گزینه‌های مقرون‌به‌صرفه برندهایی مانند آرکتیک (Arctic) و نوکتوا (Noctua) کارایی بسیار بالایی دارند. با این حال، برای دستگاه‌های کوچک‌تر مانند مینی‌پیسی‌ها و لپ‌تاپ‌ها (Laptops) که فضای تهویه محدودی دارند، خمیرهای رده‌بالاتر ممکن است تفاوت معناداری ایجاد کنند. در مقابل، استفاده از فلز مایع (Liquid Metal) به دلیل رسانایی الکتریکی و واکنش با آلومینیوم توصیهچندانی نمی‌شود و خطرات آن برای کاربران عادی بیشتر از مزایایش است. برای تعویض خمیر حرارتی، کافی است پس از خاموش کردن و از برق کشیدن رایانه، خنک‌کننده را با احتیاط باز کرده و خمیر کهنه را با الکل ایزوپروپیل (با خلوص ۹۰ درصد یا بالاتر) و یک دستمال بدون پرز از روی سطوح پاک کنید. پس از خشک شدن کامل سطوح، مقدار کمی خمیر حرارتی (به اندازه یک نخود) در مرکز پردازنده قرار دهید و از پخش کردن دستی آن خودداری کنید. سپس خنک‌کننده را با اعمال فشار یکنواخت و بستن پیچ‌ها به صورت ضربدری سر جای خود محکم کنید. در نهایت، رعایت این نکات ساده می‌تواند طول عمر سخت‌افزار شما را به شکل چشمگیری افزایش دهد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/why-its-important-to-change-your-pcs-thermal-paste-and-how-to-know-its-time/l-intro-1796320030.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:f6320b5811827e8cbc09268bdafcd677667f09c60d16a92b17b331131df7eab9",
+      "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
+      "title": "The one PC part you should never buy used or refurbished",
+      "summary": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
+      "display_title": "تنها قطعه از رایانه شخصی (PC) که هرگز نباید دست‌دوم یا بازسازی‌شده بخرید",
+      "display_summary": "خرید قطعات دست‌دوم رایانه شخصی (PC) راهی عالی برای صرفه‌جویی در هزینه‌ها است، اما کارشناسان هشدار می‌دهند که واحد منبع تغذیه (PSU) هرگز نباید دست‌دوم یا بازسازی‌شده خریداری شود. خطرات ناشی از خرابی این قطعه می‌تواند به از بین رفتن کل سیستم رایانه منجر شود و ارزش تخفیف اولیه را ندارد.",
+      "message": "<b>📰 تنها قطعه از رایانه شخصی (PC) که هرگز نباید دست‌دوم یا بازسازی‌شده بخرید</b>\n\nخرید قطعات دست‌دوم رایانه شخصی (PC) راهی عالی برای صرفه‌جویی در هزینه‌ها است، اما کارشناسان هشدار می‌دهند که واحد منبع تغذیه (PSU) هرگز نباید دست‌دوم یا بازسازی‌شده خریداری شود. خطرات ناشی از خرابی این قطعه می‌تواند به از بین رفتن کل سیستم رایانه منجر شود و ارزش تخفیف اولیه را ندارد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با توجه به قیمت بالای قطعاتی مانند کارت‌های گرافیک (GPUs) و حافظه‌های رم (RAM)، تعجبی ندارد که بسیاری از کاربران هنگام ساخت یا ارتقای رایانه شخصی (PC) خود به سراغ قطعات دست‌دوم یا بازسازی‌شده (Refurbished) بروند. محصولات بازشده از جعبه (Open-box) معمولاً ارزان‌تر هستند و عملکرد قابل قبولی ارائه می‌دهند، اما برخی قطعات به‌هیچ‌وجه ارزش ریسک کردن را ندارند. در حالی که خرید یک کارت گرافیک (GPU) یا کیس رایانه (Computer Case) دست‌دوم می‌تواند معامله‌ای اقتصادی باشد، واحد منبع تغذیه (PSU) قطعه‌ای است که نباید به‌هیچ‌وجه نسخه دست‌دوم آن را تهیه کرد. واحد منبع تغذیه (Power Supply Unit) تنها وظیفه تأمین انرژی قطعات سیستم را بر عهده ندارد، بلکه از رایانه شما در برابر نوسانات و خطرات الکتریکی محافظت می‌کند. منابع تغذیه بی‌کیفیت یا ارزان‌قیمت ممکن است جریان برق را به شکل ناپایدار یا بیش از حد به قطعات دیگر برسانند که این امر به ناپایداری سیستم و آسیب‌های طولانی‌مدت منجر می‌شود. به همین دلیل است که کارشناسان حوزه سخت‌افزار توصیه می‌کنند هرگز روی منبع تغذیه (PSU) صرفه‌جویی نکنید. واحدهای منبع تغذیه دست‌دوم یا به‌طور ضعیف بازسازی‌شده نیز خطرات مشابهی دارند. بررسی پایداری منبع تغذیه پیش از خرید دشوار است و فروشندگان ممکن است کابل‌های ناسازگار یا اشتباه را به خریدار تحویل دهند که این اشتباهات می‌تواند کل سیستم رایانه شما را نابود کند. خطر اصلی در خرید یک منبع تغذیه (PSU) دست‌دوم، به تاریخچه استفاده مالکان قبلی مربوط می‌شود. از آنجا که این قطعات به نرم‌افزار متکی نیستند، ردیابی تاریخچه استفاده از آن‌ها بسیار دشوار است. علاوه بر این، گارانتی بسیاری از قطعات دست‌دوم قابل انتقال به خریدار جدید نیست و در صورت بروز مشکل، تمام هزینه‌های تعمیر بر عهده خود کاربر خواهد بود. اگرچه واحدهای بازسازی‌شده توسط خرده‌فروشان معتبر ممکن است ایمن‌تر از مدل‌های دست‌دوم آزاد باشند، اما نگرانی‌ها درباره دوام قطعات و تضمین کیفیت آن‌ها همچنان پابرجاست. در نهایت، صرفه‌جویی اندک مالی با خرید منبع تغذیه دست‌دوم ارزش استرس و خطرات احتمالی برای سلامت کل سیستم را ندارد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:abd97f497f3a05df9107e1ce79f7f6b2a46ce6ae2a50de0a3c266829eb23dfef",
+      "url": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
+      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
+      "summary": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
+      "display_title": "معرفی ۱۰ اپلیکیشن برتر متا کوئست که نحوه استفاده از هدست واقعیت مجازی را متحول می‌کنند",
+      "display_summary": "هدست‌های واقعیت مجازی متا کوئست ۳ (Meta Quest 3) و کوئست ۳اس (Quest 3S) فراتر از ابزارهای صرفاً گیمینگ هستند و طیف وسیعی از اپلیکیشن‌ها برای ورزش، سرگرمی، سفر و آموزش برای آن‌ها عرضه شده است. این گزارش به بررسی ۱۰ اپلیکیشن برتر این پلتفرم می‌پردازد که می‌توانند تجربه کاربری از هدست را به شکل چشمگیری ارتقا دهند.",
+      "message": "<b>📰 معرفی ۱۰ اپلیکیشن برتر متا کوئست که نحوه استفاده از هدست واقعیت مجازی را متحول می‌کنند</b>\n\nهدست‌های واقعیت مجازی متا کوئست ۳ (Meta Quest 3) و کوئست ۳اس (Quest 3S) فراتر از ابزارهای صرفاً گیمینگ هستند و طیف وسیعی از اپلیکیشن‌ها برای ورزش، سرگرمی، سفر و آموزش برای آن‌ها عرضه شده است. این گزارش به بررسی ۱۰ اپلیکیشن برتر این پلتفرم می‌پردازد که می‌توانند تجربه کاربری از هدست را به شکل چشمگیری ارتقا دهند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>هدست واقعیت مجازی متا کوئست ۳ (Meta Quest 3) و مدل اقتصادی‌تر آن یعنی متا کوئست ۳اس (Meta Quest 3S) در حال حاضر فراتر از ابزارهای ساده برای اجرای بازی‌های ویدیویی شناخته می‌شوند. اگرچه عناوینی مانند بتمن: آرکام شادو (Batman: Arkham Shadow) توانمندی‌های گرافیکی و تعاملی این دستگاه‌ها را به نمایش گذاشته‌اند، اما پتانسیل واقعی این هدست‌ها در اپلیکیشن‌های کاربردی و تجربه‌های همه‌جانبه‌ای نهفته است که برای اهدافی فراتر از سرگرمی خالص توسعه یافته‌اند. با توجه به اینکه مدل‌های قدیمی‌تر متا کوئست (Meta Quest) به تدریج پشتیبانی خود را از دست می‌دهند، تمرکز کاربران بر روی قابلیت‌های نسل جدید معطوف شده است. یکی از شاخص‌ترین اپلیکیشن‌های این فهرست، دیسکورد (Discord) برای واقعیت مجازی است. این ابزار ارتباطی محبوب که سال‌ها میان بازی‌بازان جایگاه ویژه‌ای داشته است، اکنون به کاربران متا کوئست اجازه می‌دهد بدون نیاز به مرورگرها یا ترفندهای پیچیده، با دوستان خود گفتگو کرده و حتی گیم‌پلی خود را مستقیماً از داخل هدست استریم کنند. در همین حال، اپلیکیشن دسکتاپ مجازی (Virtual Desktop) با قیمت ۲۴.۹۹ دلار امکان دسترسی به کامپیوتر شخصی و تجربه محیط‌های مجازی شیک مانند پنت‌هاوس یا صندلی فرست‌کلاس هواپیما را فراهم می‌کند و به یکی از پرفروش‌ترین محصولات فروشگاه متا (Meta Store) تبدیل شده است. برای علاقه‌مندان به ورزش، اپلیکیشن ایستادیوم ایمرسیو اسپورتس (Xtadium Immersive Sports) زاویه دید منحصر‌به‌فردی از رویدادهای ورزشی لیگ‌های معتبری مانند ان‌بی‌ای (NBA) و یورو‌لیگ (EuroLeague) را ارائه می‌دهد. همچنین اپلیکیشن فیت‌ایکس‌آر (FitXR) با تبدیل تمرینات ورزشی و کاردیو به شکل بازی‌های تعاملی، به کاربران کمک می‌کند تا تناسب اندام خود را حفظ کنند. در بخش سرگرمی و بازی‌های رایانه‌ای، استیم لینک (Steam Link) به کاربران متا کوئست اجازه می‌دهد تا کتابخانه بازی‌های استیم (Steam) خود را مستقیماً روی هدست استریم کنند و عناوینی مانند هاف-لایف: الیکس (Half-Life: Alyx) را تجربه نمایند. سفر و آموزش نیز سهم بزرگی در میان این اپلیکیشن‌ها دارند. اپلیکیشن واندر (Wander) با بهره‌گیری از گوگل استریت ویو (Google Street View) و یکپارچه‌سازی با ویکی‌پدیا (Wikipedia)، امکان سفر مجازی به نقاط گوناگون کره زمین و حتی بازگشت به گذشته تاریخی شهرها را فراهم می‌کند. از سوی دیگر، اپلیکیشن اسکچ‌آر (SketchAR) ابزاری کاربردی برای هنرمندان خیابانی است تا نقاشی‌های دیواری را پیش از اجرا روی دیوارها پروژکت کنند. برای علاقه‌مندان به موسیقی، پیانویژن (PianoVision) با استفاده از فناوری هوش مصنوعی و ردیابی دست به عنوان یک معلم موسیقی مجازی عمل می‌کند. در نهایت، برنامه‌هایی مانند تریپ (TRIPP) برای مراقبه و آرامش‌بخشیدن به ذهن با مناظر خیره‌کننده و اسکای‌باکس وی‌آر (SkyBox VR) برای پخش انواع فایل‌های ویدیویی دو بعدی و سه‌بعدی و سینمای خانگی، فهرست برترین اپلیکیشن‌های متا کوئست را تکمیل می‌کنند. این ابزارها نشان می‌دهند که هدست‌های واقعیت مجازی در حال تبدیل شدن به ابزارهایی همه‌کاره برای زندگی روزمره هستند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/10-of-the-coolest-meta-quest-apps-that-could-change-how-you-use-the-headset/l-intro-1795551572.jpg",
       "status": "sent"
     }
   ],
-  "pending_news": [
-    {
-      "item_id": "78c1d03aad4d99b8f81589862b8f303db14deb4e341c2b67faf7970676dae007",
-      "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
-      "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
-      "summary": "One of your PC's most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/why-its-important-to-change-your-pcs-thermal-paste-and-how-to-know-its-time/l-intro-1796320030.jpg",
-      "published_at": "2026-12-07T01:30:00+00:00",
-      "categories": [
-        "Computing"
-      ]
-    },
-    {
-      "item_id": "9d1bb8882255ee3249d0e0830ddd47d56c682d5bd1f758e8822732af246b32e1",
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/gettyimages-2242326163.jpg?quality=90&strip=all",
-      "published_at": "2026-12-07T01:05:21+00:00",
-      "categories": [
-        "Creators",
-        "Law",
-        "News",
-        "Policy",
-        "Politics",
-        "Social Media",
-        "Tech",
-        "TikTok"
-      ]
-    },
-    {
-      "item_id": "9b9ab1e1d5da9ff86ad331f07e6112443232cc68f498c45869e4c48b97c34ad5",
-      "title": "What is screen discoloration and can it be fixed?",
-      "url": "https://www.engadget.com/2335037/what-is-screen-discoloration-fixes/",
-      "summary": "Tired of looking at a screen that's tinted yellow or pink? It's time to run some diagnostics to see if it's the display or something in your system's settings.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/what-is-screen-discoloration-and-can-it-be-fixed/l-intro-1796153179.jpg",
-      "published_at": "2026-12-07T01:00:00+00:00",
-      "categories": [
-        "Computing"
-      ]
-    },
-    {
-      "item_id": "f6320b5811827e8cbc09268bdafcd677667f09c60d16a92b17b331131df7eab9",
-      "title": "The one PC part you should never buy used or refurbished",
-      "url": "https://www.engadget.com/2334902/never-buy-used-refurbished-psu-pc-part/",
-      "summary": "There is one PC part you should never buy used or refurbished because the risk is not worth the discount and it may cause long-term damage to your device.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/the-one-pc-part-you-should-never-buy-used-or-refurbished/l-intro-1796154185.jpg",
-      "published_at": "2026-12-07T00:45:00+00:00",
-      "categories": [
-        "Accessories"
-      ]
-    },
-    {
-      "item_id": "cba37f79487382d2eb03dc73966329f71b20da983140fe69b5dcc799d68a83b9",
-      "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
-      "url": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
-      "summary": "Choosing between the Google Pixel Tag and Samsung Galaxy SmartTag 3? We break down how their designs, battery life, alerts and prices stack up.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/google-pixel-tag-vs-galaxy-smarttag-how-are-these-smart-trackers-different/l-intro-1796308396.jpg",
-      "published_at": "2026-12-07T00:30:00+00:00",
-      "categories": [
-        "Big Tech",
-        "Google",
-        "Samsung"
-      ]
-    },
-    {
-      "item_id": "abd97f497f3a05df9107e1ce79f7f6b2a46ce6ae2a50de0a3c266829eb23dfef",
-      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
-      "url": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
-      "summary": "The Meta Quest is popular for gaming, but it can also help you work out, get immersed in video, relax or even travel around the world with friends.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/10-of-the-coolest-meta-quest-apps-that-could-change-how-you-use-the-headset/l-intro-1795551572.jpg",
-      "published_at": "2026-12-07T00:15:00+00:00",
-      "categories": [
-        "Meta"
-      ]
-    }
-  ]
+  "pending_news": []
 }
