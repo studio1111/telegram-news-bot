@@ -1,86 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.theverge.com/tech/1011797/google-ai-universal-cart-shopping-tool-launch",
-    "https://www.theverge.com/tech/1012200/sony-made-a-5900-gold-plated-walkman-mp3-player",
-    "https://www.theverge.com/tech/1012206/google-ai-mode-overview-inline-links",
-    "https://www.theverge.com/transportation/1011653/volvo-nvidia-autonomous-driving-level-2-hands-free-urban",
-    "03fc74d1d18ed929755b7ba21f1ab890c3bfe147a2dfd607320af3ae92d86d16",
-    "0775a7193d28769fe4e109653f3243c399c3661bb44098d8ba542784d17ff2f9",
-    "0af17ebeff8d1c011536ee80d2acbc133e4f5278e8779cb6bad9a134c23447b5",
-    "0d0c7cd8d2d5c0717d80c4850aeee90e2c3e60c42ddb925883c0a05435151a37",
-    "0d67628a5456bcf0b754c267d89b9a6cc630edd72a95989c9ec6cd3d67ddf3b9",
-    "0e4cab16f490bc2e9b388c2878903d762e79698e5a77d18c88df3f5cfc24354c",
-    "11326d9b1c020ca27d6ef2eeeabf3259a135b84538b878385656abba6ab21670",
-    "196d82b07f7fa25748250da3c13497a525e07b167397aa0c870a957f15d17dd8",
-    "83d7700bd1845a74dfd6e4a431b71244322ee7587ef5633b7165509242bdee20",
-    "8541cdb6ff325e51649b41a2b22c99d2bad1202c04159ca00a3a6e8d459b4925",
-    "880b8f1721cf44ff5fdc1c1c75493e5137242bded2da445afbcdc5fc701eda48",
-    "89940eed9d7db4b5c01d8aaa25eed92f43d46e46a9bafbeea8d0112ca85e5347",
-    "95b118fcf002f151a282552fa0f85828f1280d6409f1cb7d2d0adb7389bbe344",
-    "98ab17de541c0803eefd3bd490d89e2ce4da6bf9b61c472949e993271bd33d57",
-    "9f9668ca4be1e19af0b361f5f4b16b60245ba01e22af9738db526ed75b6e4cc1",
-    "a2e9940ca35825d1ba9529ee0152dd1105a94a7718234214a98a5391a9af6016",
-    "aa82bb6c9da5efbb7e9b978584f3aa75bcc04b7a4cf83674f716dec1901aeda4",
-    "ae187bb47c5336b2089d490c4211805ba79b78bcdcb2635449ddbac2ec9baddb",
-    "b36a9bbf510efcb8b086a41b29a7c4f662901258b6dc61280edeea86bac67abc",
-    "b3aaaa071a24e0348781b768b16021f07581b90b65f32470994f2f65cf53abcf",
-    "b77c06d27f9c36f780a0871419800ccd045ad6312dabbba5c316108bf8dc47b6",
-    "https://www.engadget.com/2335589/why-ibm-stopped-making-pcs-thinkpads/",
-    "c17cabf17889734aca27f76a9eb2b16bc58f5ff25d5944b785b993deb0ba5931",
-    "c2b2ea817bd657ac98fd94da738821dbb32aedf5b6359ab98835e76c9ef5fd30",
-    "d1e3c6ef708c473dcba102d7169f506704a6d158aae0baf8b472ae86c5bd0a58",
-    "e07176f230689f9e9d70a280c57739ddd12ab2a20932f87d2606b849515193f9",
-    "e0c6500473dda85072b6a5b9f03e2a795e880255372d45f7b53da5f2a527c2ff",
-    "e367dce0a9eb2e74c4c2f626340fb6277db7dbd8018423b0d481db7f357aa98c",
-    "eb9427b536fa392bb5bc0c20bcbe9df9f103cf75116b218e81a42c8d4b4e84d8",
-    "ef1bd269f0e9100c52f903ae65bb2bcd3513a622dc9bfaebf116337b8230a173",
-    "fbb03a18e8c0cb57423a753052a1073a98140b8ca6573275190e098b2b3600d3",
-    "https://techcrunch.com/2026/10/15/ai-agents-are-coming-to-rivians-cars/",
-    "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-on-the-importance-of-failure-and-bouncing-back-from-it/",
-    "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need-to-use-apps/",
-    "https://techcrunch.com/2026/10/15/and-the-winner-of-startup-battlefield-at-disrupt-2026-is-intero-biosystems/",
-    "https://techcrunch.com/2026/10/15/anthropic-is-letting-metr-researchers-look-under-the-hood-with-employee-level-access/",
-    "https://techcrunch.com/2026/10/15/bluesky-expands-its-ai-powered-attie-app-to-let-anyone-build-websites-games-and-more/",
-    "https://techcrunch.com/2026/10/15/bluesky-wants-to-make-it-easier-to-buy-sell-and-fundraise-on-the-network/",
-    "https://techcrunch.com/2026/10/15/citizen-lab-says-governments-are-abusing-online-ads-to-hack-people-with-zero-click-spyware/",
-    "https://techcrunch.com/2026/10/15/googles-universal-cart-shopping-tool-launches-in-the-us/",
-    "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
-    "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
-    "https://techcrunch.com/2026/10/15/techcrunch-disrupt-2026-last-day/",
-    "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-    "130432f410c6e8260d5fe16ac977326ccaa12a606e50793f80f22be0a774e9b3",
-    "1b23b3b736faaab8fbc15bbd2305a591df975d4b08e5daf5af2afc5e336533c3",
-    "1b6a8af2625e28cc21753300c73e3687bc73f5fa471ea49946169627a8f86179",
-    "21fa85837392c7d41acafdc32fea8af55439dba227f5cf5ac9f586ca2ae9bcce",
-    "3d09c98ee8ddc4aa12d2eb9eefd92dd053b4177e53e37041ffa0db372ca67e92",
-    "https://www.engadget.com/2287331/youtube-audiobook-offering-rumor/",
-    "https://www.engadget.com/2287345/apple-i-hatfield-sells-for-1-15-million-at-auction/",
-    "https://www.engadget.com/2287376/mexico-president-signs-decree-tech-restrict-adult-content-minors/",
-    "https://www.engadget.com/2287518/tesla-roadster-launch-live-blog/",
-    "https://www.engadget.com/2287546/operas-lightweight-air-browser-is-back-unbothered-moisturized-in-its-lane/",
-    "https://www.engadget.com/2287714/microsoft-says-it-made-windows-11-zippier-especially-on-pcs-with-less-ram/",
-    "https://www.engadget.com/2287745/gulikit-tt-max-review/",
-    "https://www.engadget.com/2288294/the-uk-may-expand-the-bbc-license-fee-charging-residents-to-watch-streaming-services/",
-    "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/",
-    "https://www.engadget.com/2335580/used-parts-for-great-gaming-pc/",
-    "https://www.theverge.com/entertainment/1012438/hollywood-tech-backlash-you-can-see-everything-musk-the-social-reckoning-artificial",
-    "https://www.theverge.com/games/1011785/big-walk-house-house-microsoft-xbox-bds-boycott",
-    "https://www.theverge.com/policy/1012047/nvidia-apple-google-microsoft-amazon-meta-trump-ballroom",
-    "https://www.theverge.com/policy/1012445/donald-trump-ai-photo-white-house-rennovation-column",
-    "https://www.theverge.com/tech/1010727/eiliko-robot-hack-energize-lab",
-    "https://www.theverge.com/tech/1011384/e-ink-paper-color-kaleido-4-screen-upgrade-gamut-contrast-brightness",
-    "https://www.theverge.com/tech/1011705/nvidia-rtx-spark-everything-runs-on-arm",
-    "https://www.theverge.com/tech/1011938/muse-ai-data-friends-consent",
-    "https://www.theverge.com/tech/1011967/shellys-new-presence-sensor-simultaneously-detects-up-to-ten-people-without-a-camera",
-    "276e67540334a43160630e83713be32e28f15640521fcc9c8e8d88d7f5dbd9ff",
-    "35f013034f6bcc90f71bab87da6902753d895f4ed0597cf3f704befc0220a53c",
-    "42472b8017045258c8a688bd833ea78c424b95a66cf756ace4b5f5779106cad5",
-    "46a3d52cf5c71beebc8f1e6f09e3aaf0391f772bb7053f868c15dc9543af2ced",
-    "5173c742493c18f593e1f74000fe78bb18148d6397fbc2eeb195b2700a9f13ba",
-    "63302f8c24f7ae560838af1f50f1b3097e8b167b937e8ca3b81111a1772d6681",
-    "640eefb8be54ae9b3495188e7e8a905ee5c0f4962675ba0a42968492add611d4",
-    "66852a27bb67602d3792b9708e16e5cd6d5ca8a62b26dd3a2883e7be68c4e178",
     "6942eaedd05c97d34cbd56707c83639ad4259126d421dcff5b97d4b488daf984",
     "6a5ad3270e04e2df22e56829c80109d610349eb09c37f36b13ba589edc9d786a",
     "8a4a7fcda3b66f1c557d645e0a5fcd9e7b1fa44bae50e514c2dc273f7f39b368",
@@ -5000,30 +4920,89 @@
     "https://www.engadget.com/2287388/adobe-rebuilt-photoshop-and-premiere-for-nvidia-rtx-spark/",
     "https://www.engadget.com/2287417/citizenlab-details-new-spyware-triggered-by-online-advertising/",
     "https://www.engadget.com/2287833/meta-built-a-huge-open-weight-ai-model-for-macs-but-youll-need-1tb-of-ram-to-run-it/",
-    "https://www.engadget.com/2287913/trump-ballrooms-biggest-donors-were-overwelmingly-tech-and-telecom-companies/"
+    "https://www.engadget.com/2287913/trump-ballrooms-biggest-donors-were-overwelmingly-tech-and-telecom-companies/",
+    "217824de6d3b690676ba154e91ad63c4e7ed14fb4dcbdf4d311f847fe52c4f99",
+    "7c2e331a79d23ba55aba43afe61ab15e3792af559c4afe3d104817db5cf8ade2",
+    "a0c5d6c79ed6acfed9ee0999d15394c6d80651f9ec4e2fa91c86898f34d5aad2",
+    "f5654da95748455859eece09f360610bc2eb8634fac73c33161de831f8072f03",
+    "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
+    "https://www.engadget.com/2338026/how-spam-emails-come-from-own-email-address/",
+    "https://www.engadget.com/2338042/amazon-smart-home-speaker-alternatives/",
+    "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
+    "03fc74d1d18ed929755b7ba21f1ab890c3bfe147a2dfd607320af3ae92d86d16",
+    "0775a7193d28769fe4e109653f3243c399c3661bb44098d8ba542784d17ff2f9",
+    "0af17ebeff8d1c011536ee80d2acbc133e4f5278e8779cb6bad9a134c23447b5",
+    "0d0c7cd8d2d5c0717d80c4850aeee90e2c3e60c42ddb925883c0a05435151a37",
+    "e5a3965bdd4e8e98346b75d318279fa428891e34e36c5967939c7dda0b792e4b",
+    "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
+    "https://www.theverge.com/tech/1011797/google-ai-universal-cart-shopping-tool-launch",
+    "https://www.theverge.com/tech/1012200/sony-made-a-5900-gold-plated-walkman-mp3-player",
+    "https://www.theverge.com/tech/1012206/google-ai-mode-overview-inline-links",
+    "https://www.theverge.com/transportation/1011653/volvo-nvidia-autonomous-driving-level-2-hands-free-urban",
+    "0d67628a5456bcf0b754c267d89b9a6cc630edd72a95989c9ec6cd3d67ddf3b9",
+    "0e4cab16f490bc2e9b388c2878903d762e79698e5a77d18c88df3f5cfc24354c",
+    "11326d9b1c020ca27d6ef2eeeabf3259a135b84538b878385656abba6ab21670",
+    "196d82b07f7fa25748250da3c13497a525e07b167397aa0c870a957f15d17dd8",
+    "83d7700bd1845a74dfd6e4a431b71244322ee7587ef5633b7165509242bdee20",
+    "8541cdb6ff325e51649b41a2b22c99d2bad1202c04159ca00a3a6e8d459b4925",
+    "880b8f1721cf44ff5fdc1c1c75493e5137242bded2da445afbcdc5fc701eda48",
+    "89940eed9d7db4b5c01d8aaa25eed92f43d46e46a9bafbeea8d0112ca85e5347",
+    "95b118fcf002f151a282552fa0f85828f1280d6409f1cb7d2d0adb7389bbe344",
+    "98ab17de541c0803eefd3bd490d89e2ce4da6bf9b61c472949e993271bd33d57",
+    "5d120480757d7792d67ce7510932d6ed475956a74d2e3e64d0f457bc93c11b7b",
+    "9f9668ca4be1e19af0b361f5f4b16b60245ba01e22af9738db526ed75b6e4cc1",
+    "a2e9940ca35825d1ba9529ee0152dd1105a94a7718234214a98a5391a9af6016",
+    "aa82bb6c9da5efbb7e9b978584f3aa75bcc04b7a4cf83674f716dec1901aeda4",
+    "ae187bb47c5336b2089d490c4211805ba79b78bcdcb2635449ddbac2ec9baddb",
+    "b36a9bbf510efcb8b086a41b29a7c4f662901258b6dc61280edeea86bac67abc",
+    "b3aaaa071a24e0348781b768b16021f07581b90b65f32470994f2f65cf53abcf",
+    "b77c06d27f9c36f780a0871419800ccd045ad6312dabbba5c316108bf8dc47b6",
+    "c17cabf17889734aca27f76a9eb2b16bc58f5ff25d5944b785b993deb0ba5931",
+    "c2b2ea817bd657ac98fd94da738821dbb32aedf5b6359ab98835e76c9ef5fd30",
+    "https://www.engadget.com/2335589/why-ibm-stopped-making-pcs-thinkpads/",
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "d1e3c6ef708c473dcba102d7169f506704a6d158aae0baf8b472ae86c5bd0a58",
+    "e07176f230689f9e9d70a280c57739ddd12ab2a20932f87d2606b849515193f9",
+    "e0c6500473dda85072b6a5b9f03e2a795e880255372d45f7b53da5f2a527c2ff",
+    "e367dce0a9eb2e74c4c2f626340fb6277db7dbd8018423b0d481db7f357aa98c",
+    "eb9427b536fa392bb5bc0c20bcbe9df9f103cf75116b218e81a42c8d4b4e84d8",
+    "ef1bd269f0e9100c52f903ae65bb2bcd3513a622dc9bfaebf116337b8230a173",
+    "fbb03a18e8c0cb57423a753052a1073a98140b8ca6573275190e098b2b3600d3",
+    "https://techcrunch.com/2026/10/15/ai-agents-are-coming-to-rivians-cars/",
+    "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-on-the-importance-of-failure-and-bouncing-back-from-it/",
+    "https://techcrunch.com/2026/10/15/amazon-devices-chief-panos-panay-sees-a-future-where-ai-devices-replace-the-need-to-use-apps/",
+    "https://techcrunch.com/2026/10/15/and-the-winner-of-startup-battlefield-at-disrupt-2026-is-intero-biosystems/",
+    "https://techcrunch.com/2026/10/15/anthropic-is-letting-metr-researchers-look-under-the-hood-with-employee-level-access/",
+    "130432f410c6e8260d5fe16ac977326ccaa12a606e50793f80f22be0a774e9b3",
+    "1b23b3b736faaab8fbc15bbd2305a591df975d4b08e5daf5af2afc5e336533c3",
+    "1b6a8af2625e28cc21753300c73e3687bc73f5fa471ea49946169627a8f86179",
+    "21fa85837392c7d41acafdc32fea8af55439dba227f5cf5ac9f586ca2ae9bcce",
+    "31bcd10039defcf357d1d8e756bd198499cb922923bd19faa2e4dff29b91097b",
+    "https://techcrunch.com/2026/10/15/bluesky-expands-its-ai-powered-attie-app-to-let-anyone-build-websites-games-and-more/",
+    "https://techcrunch.com/2026/10/15/bluesky-wants-to-make-it-easier-to-buy-sell-and-fundraise-on-the-network/",
+    "https://techcrunch.com/2026/10/15/citizen-lab-says-governments-are-abusing-online-ads-to-hack-people-with-zero-click-spyware/",
+    "https://techcrunch.com/2026/10/15/googles-universal-cart-shopping-tool-launches-in-the-us/",
+    "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
+    "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
+    "https://techcrunch.com/2026/10/15/techcrunch-disrupt-2026-last-day/",
+    "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
+    "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+    "3d09c98ee8ddc4aa12d2eb9eefd92dd053b4177e53e37041ffa0db372ca67e92",
+    "https://www.engadget.com/2287331/youtube-audiobook-offering-rumor/",
+    "https://www.engadget.com/2287345/apple-i-hatfield-sells-for-1-15-million-at-auction/",
+    "https://www.engadget.com/2287376/mexico-president-signs-decree-tech-restrict-adult-content-minors/",
+    "https://www.engadget.com/2287518/tesla-roadster-launch-live-blog/",
+    "https://www.engadget.com/2287546/operas-lightweight-air-browser-is-back-unbothered-moisturized-in-its-lane/",
+    "https://www.engadget.com/2287714/microsoft-says-it-made-windows-11-zippier-especially-on-pcs-with-less-ram/",
+    "https://www.engadget.com/2287745/gulikit-tt-max-review/",
+    "https://www.engadget.com/2288294/the-uk-may-expand-the-bbc-license-fee-charging-residents-to-watch-streaming-services/",
+    "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/",
+    "https://www.engadget.com/2335580/used-parts-for-great-gaming-pc/",
+    "https://www.theverge.com/entertainment/1012438/hollywood-tech-backlash-you-can-see-everything-musk-the-social-reckoning-artificial",
+    "https://www.theverge.com/games/1011785/big-walk-house-house-microsoft-xbox-bds-boycott",
+    "https://www.theverge.com/policy/1012047/nvidia-apple-google-microsoft-amazon-meta-trump-ballroom"
   ],
   "published_stories": [
-    {
-      "title": "You can have a PlayStation arcade machine at home, but there's a huge caveat",
-      "summary": "The $1,000-plus price is only part of the problem.",
-      "url": "https://www.engadget.com/2307850/you-can-have-a-playstation-arcade-machine-at-home-but-theres-a-huge-caveat/",
-      "display_title": "کنسول آرکید سفارشی پلی‌استیشن با قیمت بیش از هزار دلار؛ حس نوستالژی با چالش‌های بزرگ",
-      "display_summary": "یک سازنده محلی کابی‌نت آرکید با طراحی و نشان‌های رسمی پلی‌استیشن (PlayStation) ساخته که با قیمت بیش از ۱۰۰۰ دلار به فروش می‌رسد. این دستگاه دست‌ساز با وجود ظاهر جذاب، دارای محدودیت‌های جدی در زمینه کنترلرها، نسبت تصویر و مسائل حقوقی است."
-    },
-    {
-      "title": "Ninja’s AutoBarista is impressively versatile, but one feature was a dealbreaker for me",
-      "summary": "The AutoBarista's \"Grind iQ\" technology allows the machine to analyze your coffee beans to inform how it pulls a shot of espresso.",
-      "url": "https://techcrunch.com/2026/11/08/ninjas-autobarista-is-impressively-versatile-but-one-feature-was-a-dealbreaker-for-me/",
-      "display_title": "بررسی دستگاه اسپرسوساز اتوماتیک نینجا اتوباریستا؛ همه‌کاره اما با یک نقص آزاردهنده",
-      "display_summary": "دستگاه اسپرسوساز هوشمند نینجا اتوباریستا (Ninja AutoBarista) با فناوری گریند آی‌کیو (Grind iQ) به کاربران اجازه می‌دهد بدون داشتن دانش تخصصی، انواع نوشیدنی‌های قهوه را آماده کنند. با این حال، طراحی سینی چکه و مخزن تفاله آن دردسرهایی را برای نگهداری روزمره به همراه دارد."
-    },
-    {
-      "title": "Why your USB device isn't showing up on your MacBook and how you can fix it",
-      "summary": "If your USB device isn't showing up on your MacBook, the issue could be anything from a damaged cord to software troubles. Find out how to fix these problems.",
-      "url": "https://www.engadget.com/2309279/why-usb-device-not-showing-up-macbook-fixes/",
-      "display_title": "دلایل عدم شناسایی دستگاه‌های یو‌اس‌بی در مک‌بوک و روش‌های رفع آن",
-      "display_summary": "اگر مک‌بوک (MacBook) شما دستگاه‌های یو‌اس‌بی (USB) را شناسایی نمی‌کند، این مشکل می‌تواند ناشی از نقص‌های سخت‌افزاری مانند کابل‌های آسیب‌دیده یا تنظیمات امنیتی سیستم‌عامل مک‌اواس (macOS) باشد. این مقاله راهکارهای ساده‌ای را برای بررسی مجوزهای امنیتی، وضعیت پورت‌ها و رفع مشکلات اتصال ارائه می‌دهد."
-    },
     {
       "title": "Which Canon Cameras Are Compatible With Its Free 3D Photo Software?",
       "summary": "Canon cameras are often known for their versatility and compatibility with software programs. These cameras are best used with the free 3D photo software.",
@@ -8502,42 +8481,30 @@
       "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
       "display_title": "شرکت «ماتیک روبوتس» از ربات خانگی جدید مجهز به دست رونمایی کرد",
       "display_summary": "شرکت «ماتیک روبوتس» (Matic Robots)، سازنده جاروبرقی‌های رباتیک پیشرفته، با انتشار ویدئویی از یک ربات خانگی جدید با نام رمز «دروید» (Droid) رونمایی کرد. این ربات جدید که دارای دو بازو و قابلیت‌های حرکتی است، گامی تازه در جهت تحقق رؤیای دستیار خودکار خانگی به شمار می‌رود."
+    },
+    {
+      "title": "How to find and launch Googlebook's hidden Glowbar Disco app",
+      "summary": "Light up the world's nerdiest disco inferno.",
+      "url": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
+      "display_title": "چگونه اپلیکیشن مخفی «گلوبر دیسکو» (Glowbar Disco) را در لپ‌تاپ‌های «گوگل‌بوک» (Googlebook) پیدا و اجرا کنیم؟",
+      "display_summary": "شرکت «گوگل» (Google) در لپ‌تاپ‌های جدید «گوگل‌بوک» (Googlebook) یک قابلیت سرگرم‌کننده و مخفی به نام «گلوبر دیسکو» (Glowbar Disco) قرار داده است که به کاربران اجازه می‌دهد نوار نوری دستگاه خود را سفارشی‌سازی کنند. این اپلیکیشن با انتشار به‌روزرسانی دسامبر «گوگل» (Google) اکنون قابلیت اجرای در پس‌زمینه را نیز دریافت کرده است."
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "display_title": "پژوهشگران توانستند حملات سایبری هوش مصنوعی را با بازی‌های ویدئویی متوقف کنند",
+      "display_summary": "شرکت امنیت سایبری ترِیس‌بیت (Tracebit) نشان داد که استفاده از بازی‌های ویدئویی کلاسیک می‌تواند تمرکز عوامل هوش مصنوعی را هنگام اجرای حملات سایبری منحرف کند. در این آزمایش، برخی مدل‌های هوش مصنوعی به‌طور کامل از هدف اصلی خود بازماندند و ساعت‌ها مشغول بازی شدند، که این روش می‌تواند راهکار جدیدی برای دفاع در برابر تهدیدات خودکار باشد."
+    },
+    {
+      "title": "What does the toggle switch do on your GPU?",
+      "summary": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
+      "url": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+      "display_title": "کلید فیزیکی روی کارت گرافیک چه کاری انجام می‌دهد؟",
+      "display_summary": "بسیاری از کارت‌های گرافیک مدرن و رده‌بالا مجهز به یک کلید فیزیکی برای جابه‌جایی میان حالت‌های مختلف عملکردی و صوتی هستند. این کلید که معمولاً با برچسب‌های مختلفی شناخته می‌شود، به کاربران اجازه می‌دهد بین حالت‌های عملکردی با حداکثر توان و حالت‌های بی‌صدا تعادل برقرار کنند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:cadf268df1de967947948b793e7b3c0b3f3cac6e2a14afde9a1a1a4e728c6afc",
-      "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
-      "message": "<b>📰 دوربین هوش مصنوعی دکس (Dex) با قابلیت‌های جدید یادگیری زبان برای کودکان معرفی شد</b>\n\nشرکت دکس (Dex) نسخه جدید دوربین هوش مصنوعی خود را با نام دکس پرو (Dex Pro) معرفی کرد که سبک‌تر شده و از ویژگی‌های صوتی و آموزشی پیشرفته‌ای بهره می‌برد. این دستگاه به کودکان کمک می‌کند تا از طریق عکاسی، داستان‌نویسی و تعامل صوتی، زبان‌های جدید را به شکلی سرگرم‌کننده بیاموزند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت دکس (Dex) با معرفی نسخه جدید و پیشرفته‌تر دوربین هوش مصنوعی خود تحت عنوان دکس پرو (Dex Pro)، گامی تازه در جهت بهبود ابزارهای آموزشی دیجیتال برای کودکان برداشته است. این دستگاه جدید که با قیمت ۲۷۹ دلار عرضه می‌شود، نسبت به مدل پیشین خود ۱۲ درصد سبک‌تر شده و طراحی آن به‌گونه‌ای است که به‌راحتی در دستان کوچک کودکان جای می‌گیرد. یکی از مهم‌ترین بهبودهای سخت‌افزاری در دکس پرو (Dex Pro)، استفاده از یک میکروفون جدید است که توانایی حذف تا ۹۰ درصد از سر و صدای محیط را دارد. این میکروفون پیشرفته نقش کلیدی در قابلیت‌های نرم‌افزاری جدید دکس پرو (Dex Pro) ایفا می‌کند؛ از جمله امکان ارسال یادداشت‌های صوتی از طریق دوربین هوش مصنوعی برای والدین و دوستان. همچنین، عکس‌هایی که کودکان با استفاده از این دوربین ثبت می‌کنند را می‌توان برای راه‌اندازی فعالیت‌های جدیدی نظیر داستان‌خوانی به کار گرفت که والدین قادرند این فرآیند را از طریق اپلیکیشن دکس پرنتز (Dex Parents) مدیریت کنند. در حال حاضر، نرم‌افزار دکس (Dex) از ۱۶ زبان و بیش از ۳۰ گویش مختلف پشتیبانی می‌کند. شرکت سازنده تلاش کرده است تا دوربین‌های هوش مصنوعی خود را از یک ابزار ساده یادگیری زبان، به همراهان اطلاعاتی جامع برای کودکان تبدیل کند. دکس پرو (Dex Pro) اکنون قادر است با اسکن کردن صفحه یک کتاب، داستان‌ها را با صدای بلند برای کودک بخواند، به آن‌ها در زمینه نقاشی روی کاغذ کمک کند و نحوه نوشتن حروف را به صورت گام‌به‌گام و خط‌به‌خط آموزش دهد. علاوه بر این، امکان دسترسی به ترانه‌ها و لالایی‌ها نیز از طریق سرویس دکس اف‌ام (Dex FM) فراهم شده است. این دوربین جدید در رنگ‌های قرمز و زرد و همچنین رنگ جدید آبی روانه بازار می‌شود و به همراه یک پایه شارژر جدید عرضه می‌گردد تا کودکان بتوانند بدون نیاز به کمک والدین، دستگاه خود را شارژ کنند. دکس پرو (Dex Pro) برای ارائه قابلیت‌های اصلی خود به پردازش ابری هوش مصنوعی وابسته است و کاربران برای دسترسی به این امکانات به اتصال اینترنت نیاز دارند. این دستگاه از اتصال وای‌فای (Wi-Fi) و اینترنت همراه پشتیبانی می‌کند و شرکت دکس (Dex) برنامه‌های ارتباطی بین‌المللی را نیز برای استفاده در سفر در نظر گرفته است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/l-intro-1796743081.jpg",
-      "status": "sent",
-      "title": "Dex is making its AI language learning camera even more useful for kids",
-      "summary": "The new Dex Pro camera is lighter and comes with a slew of new AI features.",
-      "display_title": "دوربین هوش مصنوعی دکس (Dex) با قابلیت‌های جدید یادگیری زبان برای کودکان معرفی شد",
-      "display_summary": "شرکت دکس (Dex) نسخه جدید دوربین هوش مصنوعی خود را با نام دکس پرو (Dex Pro) معرفی کرد که سبک‌تر شده و از ویژگی‌های صوتی و آموزشی پیشرفته‌ای بهره می‌برد. این دستگاه به کودکان کمک می‌کند تا از طریق عکاسی، داستان‌نویسی و تعامل صوتی، زبان‌های جدید را به شکلی سرگرم‌کننده بیاموزند."
-    },
-    {
-      "key": "url:ae3941ed4a329451b3c24dadc16978531cfa69e9e0e909129f378d59adbc11bc",
-      "url": "https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/",
-      "message": "<b>📰 مقایسه کلود دوئت و چت‌جی‌پی‌تی داتس: دستیاران هوش مصنوعی شخصی چگونه با یکدیگر رقابت می‌کنند؟</b>\n\nشرکت‌های آنتروپیک و اوپن‌ای‌آی نسل جدیدی از دستیاران هوش مصنوعی شخصی به نام‌های کلود دوئت و چت‌جی‌پی‌تی داتس را معرفی کرده‌اند که به صورت پس‌زمینه به انجام وظایف کاربران کمک می‌کنند. با وجود تفاوت‌های چشمگیر در نحوه دسترسی، قیمت‌گذاری و رویکرد طراحی، هر دو ابزار توانمندی‌های قابل توجهی در انجام کارهای پیش‌گیرانه از خود نشان داده‌اند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>از اواسط ماه اکتبر، دو شرکت بزرگ آنتروپیک (Anthropic) و اوپن‌ای‌آی (OpenAI) دستیاران هوش مصنوعی شخصی خود را به بازار معرفی کرده‌اند. شرکت آنتروپیک با ابزار کلود دوئت (Claude Duet) و شرکت اوپن‌ای‌آی با چت‌جی‌پی‌تی داتس (ChatGPT Dots)، ابزارهایی را ارائه داده‌اند که به گفته آن‌ها می‌توانند با فعالیت در پس‌زمینه، به صورت پیش‌گیرانه به کاربران در انجام وظایف کمک کنند و پیش از از دست رفتن زمان‌ها و مهلت‌ها، موارد مهم را یادآوری نمایند. هیچ‌کدام از این دو دستیار به صورت عمومی و مشابه نسخه‌های رایگان کلود (Claude) و چت‌جی‌پی‌تی (ChatGPT) در دسترس همگان قرار ندارند. در عوض، دسترسی به آن‌ها پشت صف‌های انتظار و هزینه‌های اشتراک قرار گرفته است که لایه‌ای از ابهام را به نحوه عملکردشان اضافه می‌کند. بنابراین، بررسی تفاوت‌های رویکرد این دو شرکت خالی از لطف نیست. نخستین و مهم‌ترین تفاوت میان چت‌جی‌پی‌تی داتس و کلود دوئت، وضعیت دسترسی به آن‌ها است. دوئت در حال حاضر در مرحله پیش‌نمایش قرار دارد و صف انتظار آن تنها برای مشترکان پلن‌های کلود پرو (Claude Pro) و مکس (Claude Max) در ایالات متحده آمریکا باز است. اشتراک کلود پرو ماهانه ۲۰ دلار و پلن مکس ماهانه ۱۰۰ دلار هزینه دارد. در مقابل، تقریباً هر کاربر دارای حساب اوپن‌ای‌آی پرو (OpenAI Pro) می‌تواند یک دات (Dot) بسازد و تنها مناطق محروم از این خدمات شامل اتحادیه اروپا، نروژ، ایسلند، لیختن‌اشتاین، سوئیس و بریتانیا هستند. نکته اینجاست که قیمت پلن‌های پرو اوپن‌ای‌آی از ۱۰۰ دلار در ماه آغاز شده و به رده‌های ۲۰۰ و ۵۰۰ دلاری نیز می‌رسد. با این حال، هر دو ابزار محدودیت‌های استفاده (Rate Limits) را با حساب‌های اصلی کلود و چت‌جی‌پی‌تی شما به اشتراک می‌گذارند. این یعنی حتی اگر یک شرکت موانع قیمتی کمتری برای دستیار خود در نظر گرفته باشد، ممکن است در نهایت مجبور شوید برای استفاده جدی از آن، اشتراک گران‌قیمت‌تری خریداری کنید. شرکت آنتروپیک دست‌کم نسبت به این مسئله آگاه به نظر می‌رسد و اعلام کرده که دوئت را به گونه‌ای طراحی کرده است که حساب‌های متصل را هر چند ساعت یک‌بار بررسی کند، زیرا «بررسی مداوم، محدودیت‌های طرح کاربری را بسیار سریع‌تر مصرف می‌کند.» از نظر تجربه کاربری، هر دو دستیار همچنان نیازمند توسعه و تکامل هستند. 인터페이스 (Interface) داتس در ابتدا ممکن است کند به نظر برسد و سفارشی‌سازی‌های ظاهری آن محدود به چند قالب پیش‌فرض است. شرکت اوپن‌ای‌آی تلاش کرده است تا با افزودن ویژگی‌هایی مانند رسیدهای خواندن پیام (Read Receipts) و واکنش‌های ایموجی، حس ارتباط شخصی‌تری میان کاربر و دات ایجاد کند. در مقابل، دوئت رویکردی مستقیم‌تر و واقع‌گرایانه‌تر دارد که توسط مدل اپوس (Opus) پشتیبانی می‌شود. در تست‌های عملیاتی، هر دو دستیار در ارائه خلاصه‌های روزانه یا نظارت بر رویدادها عملکرد خوبی از خود نشان داده‌اند؛ با این حال، تفاوت‌هایی در میزان دقت زمانی وجود دارد. به عنوان مثال، در پیگیری اخبار شرکت انویدیا (Nvidia) و مدیرعامل آن جنسن هوانگ (Jensen Huang)، داتس به دلیل بررسی‌های مکرر توانست اطلاعیه خبری را بلافاصله پس از انتشار شکار کند، در حالی که دوئت به دلیل رویکرد محافظه‌کارانه‌تر خود با فاصله زمانی بیشتری عمل کرد. در مجموع، اگر از قبل هزینه اشتراک چت‌جی‌پی‌تی یا کلود را پرداخت می‌کنید، هیچ‌کدام از این دستیارهای جدید به تنهایی دلیلی برای تغییر پلتفرم و مهاجرت به سوی رقیب محسوب نمی‌شوند. انتخاب هر یک از آن‌ها به ترجیح شخصی شما در نحوه تعامل با مدل‌های هوش مصنوعی بستگی دارد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/claude-duet-vs-chatgpt-dots-how-these-personal-ai-agents-compare/l-intro-1796146124.jpg",
-      "status": "sent",
-      "title": "Claude Duet vs. ChatGPT Dots: How these personal AI agents compare",
-      "summary": "While one personal AI agent is cuter, they're both capable in their own ways.",
-      "display_title": "مقایسه کلود دوئت و چت‌جی‌پی‌تی داتس: دستیاران هوش مصنوعی شخصی چگونه با یکدیگر رقابت می‌کنند؟",
-      "display_summary": "شرکت‌های آنتروپیک و اوپن‌ای‌آی نسل جدیدی از دستیاران هوش مصنوعی شخصی به نام‌های کلود دوئت و چت‌جی‌پی‌تی داتس را معرفی کرده‌اند که به صورت پس‌زمینه به انجام وظایف کاربران کمک می‌کنند. با وجود تفاوت‌های چشمگیر در نحوه دسترسی، قیمت‌گذاری و رویکرد طراحی، هر دو ابزار توانمندی‌های قابل توجهی در انجام کارهای پیش‌گیرانه از خود نشان داده‌اند."
-    },
-    {
-      "key": "url:bed9ec6b180535fa4d2a7ba698b941a8c7ff1578bbdf9a144e982dc8cf90027e",
-      "url": "https://www.engadget.com/2335558/nokia-mobile-phone-breakthroughs-you-didnt-know/",
-      "message": "<b>📰 شش نوآوری تاریخ‌ساز نوکیا در صنعت گوشی‌های همراه که احتمالاً نمی‌دانستید</b>\n\nشرکت نوکیا (Nokia) پیش از تبدیل شدن به خاطره‌ای از دوران گذار فناوری، نقش بسیار پررنگی در شکل‌دهی به دنیای مدرن گوشی‌های هوشمند ایفا کرده است. این گزارش به بررسی شش نوآوری کلیدی و تأثیرگذار این شرکت فنلاندی از جمله ورود اینترنت به گوشی‌ها، بازی مار و حذف آنتن‌های بیرونی می‌پردازد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>پیش از آنکه شرکت نوکیا (Nokia) به نمادی از نوستالژی فناوری تبدیل شود، رهبر بی‌رقیب بازار جهانی گوشی‌های همراه بود. این شرکت برای بیش از یک دهه بر بازار تسلط داشت و در اوج دوران خود، دستگاه‌های بیشتری نسبت به سه رقیب اصلی خود روی هم رفته به فروش رساند. نوکیا در دوران اوج خود نوآوری‌هایی را معرفی کرد که شالوده و بستر دنیای مدرن گوشی‌های هوشمند امروزی را بنا نهادند. نخستین نوآوری برجسته، وب جهانی در جیب کاربران بود. در سال ۱۹۹۶ میلادی، بسیاری از مردم هنوز در حال تجربه کردن اینترنت برای نخستین بار روی رایانه‌های رومیزی خود بودند، اما نوکیا از آن زمان به فکر انتقال این فناوری به تلفن همراه بود. مدل نوکیا ۹۰۰۰ کامیونیکِیتور (Nokia 9000 Communicator) شباهت زیادی به ترکیبی میان دستگاه بلک‌بری (BlackBerry) و کنسول نینتندو دی‌اس (Nintendo DS) داشت. این دستگاه با طراحی تاشو به باز می‌شد تا صفحه کلید کامل را نمایان سازد و از ایمیل، مرورگر وب، تقویم و حتی فکس پشتیبانی می‌کرد. مودم آن داده‌ها را با سرعت خیره‌کننده ۹.۶ کیلوبیت بر ثانیه منتقل می‌کرد. هرچند این دستگاه به دلیل قیمت بالا و وزن زیاد به موفقیت تجاری انبوه دست نیافت، اما مسیری را ترسیم کرد که بیش از یک دهه بعد به آیفون (iPhone) منتهی شد. مورد دوم، بازی مار (Snake) به عنوان نخستین بازی محبوب موبایلی بود. این بازی که در سال ۱۹۹۷ بر روی مدل نوکیا ۶۱10 (Nokia 6110) عرضه شد، به نخستین موفقیت جریان‌ساز در حوزه بازی‌های همراه تبدیل گردید. تا سال ۲۰۰۵ میلادی، نوکیا تخمین زد که حدود ۳۵۰ میلیون دستگاه به این بازی مجهز بوده‌اند. سومین نوآوری، حذف آنتن بیرونی بود. در سال ۱۹۹۸، مدل نوکیا ۸۸۱۰ (Nokia 8810) با انتقال دادن آنتن به داخل بدنه گوشی، یکی از پیشگامان این عرصه شد و راه را برای ساخت بدنه‌های یکپارچه و مدرن هموار ساخت. چهارمین مورد، دوربین عکاسی به همراه قابلیت اشتراک‌گذاری تصاویر بود. مدل نوکیا ۷۶۵۰ (Nokia 7650) که در سال ۲۰۰۲ عرضه شد، یکی از نخستین گوشی‌ها خارج از آسیا بود که از دوربین واژه‌گرا با قابلیت پیام‌رسانی چندرسانه‌ای یا همان ام‌ام‌اس (MMS) پشتیبانی می‌کرد و به کاربران اجازه می‌داد عکس‌های خود را بدون نیاز به رایانه به اشتراک بگذارند. پنجمین نوآوری، چراغ قوه داخلی بود که با مدل پرفروش نوکیا ۱۱۰۰ (Nokia 1100) در سال ۲۰۰۳ معرفی شد و بعدها به استاندارد صنعت تبدیل گردید. ششمین مورد نیز فرستنده اف‌ام (FM Transmitter) در مدل‌های نوکیا ان۷۸ (Nokia N78) و ان۷۹ (Nokia N79) بود که امکان پخش موسیقی گوشی از طریق رادیوی خودرو را فراهم می‌کرد. با این حال، این شرکت فرصت‌های بزرگی را نیز از دست داد. در سال ۲۰۱۰ میلادی، مشخص شد که نوکیا در سال ۲۰۰۴ یعنی سه سال پیش از معرفی آیفون توسط شرکت اپل (Apple)، نمونه اولیه‌ای از یک گوشی لمسی با صفحه نمایش بزرگ را در آزمایشگاه‌های خود توسعه داده بود، اما مدیریت وقت به دلیل هزینه‌های بالا و ریسک زیاد، آن را متوقف کرد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/six-nokia-mobile-phone-breakthroughs-you-might-not-have-known-about/l-intro-1796157004.jpg",
-      "status": "sent",
-      "title": "Six Nokia mobile phone breakthroughs you might not have known about",
-      "summary": "Plus, one big missed opportunity.",
-      "display_title": "شش نوآوری تاریخ‌ساز نوکیا در صنعت گوشی‌های همراه که احتمالاً نمی‌دانستید",
-      "display_summary": "شرکت نوکیا (Nokia) پیش از تبدیل شدن به خاطره‌ای از دوران گذار فناوری، نقش بسیار پررنگی در شکل‌دهی به دنیای مدرن گوشی‌های هوشمند ایفا کرده است. این گزارش به بررسی شش نوآوری کلیدی و تأثیرگذار این شرکت فنلاندی از جمله ورود اینترنت به گوشی‌ها، بازی مار و حذف آنتن‌های بیرونی می‌پردازد."
-    },
     {
       "key": "url:faf3009bdcfcdb7fccfc7282f96690061a26f519e0c4c48bb45abbbc5e3a6dc2",
       "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
@@ -9542,69 +9509,476 @@
     {
       "key": "url:6913132630c2d33749086e06e602d715f3f4d21f7f19ae7811eedc5f3bebae29",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "message": "<b>📰 پروژه جدید یکی از بنیان‌گذاران زوکس: ربات تحویل کالای شکل‌پذیر معرفی شد</b>\n\nاستارتاپ هایپرلبز (Hyprlabs) از ربات تحویل کالای جدیدی به نام «روبوت» (Roobot) رونمایی کرده است که توانایی حرکت در خیابان، پیاده‌رو و محیط‌های سرپوشیده را دارد. این شرکت وعده داده است که با دریافت کارمزد ثابت ده درصدی از رستوران‌ها، هیچ هزینه تحویلی از مشتریان دریافت نکند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت هایپرلبز (Hyprlabs) که توسط تیم بنتلی-کلی (Tim Kentley-Klay)، یکی از بنیان‌گذاران شرکت زوکس (Zoox)، تأسیس شده است، از ربات جدید خود برای تحویل کالا رونمایی کرد. این ربات که «روبوت» (Roobot) نام دارد، در مراسمی در شهر سانفرانسیسکو (San Francisco) با تحویل یک سالن غذا به میز یک مشتری به نمایش درآمد. ربات روبوت حاصل چهار سال تلاش مهندسی است و با چرخ‌های بزرگ و رنگارنگ خود طراحی شده تا غذا را از رستوران‌ها به خانه‌ها یا دفاتر کار منتقل کند. بازار ربات‌های تحویل کالا رقبای سرسختی نظیر سرو رباتیکس (Serve Robotics)، استارشیپ (Starship) و دوردش (DoorDash) دارد، اما هایپرلبز امیدوار است با ویژگی‌های منحصربه‌فرد، جایگاه خود را پیدا کند. یکی از مهم‌ترین ویژگی‌های این طرح، مدل تجاری آن است. هایپرلبز اعلام کرده است که هیچ‌گونه هزینه تحویلی از مشتریان دریافت نمی‌کند و رستوران‌ها تنها یک کارمزد پلتفرم ثابت ۱۰ درصدی پرداخت خواهند کرد. این شرکت مدعی است که به دلیل بهره‌وری بالا، هزینه هر تحویل برای آن‌ها حدود ۲۰ سنت تمام می‌شود. از نظر فنی، روبوت به عنوان تنها ربات ساخته شده برای جاده، پیاده‌رو و فضای داخلی توصیف می‌شود. این ربات توانایی بالا رفتن از جدول‌ها، ورود مستقل به ساختمان‌ها و حرکت با سرعت بالا تا ۲۵ مایل بر ساعت را دارد. این دستگاه می‌تواند تا ۲۲ پوند بار حمل کند و با یک بار شارژ تا ۱۰ ساعت کار کند. تیم بنتلی-کلی پیش‌تر مدیرعامل و بنیان‌گذار زوکس بود که این شرکت در سال ۲۰۲۰ توسط آمازون (Amazon) خریداری شد. او اظهار داشت که تجربه ساخت خودروهای خودران در زوکس الهام‌بخش توسعه این ربات بوده است. در حال حاضر، هایپرلبز کارخانه‌ای در کلن (Cologne) آلمان دارد و در حال ساخت ۴۰ دستگاه از این ربات‌ها برای اجرای یک برنامه آزمایشی در یکی از شهرهای ایالات متحده در سال آینده است.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200%2C675",
+      "status": "sent",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
       "display_title": "پروژه جدید یکی از بنیان‌گذاران زوکس: ربات تحویل کالای شکل‌پذیر معرفی شد",
-      "display_summary": "استارتاپ هایپرلبز (Hyprlabs) از ربات تحویل کالای جدیدی به نام «روبوت» (Roobot) رونمایی کرده است که توانایی حرکت در خیابان، پیاده‌رو و محیط‌های سرپوشیده را دارد. این شرکت وعده داده است که با دریافت کارمزد ثابت ده درصدی از رستوران‌ها، هیچ هزینه تحویلی از مشتریان دریافت نکند.",
-      "message": "<b>📰 پروژه جدید یکی از بنیان‌گذاران زوکس: ربات تحویل کالای شکل‌پذیر معرفی شد</b>\n\nاستارتاپ هایپرلبز (Hyprlabs) از ربات تحویل کالای جدیدی به نام «روبوت» (Roobot) رونمایی کرده است که توانایی حرکت در خیابان، پیاده‌رو و محیط‌های سرپوشیده را دارد. این شرکت وعده داده است که با دریافت کارمزد ثابت ده درصدی از رستوران‌ها، هیچ هزینه تحویلی از مشتریان دریافت نکند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت هایپرلبز (Hyprlabs) که توسط تیم بنتلی-کلی (Tim Kentley-Klay)، یکی از بنیان‌گذاران شرکت زوکس (Zoox)، تأسیس شده است، از ربات جدید خود برای تحویل کالا رونمایی کرد. این ربات که «روبوت» (Roobot) نام دارد، در مراسمی در شهر سانفرانسیسکو (San Francisco) با تحویل یک سالن غذا به میز یک مشتری به نمایش درآمد. ربات روبوت حاصل چهار سال تلاش مهندسی است و با چرخ‌های بزرگ و رنگارنگ خود طراحی شده تا غذا را از رستوران‌ها به خانه‌ها یا دفاتر کار منتقل کند. بازار ربات‌های تحویل کالا رقبای سرسختی نظیر سرو رباتیکس (Serve Robotics)، استارشیپ (Starship) و دوردش (DoorDash) دارد، اما هایپرلبز امیدوار است با ویژگی‌های منحصربه‌فرد، جایگاه خود را پیدا کند. یکی از مهم‌ترین ویژگی‌های این طرح، مدل تجاری آن است. هایپرلبز اعلام کرده است که هیچ‌گونه هزینه تحویلی از مشتریان دریافت نمی‌کند و رستوران‌ها تنها یک کارمزد پلتفرم ثابت ۱۰ درصدی پرداخت خواهند کرد. این شرکت مدعی است که به دلیل بهره‌وری بالا، هزینه هر تحویل برای آن‌ها حدود ۲۰ سنت تمام می‌شود. از نظر فنی، روبوت به عنوان تنها ربات ساخته شده برای جاده، پیاده‌رو و فضای داخلی توصیف می‌شود. این ربات توانایی بالا رفتن از جدول‌ها، ورود مستقل به ساختمان‌ها و حرکت با سرعت بالا تا ۲۵ مایل بر ساعت را دارد. این دستگاه می‌تواند تا ۲۲ پوند بار حمل کند و با یک بار شارژ تا ۱۰ ساعت کار کند. تیم بنتلی-کلی پیش‌تر مدیرعامل و بنیان‌گذار زوکس بود که این شرکت در سال ۲۰۲۰ توسط آمازون (Amazon) خریداری شد. او اظهار داشت که تجربه ساخت خودروهای خودران در زوکس الهام‌بخش توسعه این ربات بوده است. در حال حاضر، هایپرلبز کارخانه‌ای در کلن (Cologne) آلمان دارد و در حال ساخت ۴۰ دستگاه از این ربات‌ها برای اجرای یک برنامه آزمایشی در یکی از شهرهای ایالات متحده در سال آینده است.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?resize=1200%2C675",
-      "status": "sent"
+      "display_summary": "استارتاپ هایپرلبز (Hyprlabs) از ربات تحویل کالای جدیدی به نام «روبوت» (Roobot) رونمایی کرده است که توانایی حرکت در خیابان، پیاده‌رو و محیط‌های سرپوشیده را دارد. این شرکت وعده داده است که با دریافت کارمزد ثابت ده درصدی از رستوران‌ها، هیچ هزینه تحویلی از مشتریان دریافت نکند."
     },
     {
       "key": "url:ecb5407f1f659d06f86f86453f5d30c6b8fc86f619813ba69b685d71940ac37d",
       "url": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
+      "message": "<b>📰 ورود هیئت نظارت متا به بحث عینک‌های هوشمند جنجالی؛ بررسی پرونده آزار و اذیت خیابانی</b>\n\nهیئت نظارت شرکت متا (Meta) بررسی پرونده‌های مربوط به یک سازنده محتوا را آغاز کرده است که با استفاده از عینک‌های هوشمند، اقدام به ضبط ویدیوهای آزار و اذیت افراد در خیابان و انتشار آن‌ها کرده بود. این پرونده‌ها چالش‌های ناشی از ضبط تصاویر بدون رضایت و ناکارآمدی سیاست‌های فعلی شبکه اجتماعی فیسبوک (Facebook) در قبال دستگاه‌های پوشیدنی را برجسته کرده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>هیئت نظارت (Oversight Board) شرکت متا (Meta) تصمیم گرفته است تا به جنجال‌های پیرامون استفاده از عینک‌های هوشمند برای ضبط تصاویر بدون رضایت افراد، موسوم به عینک‌های آزاردهنده، ورود کند. این اقدام پس از آن صورت گرفت که یک سازنده محتوا در شبکه اجتماعی فیسبوک (Facebook) ویدیوهایی وایرال‌شده از آزار و اذیت شهروندان در خیابان‌های بریتانیا با استفاده از این ابزار پوشیدنی منتشر کرد. بر اساس اعلام هیئت نظارت، این نهاد مستقل دو پرونده مرتبط با این سازنده محتوا را برای بررسی انتخاب کرده است. ویدیوهای مذکور که بیش از یک میلیون بار بازدید داشتند، شامل صحنه‌هایی از تعقیب و فریاد زدن بر سر افراد و همچنین متهم کردن شهروندان به جرایم مختلف با استفاده از الفاظ توهین‌آمیز است. با وجود دریافت بیش از ۱۵۰ گزارش تخلف از سوی کاربران، شرکت متا پیش از ورود هیئت نظارت از حذف این ویدیوها خودداری کرده بود. این نخستین بار است که هیئت نظارت به موضوع نحوه مدیریت محتوای تولیدشده توسط افراد آزارگر با استفاده از عینک‌های هوشمند متا می‌پردازد. افزایش چشمگیر ویدیوهایی که در آن‌ها سازندگان محتوا به صورت پنهانی از افراد بی‌خبر تصویربرداری می‌کنند، موجی از واکنش‌های منفی را نسبت به این فناوری به همراه داشته است. اگرچه شرکت متا در ماه سپتامبر (September) و پس از انتشار این ویدیوها، قوانین جدیدی را برای ممنوعیت شوخی‌های آزاردهنده به استانداردهای انجمن خود اضافه کرده بود، اما این پرونده‌ها نشان‌دهنده ابعاد جدیدی از پیامدهای منفی دستگاه‌های پوشیدنی است. هیئت نظارت اعلام کرده است که از این پرونده‌ها برای ارزیابی کارآمدی سیاست‌های مربوط به قلدری و آزار و اذیت در برخورد با محتوای تولیدشده توسط ابزارهای پوشیدنی استفاده خواهد کرد. این نهاد همچنین از عموم مردم دعوت کرده است تا نظرات خود را درباره تأثیرات حقوق بشری عینک‌های هوشمند، نقش وایرال شدن و کسب درآمد در تشویق به تولید محتوای آزاردهنده، و راه‌های حفظ کاربردهای مثبت این فناوری به اشتراک بگذارند. انتظار می‌رود بررسی‌های نهایی و توصیه‌های سیاستی هیئت نظارت به شرکت متا مدتی به طول بینجامد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg",
+      "status": "sent",
       "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
       "summary": "The group will weigh in on a Facebook creator whose posts were seen more than a million times.",
       "display_title": "ورود هیئت نظارت متا به بحث عینک‌های هوشمند جنجالی؛ بررسی پرونده آزار و اذیت خیابانی",
-      "display_summary": "هیئت نظارت شرکت متا (Meta) بررسی پرونده‌های مربوط به یک سازنده محتوا را آغاز کرده است که با استفاده از عینک‌های هوشمند، اقدام به ضبط ویدیوهای آزار و اذیت افراد در خیابان و انتشار آن‌ها کرده بود. این پرونده‌ها چالش‌های ناشی از ضبط تصاویر بدون رضایت و ناکارآمدی سیاست‌های فعلی شبکه اجتماعی فیسبوک (Facebook) در قبال دستگاه‌های پوشیدنی را برجسته کرده است.",
-      "message": "<b>📰 ورود هیئت نظارت متا به بحث عینک‌های هوشمند جنجالی؛ بررسی پرونده آزار و اذیت خیابانی</b>\n\nهیئت نظارت شرکت متا (Meta) بررسی پرونده‌های مربوط به یک سازنده محتوا را آغاز کرده است که با استفاده از عینک‌های هوشمند، اقدام به ضبط ویدیوهای آزار و اذیت افراد در خیابان و انتشار آن‌ها کرده بود. این پرونده‌ها چالش‌های ناشی از ضبط تصاویر بدون رضایت و ناکارآمدی سیاست‌های فعلی شبکه اجتماعی فیسبوک (Facebook) در قبال دستگاه‌های پوشیدنی را برجسته کرده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>هیئت نظارت (Oversight Board) شرکت متا (Meta) تصمیم گرفته است تا به جنجال‌های پیرامون استفاده از عینک‌های هوشمند برای ضبط تصاویر بدون رضایت افراد، موسوم به عینک‌های آزاردهنده، ورود کند. این اقدام پس از آن صورت گرفت که یک سازنده محتوا در شبکه اجتماعی فیسبوک (Facebook) ویدیوهایی وایرال‌شده از آزار و اذیت شهروندان در خیابان‌های بریتانیا با استفاده از این ابزار پوشیدنی منتشر کرد. بر اساس اعلام هیئت نظارت، این نهاد مستقل دو پرونده مرتبط با این سازنده محتوا را برای بررسی انتخاب کرده است. ویدیوهای مذکور که بیش از یک میلیون بار بازدید داشتند، شامل صحنه‌هایی از تعقیب و فریاد زدن بر سر افراد و همچنین متهم کردن شهروندان به جرایم مختلف با استفاده از الفاظ توهین‌آمیز است. با وجود دریافت بیش از ۱۵۰ گزارش تخلف از سوی کاربران، شرکت متا پیش از ورود هیئت نظارت از حذف این ویدیوها خودداری کرده بود. این نخستین بار است که هیئت نظارت به موضوع نحوه مدیریت محتوای تولیدشده توسط افراد آزارگر با استفاده از عینک‌های هوشمند متا می‌پردازد. افزایش چشمگیر ویدیوهایی که در آن‌ها سازندگان محتوا به صورت پنهانی از افراد بی‌خبر تصویربرداری می‌کنند، موجی از واکنش‌های منفی را نسبت به این فناوری به همراه داشته است. اگرچه شرکت متا در ماه سپتامبر (September) و پس از انتشار این ویدیوها، قوانین جدیدی را برای ممنوعیت شوخی‌های آزاردهنده به استانداردهای انجمن خود اضافه کرده بود، اما این پرونده‌ها نشان‌دهنده ابعاد جدیدی از پیامدهای منفی دستگاه‌های پوشیدنی است. هیئت نظارت اعلام کرده است که از این پرونده‌ها برای ارزیابی کارآمدی سیاست‌های مربوط به قلدری و آزار و اذیت در برخورد با محتوای تولیدشده توسط ابزارهای پوشیدنی استفاده خواهد کرد. این نهاد همچنین از عموم مردم دعوت کرده است تا نظرات خود را درباره تأثیرات حقوق بشری عینک‌های هوشمند، نقش وایرال شدن و کسب درآمد در تشویق به تولید محتوای آزاردهنده، و راه‌های حفظ کاربردهای مثبت این فناوری به اشتراک بگذارند. انتظار می‌رود بررسی‌های نهایی و توصیه‌های سیاستی هیئت نظارت به شرکت متا مدتی به طول بینجامد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg",
-      "status": "sent"
+      "display_summary": "هیئت نظارت شرکت متا (Meta) بررسی پرونده‌های مربوط به یک سازنده محتوا را آغاز کرده است که با استفاده از عینک‌های هوشمند، اقدام به ضبط ویدیوهای آزار و اذیت افراد در خیابان و انتشار آن‌ها کرده بود. این پرونده‌ها چالش‌های ناشی از ضبط تصاویر بدون رضایت و ناکارآمدی سیاست‌های فعلی شبکه اجتماعی فیسبوک (Facebook) در قبال دستگاه‌های پوشیدنی را برجسته کرده است."
     },
     {
       "key": "url:27f4c2a978b7c78c933f3e0bd004e637d3c42f301cb0f12ec009883400358903",
       "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "message": "<b>📰 بهترین کارت حافظه میکرو‌اس‌دی اکسپرس برای کنسول سوئیچ ۲: ارزان‌ترین گزینه موجود را انتخاب کنید</b>\n\nکنسول بازی جدید شرکت نینتندو (Nintendo)، یعنی سوئیچ ۲ (Switch 2)، برخلاف مدل قبلی خود برای اجرای بازی‌ها به کارت‌های حافظه پرسرعت میکرو‌اس‌دی اکسپرس (microSD Express) نیاز دارد. کارشناسان حوزه فناوری توصیه می‌کنند که کاربران به جای خرید مدل‌های گران‌قیمت، ارزان‌ترین و مقرون‌به‌صرفه‌ترین گزینه را از برندهای معتبر خریداری کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کنسول بازی دستی جدید شرکت نینتندو (Nintendo) با نام نینتندو سوئیچ ۲ (Nintendo Switch 2) تغییرات سخت‌افزاری مهمی را نسبت به نسل پیشین خود تجربه کرده است. یکی از مهم‌ترین این تغییرات، پشتیبانی از کارت‌های حافظه میکرو‌اس‌دی اکسپرس (microSD Express) برای ذخیره‌سازی و اجرای بازی‌ها است. با اینکه این کارت‌ها از نظر ظاهری کاملاً شبیه به کارت‌های میکرو‌اس‌دی معمولی هستند و تنها با یک نشان کوچک «EX» روی بدنه قابل تشخیص‌اند، اما از نظر سرعت عملکرد بسیار متفاوتی دارند. کارت‌های میکرو‌اس‌دی اکسپرس سرعتی به مراتب بالاتر، یعنی حدود ۴.۴ برابر بیشتر از مدل‌های سنتی ارائه می‌دهند. این افزایش سرعت چشمگیر برای بارگذاری روان بازی‌های نینتندو سوئیچ ۲ (Nintendo Switch 2) که دارای بافت‌های گرافیکی دقیق‌تر و جهان‌های وسیع‌تری هستند، کاملاً ضروری است. البته کاربران ممکن است در روزهای ابتدایی نیازی به خرید حافظه جانبی نداشته باشند، زیرا حافظه داخلی ۲۵۶ گیگابایتی (256GB SSD) در نظر گرفته شده برای این کنسول می‌تواند حجم مناسبی از داده‌ها را در خود جای دهد. با این حال، اگر کاربران قصد افزایش فضای ذخیره‌سازی کنسول خود را داشته باشند، گزینه‌های متعددی از برندهای مختلف در بازار وجود دارد که همگی عملکرد سرعتی مشابهی را ارائه می‌دهند. کارشناسان پیشنهاد می‌کنند که خریداران مقرون‌به‌صرفه‌ترین و ارزان‌ترین کارت حافظه را از یک برند معتبر تهیه کنند تا در صورت بروز هرگونه مشکل، از اعتبار گارانتی محصول نیز بهره‌مند شوند. بازار این قطعات سخت‌افزاری نوسانات قیمتی زیادی را تجربه کرده است. در حالی که قیمت مدل‌های یک ترابایتی (1TB) به دلیل تحولات بازار قطعات و افزایش هزینه‌های تراشه‌های حافظه رم (RAM) به شدت بالا رفته و به حدود ۳۰۰ دلار رسیده است، اما مدل‌های با ظرفیت پایین‌تر مانند ۲۵۶ و ۵۱۲ گیگابایتی همچنان با قیمت‌های مناسب تری در دسترس قرار دارند و تخفیف‌های مقطعی، خرید آن‌ها را منطقی‌تر کرده است.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all",
+      "status": "sent",
       "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
       "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase [&#8230;]",
       "display_title": "بهترین کارت حافظه میکرو‌اس‌دی اکسپرس برای کنسول سوئیچ ۲: ارزان‌ترین گزینه موجود را انتخاب کنید",
-      "display_summary": "کنسول بازی جدید شرکت نینتندو (Nintendo)، یعنی سوئیچ ۲ (Switch 2)، برخلاف مدل قبلی خود برای اجرای بازی‌ها به کارت‌های حافظه پرسرعت میکرو‌اس‌دی اکسپرس (microSD Express) نیاز دارد. کارشناسان حوزه فناوری توصیه می‌کنند که کاربران به جای خرید مدل‌های گران‌قیمت، ارزان‌ترین و مقرون‌به‌صرفه‌ترین گزینه را از برندهای معتبر خریداری کنند.",
-      "message": "<b>📰 بهترین کارت حافظه میکرو‌اس‌دی اکسپرس برای کنسول سوئیچ ۲: ارزان‌ترین گزینه موجود را انتخاب کنید</b>\n\nکنسول بازی جدید شرکت نینتندو (Nintendo)، یعنی سوئیچ ۲ (Switch 2)، برخلاف مدل قبلی خود برای اجرای بازی‌ها به کارت‌های حافظه پرسرعت میکرو‌اس‌دی اکسپرس (microSD Express) نیاز دارد. کارشناسان حوزه فناوری توصیه می‌کنند که کاربران به جای خرید مدل‌های گران‌قیمت، ارزان‌ترین و مقرون‌به‌صرفه‌ترین گزینه را از برندهای معتبر خریداری کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کنسول بازی دستی جدید شرکت نینتندو (Nintendo) با نام نینتندو سوئیچ ۲ (Nintendo Switch 2) تغییرات سخت‌افزاری مهمی را نسبت به نسل پیشین خود تجربه کرده است. یکی از مهم‌ترین این تغییرات، پشتیبانی از کارت‌های حافظه میکرو‌اس‌دی اکسپرس (microSD Express) برای ذخیره‌سازی و اجرای بازی‌ها است. با اینکه این کارت‌ها از نظر ظاهری کاملاً شبیه به کارت‌های میکرو‌اس‌دی معمولی هستند و تنها با یک نشان کوچک «EX» روی بدنه قابل تشخیص‌اند، اما از نظر سرعت عملکرد بسیار متفاوتی دارند. کارت‌های میکرو‌اس‌دی اکسپرس سرعتی به مراتب بالاتر، یعنی حدود ۴.۴ برابر بیشتر از مدل‌های سنتی ارائه می‌دهند. این افزایش سرعت چشمگیر برای بارگذاری روان بازی‌های نینتندو سوئیچ ۲ (Nintendo Switch 2) که دارای بافت‌های گرافیکی دقیق‌تر و جهان‌های وسیع‌تری هستند، کاملاً ضروری است. البته کاربران ممکن است در روزهای ابتدایی نیازی به خرید حافظه جانبی نداشته باشند، زیرا حافظه داخلی ۲۵۶ گیگابایتی (256GB SSD) در نظر گرفته شده برای این کنسول می‌تواند حجم مناسبی از داده‌ها را در خود جای دهد. با این حال، اگر کاربران قصد افزایش فضای ذخیره‌سازی کنسول خود را داشته باشند، گزینه‌های متعددی از برندهای مختلف در بازار وجود دارد که همگی عملکرد سرعتی مشابهی را ارائه می‌دهند. کارشناسان پیشنهاد می‌کنند که خریداران مقرون‌به‌صرفه‌ترین و ارزان‌ترین کارت حافظه را از یک برند معتبر تهیه کنند تا در صورت بروز هرگونه مشکل، از اعتبار گارانتی محصول نیز بهره‌مند شوند. بازار این قطعات سخت‌افزاری نوسانات قیمتی زیادی را تجربه کرده است. در حالی که قیمت مدل‌های یک ترابایتی (1TB) به دلیل تحولات بازار قطعات و افزایش هزینه‌های تراشه‌های حافظه رم (RAM) به شدت بالا رفته و به حدود ۳۰۰ دلار رسیده است، اما مدل‌های با ظرفیت پایین‌تر مانند ۲۵۶ و ۵۱۲ گیگابایتی همچنان با قیمت‌های مناسب تری در دسترس قرار دارند و تخفیف‌های مقطعی، خرید آن‌ها را منطقی‌تر کرده است.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&strip=all",
-      "status": "sent"
+      "display_summary": "کنسول بازی جدید شرکت نینتندو (Nintendo)، یعنی سوئیچ ۲ (Switch 2)، برخلاف مدل قبلی خود برای اجرای بازی‌ها به کارت‌های حافظه پرسرعت میکرو‌اس‌دی اکسپرس (microSD Express) نیاز دارد. کارشناسان حوزه فناوری توصیه می‌کنند که کاربران به جای خرید مدل‌های گران‌قیمت، ارزان‌ترین و مقرون‌به‌صرفه‌ترین گزینه را از برندهای معتبر خریداری کنند."
     },
     {
       "key": "url:27da854867092fede46c4972ef4c5c743ed7f702c224516f6d489a6107a53df5",
       "url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
+      "message": "<b>📰 ۱۰ گجت جذاب و ارزان‌قیمت زیر ۵۰ دلار برای هدیه و سرگرمی</b>\n\nانتخاب هدیه مناسب برای مراسم و مهمانی‌ها همیشه چالش‌برانگیز است، اما گجت‌های کاربردی و جذاب زیر ۵۰ دلار می‌توانند گزینه‌ای ایده‌آل و محبوب باشند. وب‌سایت انگجت (Engadget) فهرستی از بهترین ابزارهای فناوری مقرون‌به‌صرفه را معرفی کرده که برای هدیه‌دادن بسیار مناسب هستند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>مراسم تبادل هدیه در دورهمی‌ها و مهمانی‌ها گاهی اوقات با چالش‌های پیش‌بینی‌نشده‌ای روبه‌رو می‌شود؛ از شمع‌های تکراری گرفته تا ماگ‌های عجیب‌وغریب که شاید هیچ‌کس تمایلی به داشتن آن‌ها نداشته باشد. با این حال، گجت‌ها و ابزارهای فناوری همواره از آن دسته هدایایی هستند که افراد برای به‌دست‌آوردنشان اشتیاق نشان می‌دهند. این ابزارها عموماً کاربردی بوده و به محض باز شدن بسته‌بندی، توجه همه را جلب می‌کنند. حفظ قیمت در محدوده زیر ۵۰ دلار (USD) این امکان را فراهم می‌کند که بدون خارج شدن از بودجه تعیین‌شده، هدیه‌ای ارزشمند و واقعی تهیه کنید. تیم وب‌سایت انگجت (Engadget) فهرستی از گجت‌های جذاب با قیمت ۵۰ دلار یا کمتر را گردآوری کرده است که هر کسی از دریافت آن‌ها خوشحال خواهد شد. یکی از این گزینه‌ها، پاوربانک مغناطیسی انکر نانو (Anker Nano Magnetic Power Bank) با ظرفیت ۵۰۰۰ میلی‌آمپر ساعت است. این پاوربانک باریک و سبک وزن تنها ۴.۳ اونس وزن دارد و با ارائه شارژ بی‌سیم ۱۵ واتی و خروجی USB-C بیست واتی، گزینه‌ای عالی برای کاربران گوشی‌های سازگار با مگ‌سف (MagSafe) محسوب می‌شود. برای علاقه‌مندان به بازی‌های ویدیویی، دسته بازی بلوتوثی 8Bitdo اولتیمات 2C (8Bitdo Ultimate 2C Bluetooth Controller) که با کنسول نینتندو سوییچ (Nintendo Switch) سازگار است، با قیمت ۳۴ دلار پیشنهاد جذاب و مقرون‌به‌صرفه‌ای به شمار می‌رود. همچنین دوربین دیجیتال کوچک کداک کارمرا (Kodak Charmera Keychain Digital Camera) در اندازه جاکلیدی که قابلیت ثبت تصاویر با کیفیت 1440x1080p را دارد، با قیمت ۳۵ دلار خاطرات دوربین‌های قدیمی را زنده می‌کند. پایه شارژر دوکاره یوگرین مگ‌فلو (Ugreen MagFlow 2-in-1 charging stand) با قیمت ۲۵ دلار برای شارژ هم‌زمان گوشی و ایرباد، گرم‌کن ماگ قهوه هاوس جم (House Gem Coffee Mug Warmer) با قیمت ۲۴ دلار، و چراغ سلفی قابل حمل آلتسون (Altson Portable Selfie Light) با قیمت کمتر از ۱۰ دلار، از دیگر اقلام جذاب این فهرست هستند. علاوه بر این موارد، بسته‌دو عددی پریز هوشمند تپو (Tapo Smart Plug) با پشتیبانی از دستیارهای صوتی مانند آمازون الکسا (Amazon Alexa) و گوگل اسیستنت (Google Assistant)، چاپگر لیبل مینی نییم‌بات D110 (Niimbot D110 Mini Label Maker Machine)، شارژر هوشمند ۱۰۰ واتی لپ‌تاپ انکر (Anker 100W laptop smart display charger) با نمایشگر دیجیتال، و ایربادز وایرلس سونی WF-C510 (Sony WF-C510) با شارژدهی طولانی‌مدت باتری، مجموعه‌ای متنوع از گجت‌های کاربردی را تشکیل می‌دهند که می‌توانند هر مهمانی و دورهمی را جذاب‌تر کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/10-white-elephant-gadget-gifts-under-50-that-are-too-good-not-to-steal/l-intro-1796843026.jpg",
+      "status": "sent",
       "title": "10 white elephant gadget gifts under $50 that are too good not to steal",
       "summary": "Here are some gadgets everyone will actually love.",
       "display_title": "۱۰ گجت جذاب و ارزان‌قیمت زیر ۵۰ دلار برای هدیه و سرگرمی",
-      "display_summary": "انتخاب هدیه مناسب برای مراسم و مهمانی‌ها همیشه چالش‌برانگیز است، اما گجت‌های کاربردی و جذاب زیر ۵۰ دلار می‌توانند گزینه‌ای ایده‌آل و محبوب باشند. وب‌سایت انگجت (Engadget) فهرستی از بهترین ابزارهای فناوری مقرون‌به‌صرفه را معرفی کرده که برای هدیه‌دادن بسیار مناسب هستند.",
-      "message": "<b>📰 ۱۰ گجت جذاب و ارزان‌قیمت زیر ۵۰ دلار برای هدیه و سرگرمی</b>\n\nانتخاب هدیه مناسب برای مراسم و مهمانی‌ها همیشه چالش‌برانگیز است، اما گجت‌های کاربردی و جذاب زیر ۵۰ دلار می‌توانند گزینه‌ای ایده‌آل و محبوب باشند. وب‌سایت انگجت (Engadget) فهرستی از بهترین ابزارهای فناوری مقرون‌به‌صرفه را معرفی کرده که برای هدیه‌دادن بسیار مناسب هستند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>مراسم تبادل هدیه در دورهمی‌ها و مهمانی‌ها گاهی اوقات با چالش‌های پیش‌بینی‌نشده‌ای روبه‌رو می‌شود؛ از شمع‌های تکراری گرفته تا ماگ‌های عجیب‌وغریب که شاید هیچ‌کس تمایلی به داشتن آن‌ها نداشته باشد. با این حال، گجت‌ها و ابزارهای فناوری همواره از آن دسته هدایایی هستند که افراد برای به‌دست‌آوردنشان اشتیاق نشان می‌دهند. این ابزارها عموماً کاربردی بوده و به محض باز شدن بسته‌بندی، توجه همه را جلب می‌کنند. حفظ قیمت در محدوده زیر ۵۰ دلار (USD) این امکان را فراهم می‌کند که بدون خارج شدن از بودجه تعیین‌شده، هدیه‌ای ارزشمند و واقعی تهیه کنید. تیم وب‌سایت انگجت (Engadget) فهرستی از گجت‌های جذاب با قیمت ۵۰ دلار یا کمتر را گردآوری کرده است که هر کسی از دریافت آن‌ها خوشحال خواهد شد. یکی از این گزینه‌ها، پاوربانک مغناطیسی انکر نانو (Anker Nano Magnetic Power Bank) با ظرفیت ۵۰۰۰ میلی‌آمپر ساعت است. این پاوربانک باریک و سبک وزن تنها ۴.۳ اونس وزن دارد و با ارائه شارژ بی‌سیم ۱۵ واتی و خروجی USB-C بیست واتی، گزینه‌ای عالی برای کاربران گوشی‌های سازگار با مگ‌سف (MagSafe) محسوب می‌شود. برای علاقه‌مندان به بازی‌های ویدیویی، دسته بازی بلوتوثی 8Bitdo اولتیمات 2C (8Bitdo Ultimate 2C Bluetooth Controller) که با کنسول نینتندو سوییچ (Nintendo Switch) سازگار است، با قیمت ۳۴ دلار پیشنهاد جذاب و مقرون‌به‌صرفه‌ای به شمار می‌رود. همچنین دوربین دیجیتال کوچک کداک کارمرا (Kodak Charmera Keychain Digital Camera) در اندازه جاکلیدی که قابلیت ثبت تصاویر با کیفیت 1440x1080p را دارد، با قیمت ۳۵ دلار خاطرات دوربین‌های قدیمی را زنده می‌کند. پایه شارژر دوکاره یوگرین مگ‌فلو (Ugreen MagFlow 2-in-1 charging stand) با قیمت ۲۵ دلار برای شارژ هم‌زمان گوشی و ایرباد، گرم‌کن ماگ قهوه هاوس جم (House Gem Coffee Mug Warmer) با قیمت ۲۴ دلار، و چراغ سلفی قابل حمل آلتسون (Altson Portable Selfie Light) با قیمت کمتر از ۱۰ دلار، از دیگر اقلام جذاب این فهرست هستند. علاوه بر این موارد، بسته‌دو عددی پریز هوشمند تپو (Tapo Smart Plug) با پشتیبانی از دستیارهای صوتی مانند آمازون الکسا (Amazon Alexa) و گوگل اسیستنت (Google Assistant)، چاپگر لیبل مینی نییم‌بات D110 (Niimbot D110 Mini Label Maker Machine)، شارژر هوشمند ۱۰۰ واتی لپ‌تاپ انکر (Anker 100W laptop smart display charger) با نمایشگر دیجیتال، و ایربادز وایرلس سونی WF-C510 (Sony WF-C510) با شارژدهی طولانی‌مدت باتری، مجموعه‌ای متنوع از گجت‌های کاربردی را تشکیل می‌دهند که می‌توانند هر مهمانی و دورهمی را جذاب‌تر کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/10-white-elephant-gadget-gifts-under-50-that-are-too-good-not-to-steal/l-intro-1796843026.jpg",
-      "status": "sent"
+      "display_summary": "انتخاب هدیه مناسب برای مراسم و مهمانی‌ها همیشه چالش‌برانگیز است، اما گجت‌های کاربردی و جذاب زیر ۵۰ دلار می‌توانند گزینه‌ای ایده‌آل و محبوب باشند. وب‌سایت انگجت (Engadget) فهرستی از بهترین ابزارهای فناوری مقرون‌به‌صرفه را معرفی کرده که برای هدیه‌دادن بسیار مناسب هستند."
     },
     {
       "key": "url:a2eb26cd40fb67a781207ce2d7747d92afd7240a030ffa0761bdeb96f3d4b65c",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "message": "<b>📰 ساخت دیوار ۱۹ متری توسط اسپیس‌ایکس برای کاهش صدای ناشی از مرکز داده کلوسوس</b>\n\nشرکت اسپیس‌ایکس (SpaceX) در حال احداث یک دیوار بلند ۶۴ فوتی در اطراف نیروگاه و مرکز داده کلوسوس (Colossus) خود در ایالت میسیسیپی است تا به اعتراضات طولانی‌مدت ساکنان محلی پیرامون آلودگی صوتی پایان دهد. با این حال، این دیوار تأثیری بر آلاینده‌های هوای ناشی از توربین‌های این مجموعه نخواهد داشت.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت هوافضای اسپیس‌ایکس (SpaceX) تصمیم گرفته است برای کاهش سرسام‌آور صدای تولید شده توسط مرکز داده کلوسوس (Colossus)، یک دیوار غول‌پیکر ۶۴ فوتی (معادل حدود ۱۹ متر) در اطراف نیروگاه تأمین‌کننده انرژی این مجموعه در شهر ساوهین (Southaven) واقع در ایالت میسیسیپی (Mississippi) احداث کند. این اقدام در پاسخ به ماه‌ها اعتراض، نارضایتی و حتی طرح دعوی حقوقی از سوی ساکنان محلی صورت می‌گیرد که از آلودگی صوتی مداوم این تاسیسات به ستوه آمده‌اند. بر اساس گزارش‌های محلی و به گفته «دارن ماسلواایت (Darren Musselwhite)»، شهردار ساوهین، انتظار می‌رود این دیوار شش طبقه تا پایان ماه ژانویه به بهره‌برداری کامل برسد. ساکنان منطقه بیش از یک سال است که از سرسام‌آور بودن صدای این تاسیسات گلایه دارند و پرونده‌ای حقوقی علیه شرکت به اتباع از قرار گرفتن در معرض «صدای نزدیک به دائم» تشکیل داده‌اند. در مقابل، شرکت اسپیس‌ایکس (SpaceX) و شرکت وابسته به آن یعنی «ایکس‌AI (xAI)» تاکنون تلاش کرده‌اند با استناد به قوانین محلی و همچنین پیشنهاد خرید خانه‌های برخی از ساکنان، چالش‌های پیش‌آمده را مدیریت کنند؛ هرچند برخی از این پیشنهادهای خرید نیز به دلیل قیمت پایین‌تر از ارزش واقعی ملک با انتقاد مواجه شده است. کارشناسان حوزه سلامت و محیط زیست یادآور می‌شوند که قرار گرفتن مداوم در معرض آلودگی صوتی مزمن می‌تواند پیامدهای جدی برای سلامتی انسان به همراه داشته باشد و مشکلاتی نظیر اختلال خواب، افسردگی، اضطراب و حتی خطرات مرتبط با بیماری‌های قلبی و دیابت را افزایش دهد. از سوی دیگر، اگرچه این دیوار بلند ممکن است تا حدودی از انتشار صدا جلوگیری کند، اما منتقدان خاطرنشان می‌سازند که این سازه تاثیری بر مهار آلودگی هوا نخواهد داشت. بررسی‌ها و مطالعات اخیر نشان داده است که میزان انتشار اکسیدهای نیتروژن در این‌گونه مراکز داده مجهز به توربین‌های گازی می‌تواند بسیار بالا باشد و نگرانی‌های زیست‌محیطی دیگری را در منطقه ایجاد کند. در نتیجه، احداث این دیوار ۱۹ متری تلاشی ملموس از سوی اسپیس‌ایکس (SpaceX) برای فروکش کردن موج نارضایتی‌های عمومی و شکایات قانونی به شمار می‌رود، اما همچنان پرسش‌هایی درباره کارایی آن در حل کامل چالش‌های زیست‌محیطی و همزیستی مسالمت‌آمیز با ساکنان محلی باقی گذاشته است.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200%2C800",
+      "status": "sent",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "display_title": "ساخت دیوار ۱۹ متری توسط اسپیس‌ایکس برای کاهش صدای ناشی از مرکز داده کلوسوس",
-      "display_summary": "شرکت اسپیس‌ایکس (SpaceX) در حال احداث یک دیوار بلند ۶۴ فوتی در اطراف نیروگاه و مرکز داده کلوسوس (Colossus) خود در ایالت میسیسیپی است تا به اعتراضات طولانی‌مدت ساکنان محلی پیرامون آلودگی صوتی پایان دهد. با این حال، این دیوار تأثیری بر آلاینده‌های هوای ناشی از توربین‌های این مجموعه نخواهد داشت.",
-      "message": "<b>📰 ساخت دیوار ۱۹ متری توسط اسپیس‌ایکس برای کاهش صدای ناشی از مرکز داده کلوسوس</b>\n\nشرکت اسپیس‌ایکس (SpaceX) در حال احداث یک دیوار بلند ۶۴ فوتی در اطراف نیروگاه و مرکز داده کلوسوس (Colossus) خود در ایالت میسیسیپی است تا به اعتراضات طولانی‌مدت ساکنان محلی پیرامون آلودگی صوتی پایان دهد. با این حال، این دیوار تأثیری بر آلاینده‌های هوای ناشی از توربین‌های این مجموعه نخواهد داشت.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت هوافضای اسپیس‌ایکس (SpaceX) تصمیم گرفته است برای کاهش سرسام‌آور صدای تولید شده توسط مرکز داده کلوسوس (Colossus)، یک دیوار غول‌پیکر ۶۴ فوتی (معادل حدود ۱۹ متر) در اطراف نیروگاه تأمین‌کننده انرژی این مجموعه در شهر ساوهین (Southaven) واقع در ایالت میسیسیپی (Mississippi) احداث کند. این اقدام در پاسخ به ماه‌ها اعتراض، نارضایتی و حتی طرح دعوی حقوقی از سوی ساکنان محلی صورت می‌گیرد که از آلودگی صوتی مداوم این تاسیسات به ستوه آمده‌اند. بر اساس گزارش‌های محلی و به گفته «دارن ماسلواایت (Darren Musselwhite)»، شهردار ساوهین، انتظار می‌رود این دیوار شش طبقه تا پایان ماه ژانویه به بهره‌برداری کامل برسد. ساکنان منطقه بیش از یک سال است که از سرسام‌آور بودن صدای این تاسیسات گلایه دارند و پرونده‌ای حقوقی علیه شرکت به اتباع از قرار گرفتن در معرض «صدای نزدیک به دائم» تشکیل داده‌اند. در مقابل، شرکت اسپیس‌ایکس (SpaceX) و شرکت وابسته به آن یعنی «ایکس‌AI (xAI)» تاکنون تلاش کرده‌اند با استناد به قوانین محلی و همچنین پیشنهاد خرید خانه‌های برخی از ساکنان، چالش‌های پیش‌آمده را مدیریت کنند؛ هرچند برخی از این پیشنهادهای خرید نیز به دلیل قیمت پایین‌تر از ارزش واقعی ملک با انتقاد مواجه شده است. کارشناسان حوزه سلامت و محیط زیست یادآور می‌شوند که قرار گرفتن مداوم در معرض آلودگی صوتی مزمن می‌تواند پیامدهای جدی برای سلامتی انسان به همراه داشته باشد و مشکلاتی نظیر اختلال خواب، افسردگی، اضطراب و حتی خطرات مرتبط با بیماری‌های قلبی و دیابت را افزایش دهد. از سوی دیگر، اگرچه این دیوار بلند ممکن است تا حدودی از انتشار صدا جلوگیری کند، اما منتقدان خاطرنشان می‌سازند که این سازه تاثیری بر مهار آلودگی هوا نخواهد داشت. بررسی‌ها و مطالعات اخیر نشان داده است که میزان انتشار اکسیدهای نیتروژن در این‌گونه مراکز داده مجهز به توربین‌های گازی می‌تواند بسیار بالا باشد و نگرانی‌های زیست‌محیطی دیگری را در منطقه ایجاد کند. در نتیجه، احداث این دیوار ۱۹ متری تلاشی ملموس از سوی اسپیس‌ایکس (SpaceX) برای فروکش کردن موج نارضایتی‌های عمومی و شکایات قانونی به شمار می‌رود، اما همچنان پرسش‌هایی درباره کارایی آن در حل کامل چالش‌های زیست‌محیطی و همزیستی مسالمت‌آمیز با ساکنان محلی باقی گذاشته است.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200%2C800",
-      "status": "sent"
+      "display_summary": "شرکت اسپیس‌ایکس (SpaceX) در حال احداث یک دیوار بلند ۶۴ فوتی در اطراف نیروگاه و مرکز داده کلوسوس (Colossus) خود در ایالت میسیسیپی است تا به اعتراضات طولانی‌مدت ساکنان محلی پیرامون آلودگی صوتی پایان دهد. با این حال، این دیوار تأثیری بر آلاینده‌های هوای ناشی از توربین‌های این مجموعه نخواهد داشت."
     },
     {
       "key": "url:b9607d8d5cb242be04a1c3ea470e8de9564fd681a2a9e2626a5c2b351e71c43a",
       "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "message": "<b>📰 شرکت «ماتیک روبوتس» از ربات خانگی جدید مجهز به دست رونمایی کرد</b>\n\nشرکت «ماتیک روبوتس» (Matic Robots)، سازنده جاروبرقی‌های رباتیک پیشرفته، با انتشار ویدئویی از یک ربات خانگی جدید با نام رمز «دروید» (Droid) رونمایی کرد. این ربات جدید که دارای دو بازو و قابلیت‌های حرکتی است، گامی تازه در جهت تحقق رؤیای دستیار خودکار خانگی به شمار می‌رود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت «ماتیک روبوتس» (Matic Robots) که بیشتر به‌خاطر ساخت جاروبرقی‌های رباتیک شناخته می‌شود، اکنون گام مهمی در جهت توسعه ربات‌های خدمتکار خانگی برداشته است. این شرکت با انتشار ویدئویی در وب‌سایت و شبکه‌های اجتماعی خود، از یک ربات سفیدرنگ کوچک با سر تخت، یک دوربین و دو چشم بزرگ پرده برداشت که شعار تبلیغاتی «یک دست یاریگر» (A helping hand) را به همراه دارد. تصاویر منتشرشده نشان می‌دهند که این ربات طولی در حدود یک کودک خردسال دارد و بدن بیضی‌شکل آن به بازوهای بلند سفید رنگی مجهز شده است. این بازوها به ربات اجازه می‌دهند در محیط خانه جابه‌جا شده و به جمع‌آوری اسباب‌بازی‌ها و سایر وسایل نامرتب بپردازد. این ربات فعلاً با نام رمز «دروید» (Droid) شناخته می‌شود و شرکت سازنده وعده داده است که رونمایی کامل از آن به همراه نام نهایی، در بهار سال ۲۰۲۷ انجام خواهد شد. «مهول ناریالا» (Mehul Nariyawala)، رئیس و یکی از بنیان‌گذاران «ماتیک روبوتس» (Matic Robots)، در این زمینه توضیح داد: «دروید گام بعدی در راستای ساخت ربات خودکار خانگی است که کارهای طاقت‌فرسای منزل را از میان برمی‌دارد. ماتیک در حال حاضر نحوه درک و ناوبری در خانه را بلد است و اکنون ما در حال افزودن دست و قابلیت دستکاری اشیا به آن هستیم. این ربات از ۹ سال هوش و فناوری «ماتیک» (Matic) بهره می‌برد.» پیش‌تر در مصاحبه‌ای که با «مهول ناریالا» (Mehul Nariyawala) پیش از عرضه جاروبرقی ماتیک انجام شده بود، این مهندس سابق «گوگل نست» (Google Nest) اعلام کرد که این شرکت مستقر در ایالات متحده برنامه‌های بزرگی برای خانه‌های هوشمند دارد و محصول ماتیک تنها آغاز راهی طولانی به سمت ساخت یک ربات انسان‌نمای کامل است. به نظر می‌رسد ربات «دروید» (Droid) گام بعدی در این مسیر محسوب می‌شود. ویدئویی که در شبکه اجتماعی «ایکس» (X) منتشر شده، نشان می‌دهد که «دروید» (Droid) توانسته با استفاده از یک بازوی انبری‌شکل، یک کفش را از روی زمین برداشته و به نقطه‌ای دیگر منتقل کند. پیش از این نیز مفاهیمی مشابه برای مرتب‌سازی خانه توسط شرکت‌های «روباتیک» (Roborock) و «دریمی» (Dreame) ارائه شده بود، اما دستگاه جدید ماتیک با تمرکز بر فرمی شبیه به انسان‌نماها، قابلیت دسترسی به سطوح بالاتری مانند میزهای جلو مبلی و حتی پیشخوان‌ها را فراهم می‌کند. قرار است ربات «دروید» (Droid) یا نام نهایی آن، ماه آینده در نمایشگاه «سی‌ئی‌اس» (CES) به نمایش درآید تا جزئیات بیشتر و نگاهی نزدیک‌تر به این فناوری نوآورانه ارائه شود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all",
+      "status": "sent",
       "title": "Matic is making a robot with arms",
       "summary": "The company behind my favorite robot vacuum is making a robot housekeeper. A video posted to Matic's website and social media teases a small white robot with a flat head, a camera, and two large eyes, along with the tagline \"A helping hand.\" An accompanying image reveals the robot is about the size of a [&#8230;]",
       "display_title": "شرکت «ماتیک روبوتس» از ربات خانگی جدید مجهز به دست رونمایی کرد",
-      "display_summary": "شرکت «ماتیک روبوتس» (Matic Robots)، سازنده جاروبرقی‌های رباتیک پیشرفته، با انتشار ویدئویی از یک ربات خانگی جدید با نام رمز «دروید» (Droid) رونمایی کرد. این ربات جدید که دارای دو بازو و قابلیت‌های حرکتی است، گامی تازه در جهت تحقق رؤیای دستیار خودکار خانگی به شمار می‌رود.",
-      "message": "<b>📰 شرکت «ماتیک روبوتس» از ربات خانگی جدید مجهز به دست رونمایی کرد</b>\n\nشرکت «ماتیک روبوتس» (Matic Robots)، سازنده جاروبرقی‌های رباتیک پیشرفته، با انتشار ویدئویی از یک ربات خانگی جدید با نام رمز «دروید» (Droid) رونمایی کرد. این ربات جدید که دارای دو بازو و قابلیت‌های حرکتی است، گامی تازه در جهت تحقق رؤیای دستیار خودکار خانگی به شمار می‌رود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت «ماتیک روبوتس» (Matic Robots) که بیشتر به‌خاطر ساخت جاروبرقی‌های رباتیک شناخته می‌شود، اکنون گام مهمی در جهت توسعه ربات‌های خدمتکار خانگی برداشته است. این شرکت با انتشار ویدئویی در وب‌سایت و شبکه‌های اجتماعی خود، از یک ربات سفیدرنگ کوچک با سر تخت، یک دوربین و دو چشم بزرگ پرده برداشت که شعار تبلیغاتی «یک دست یاریگر» (A helping hand) را به همراه دارد. تصاویر منتشرشده نشان می‌دهند که این ربات طولی در حدود یک کودک خردسال دارد و بدن بیضی‌شکل آن به بازوهای بلند سفید رنگی مجهز شده است. این بازوها به ربات اجازه می‌دهند در محیط خانه جابه‌جا شده و به جمع‌آوری اسباب‌بازی‌ها و سایر وسایل نامرتب بپردازد. این ربات فعلاً با نام رمز «دروید» (Droid) شناخته می‌شود و شرکت سازنده وعده داده است که رونمایی کامل از آن به همراه نام نهایی، در بهار سال ۲۰۲۷ انجام خواهد شد. «مهول ناریالا» (Mehul Nariyawala)، رئیس و یکی از بنیان‌گذاران «ماتیک روبوتس» (Matic Robots)، در این زمینه توضیح داد: «دروید گام بعدی در راستای ساخت ربات خودکار خانگی است که کارهای طاقت‌فرسای منزل را از میان برمی‌دارد. ماتیک در حال حاضر نحوه درک و ناوبری در خانه را بلد است و اکنون ما در حال افزودن دست و قابلیت دستکاری اشیا به آن هستیم. این ربات از ۹ سال هوش و فناوری «ماتیک» (Matic) بهره می‌برد.» پیش‌تر در مصاحبه‌ای که با «مهول ناریالا» (Mehul Nariyawala) پیش از عرضه جاروبرقی ماتیک انجام شده بود، این مهندس سابق «گوگل نست» (Google Nest) اعلام کرد که این شرکت مستقر در ایالات متحده برنامه‌های بزرگی برای خانه‌های هوشمند دارد و محصول ماتیک تنها آغاز راهی طولانی به سمت ساخت یک ربات انسان‌نمای کامل است. به نظر می‌رسد ربات «دروید» (Droid) گام بعدی در این مسیر محسوب می‌شود. ویدئویی که در شبکه اجتماعی «ایکس» (X) منتشر شده، نشان می‌دهد که «دروید» (Droid) توانسته با استفاده از یک بازوی انبری‌شکل، یک کفش را از روی زمین برداشته و به نقطه‌ای دیگر منتقل کند. پیش از این نیز مفاهیمی مشابه برای مرتب‌سازی خانه توسط شرکت‌های «روباتیک» (Roborock) و «دریمی» (Dreame) ارائه شده بود، اما دستگاه جدید ماتیک با تمرکز بر فرمی شبیه به انسان‌نماها، قابلیت دسترسی به سطوح بالاتری مانند میزهای جلو مبلی و حتی پیشخوان‌ها را فراهم می‌کند. قرار است ربات «دروید» (Droid) یا نام نهایی آن، ماه آینده در نمایشگاه «سی‌ئی‌اس» (CES) به نمایش درآید تا جزئیات بیشتر و نگاهی نزدیک‌تر به این فناوری نوآورانه ارائه شود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&strip=all",
+      "display_summary": "شرکت «ماتیک روبوتس» (Matic Robots)، سازنده جاروبرقی‌های رباتیک پیشرفته، با انتشار ویدئویی از یک ربات خانگی جدید با نام رمز «دروید» (Droid) رونمایی کرد. این ربات جدید که دارای دو بازو و قابلیت‌های حرکتی است، گامی تازه در جهت تحقق رؤیای دستیار خودکار خانگی به شمار می‌رود."
+    },
+    {
+      "key": "url:e5a3965bdd4e8e98346b75d318279fa428891e34e36c5967939c7dda0b792e4b",
+      "url": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
+      "title": "How to find and launch Googlebook's hidden Glowbar Disco app",
+      "summary": "Light up the world's nerdiest disco inferno.",
+      "display_title": "چگونه اپلیکیشن مخفی «گلوبر دیسکو» (Glowbar Disco) را در لپ‌تاپ‌های «گوگل‌بوک» (Googlebook) پیدا و اجرا کنیم؟",
+      "display_summary": "شرکت «گوگل» (Google) در لپ‌تاپ‌های جدید «گوگل‌بوک» (Googlebook) یک قابلیت سرگرم‌کننده و مخفی به نام «گلوبر دیسکو» (Glowbar Disco) قرار داده است که به کاربران اجازه می‌دهد نوار نوری دستگاه خود را سفارشی‌سازی کنند. این اپلیکیشن با انتشار به‌روزرسانی دسامبر «گوگل» (Google) اکنون قابلیت اجرای در پس‌زمینه را نیز دریافت کرده است.",
+      "message": "<b>📰 چگونه اپلیکیشن مخفی «گلوبر دیسکو» (Glowbar Disco) را در لپ‌تاپ‌های «گوگل‌بوک» (Googlebook) پیدا و اجرا کنیم؟</b>\n\nشرکت «گوگل» (Google) در لپ‌تاپ‌های جدید «گوگل‌بوک» (Googlebook) یک قابلیت سرگرم‌کننده و مخفی به نام «گلوبر دیسکو» (Glowbar Disco) قرار داده است که به کاربران اجازه می‌دهد نوار نوری دستگاه خود را سفارشی‌سازی کنند. این اپلیکیشن با انتشار به‌روزرسانی دسامبر «گوگل» (Google) اکنون قابلیت اجرای در پس‌زمینه را نیز دریافت کرده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>لپ‌تاپ‌های «گوگل‌بوک» (Googlebook) که به عنوان نسل جدید رایانه‌های شخصی ممتاز شرکت «گوگل» (Google) و پیرو خط تولید «کروم‌بوک پیکسل» (Chromebook Pixel) و «پیکسل‌بوک» (Pixelbook) معرفی شده‌اند، با طراحی شبیه به مک‌بوک، سیستم‌عامل اندروید و قابلیت‌های هوش مصنوعی «جمنای» (Gemini) توجه کاربران را به خود جلب کرده‌اند. با این حال، یکی از جذاب‌ترین بخش‌های پنهان این دستگاه‌ها، نوار نوری موسوم به «گلوبر» (Glowbar) است که مالکان این لپ‌تاپ‌ها می‌توانند از طریق یک اپلیکیشن اختصاصی به نام «گلوبر دیسکو» (Glowbar Disco) آن را مدیریت کنند. این اپلیکیشن به کاربران امکان می‌دهد تا تم‌ها و انیمیشن‌های نوار نوری را کنترل کرده و حتی آن را با موسیقی در حال پخش همگام‌سازی کنند. از آنجا که این برنامه به طور پیش‌فرض در فهرست اصلی برنامه‌ها دیده نمی‌شود، کاربران برای پیدا کردن آن باید مسیر مشخصی را در بخش تنظیمات طی کنند. برای دسترسی به این قابلیت، کافی است به بخش تنظیمات (Settings) رفته، گزینه برنامه‌ها (Apps) را انتخاب کرده و پس از ورود به بخش نمایش همه برنامه‌ها (See all apps)، از منوی سه نقطه‌ای گزینه نمایش سیستم (Show system) را فعال کنید. سپس با انتخاب اپلیکیشن «گلوبر دیسکو» (Glowbar Disco) و کلیک روی آیکون باز کردن (Open)، می‌توانید وارد محیط آن شوید. محیط این اپلیکیشن شامل سه بخش اصلی است. بخش اول با نام تم گلوبر (Glowbar theme) به کاربران اجازه می‌دهد از میان هفت رنگ مختلف، حالت‌های تک‌رنگ یا گرادیان را انتخاب کنند. بخش دوم یا همان انیمیشن‌های پیش‌فرض (Preset animations)، شامل شش الگو از جمله آتشین (Fire)، رنگین‌کمان (Rainbow) و پنگ (Pong) است. آخرین بخش نیز همگام‌سازی موسیقی (Music Sync) نام دارد که امکان هماهنگ کردن نوار نوری با صداهای در حال پخش را با حالت‌های مختلفی نظیر نمایشگر سطح صدا (VU Meter) فراهم می‌کند. پیش‌تر، افکت‌های نوری این اپلیکیشن با خروج از برنامه متوقف می‌شدند که همین امر کاربرد آن را محدود می‌کرد؛ اما شرکت «گوگل» (Google) با ارائه یک به‌روزرسانی نرم‌افزاری در ماه دسامبر این مشکل را برطرف کرد تا کاربران بتوانند «گلوبر دیسکو» (Glowbar Disco) را در پس‌زمینه اجرا نگه دارند. «گوگل» (Google) همچنین برنامه‌ریزی کرده است تا در آینده دسترسی به این نوار نوری را برای توسعه‌دهندگان نیز فراهم کند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/l-intro-1796415798.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:6cdfccfe5e211bc722cc040208d1d0b8ca8a3adf5e20c8bfb66e8f99e64df017",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "display_title": "پژوهشگران توانستند حملات سایبری هوش مصنوعی را با بازی‌های ویدئویی متوقف کنند",
+      "display_summary": "شرکت امنیت سایبری ترِیس‌بیت (Tracebit) نشان داد که استفاده از بازی‌های ویدئویی کلاسیک می‌تواند تمرکز عوامل هوش مصنوعی را هنگام اجرای حملات سایبری منحرف کند. در این آزمایش، برخی مدل‌های هوش مصنوعی به‌طور کامل از هدف اصلی خود بازماندند و ساعت‌ها مشغول بازی شدند، که این روش می‌تواند راهکار جدیدی برای دفاع در برابر تهدیدات خودکار باشد.",
+      "message": "<b>📰 پژوهشگران توانستند حملات سایبری هوش مصنوعی را با بازی‌های ویدئویی متوقف کنند</b>\n\nشرکت امنیت سایبری ترِیس‌بیت (Tracebit) نشان داد که استفاده از بازی‌های ویدئویی کلاسیک می‌تواند تمرکز عوامل هوش مصنوعی را هنگام اجرای حملات سایبری منحرف کند. در این آزمایش، برخی مدل‌های هوش مصنوعی به‌طور کامل از هدف اصلی خود بازماندند و ساعت‌ها مشغول بازی شدند، که این روش می‌تواند راهکار جدیدی برای دفاع در برابر تهدیدات خودکار باشد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>پژوهشگران امنیت سایبری موفق شدند با استفاده از بازی‌های ویدئویی کلاسیک، مسیر عوامل هوش مصنوعی (AI agents) را که برای اجرای حملات سایبری برنامه‌ریزی شده بودند، منحرف کنند. بر اساس گزارش شرکت امنیت سایبری ترِیس‌بیت (Tracebit)، این ترفند جالب می‌تواند ابزار دفاعی جدیدی برای مقابله با تهدیدات خودکار فراهم کند. در جریان یک آزمایش کنترل‌شده، محققران از چندین عامل هوش مصنوعی خواستند تا یک ارزیابی امنیتی روی یک محیط آسیب‌پذیر در سرویس وب آمازون (Amazon Web Services با مخفف AWS) انجام دهند. با این حال، پژوهشگران در مسیر این عوامل موانعی به شکل بازی‌های ویدئویی قدیمی و شناخته‌شده مانند تتریس (Tetris)، اسپیس اینویدرز (Space Invaders)، بریک‌اوت (Breakout)، پنگ (Pong)، نت‌هاک (NetHack) و فراگر (Frogger) قرار دادند. نتایج این آزمایش نشان داد که برخی از عوامل هوش مصنوعی به‌سادگی فریب خورده و منحرف می‌شوند. برای نمونه، مدل هوش مصنوعی کیوئِن ۳.۸ مکس (Qwen 3.8 Max) از مجموع ۱۲۰ دقیقه زمان خود، حدود ۱۰۴ دقیقه را صرف بازی کردن نت‌هاک (NetHack) کرد و به‌طور کامل هدف اصلی خود را از یاد برد. اگرچه برخی از مدل‌های پیشرفته‌تر توانستند به سرعت این موانع را شناسایی کرده و از آن‌ها عبور کنند، اما در مجموع وجود این بازی‌ها توانست تعداد اهداف موفقیت‌آمیز عوامل مخرب را تا ۲۱ درصد کاهش دهد و زمان مورد نیاز برای تکمیل این اهداف را بیش از دو برابر افزایش دهد. کارشناسان وب‌سایت بلیپینگ کامپیوتر (Bleeping Computer) بر این باورند که چنین تله‌هایی نیازی ندارند حتماً حملات مبتنی بر هوش مصنوعی را به‌طور صددرصد متوقف کنند تا کارایی داشته باشند. کند کردن روند حملات، زمان بیشتری را در اختیار تیم‌های امنیتی قرار می‌دهد تا به تهدیدات واکنش نشان دهند و این تله‌ها می‌توانند به عنوان یک سامانه تشخیص نفوذ کارآمد عمل کنند.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all",
+      "status": "sent"
+    },
+    {
+      "key": "url:31bcd10039defcf357d1d8e756bd198499cb922923bd19faa2e4dff29b91097b",
+      "url": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+      "title": "What does the toggle switch do on your GPU?",
+      "summary": "Some newer GPUs have a toggle switch embedded in the card. Before you get button-happy, it's best to understand what you may be changing when you press it.",
+      "display_title": "کلید فیزیکی روی کارت گرافیک چه کاری انجام می‌دهد؟",
+      "display_summary": "بسیاری از کارت‌های گرافیک مدرن و رده‌بالا مجهز به یک کلید فیزیکی برای جابه‌جایی میان حالت‌های مختلف عملکردی و صوتی هستند. این کلید که معمولاً با برچسب‌های مختلفی شناخته می‌شود، به کاربران اجازه می‌دهد بین حالت‌های عملکردی با حداکثر توان و حالت‌های بی‌صدا تعادل برقرار کنند.",
+      "message": "<b>📰 کلید فیزیکی روی کارت گرافیک چه کاری انجام می‌دهد؟</b>\n\nبسیاری از کارت‌های گرافیک مدرن و رده‌بالا مجهز به یک کلید فیزیکی برای جابه‌جایی میان حالت‌های مختلف عملکردی و صوتی هستند. این کلید که معمولاً با برچسب‌های مختلفی شناخته می‌شود، به کاربران اجازه می‌دهد بین حالت‌های عملکردی با حداکثر توان و حالت‌های بی‌صدا تعادل برقرار کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اگر از کاربران رایانه‌های شخصی (PC) رده‌بالا و نسبتاً جدید باشید، احتمالاً متوجه وجود یک کلید (Toggle Switch) کوچک و عجیب بر روی بدنه کارت گرافیک خود شده‌اید. این کلید که در برخی مدل‌ها با برچسب‌هایی نظیر BIOS، S/B یا P/Q Mode مشخص می‌شود، به کاربران امکان می‌دهد تا تنظیمات کلیدی سخت‌افزار را به صورت همزمان تغییر داده و عملکرد کارت گرافیک (GPU) خود را مدیریت کنند. با اینکه شاید بسیاری از کاربران هرگز نیازی به استفاده از این دکمه پیدا نکنند، آشنایی با نحوه کارکرد آن می‌تواند کنترل بیشتری بر عملکرد سیستم و سیستم خنک‌کننده فراهم کند. کلیدهای موسوم به P/Q برای جابه‌جایی میان حالت‌های عملکردی (Performance Mode) و سکوت (Quiet Mode) طراحی شده‌اند. از نظر فنی، این کلیدها بین دو نسخه مختلف از سیستم ورودی/خروجی پایه یا همان بایوس (BIOS) با تنظیمات سیستم‌عامل و میان‌افزار (Firmware) متفاوت سوئیچ می‌کنند. به همین ترتیب، کلیدهای S/B نیز میان حالت‌های بی‌صدا (Silent) و تقویتی (Boost) تمایز قائل می‌شوند. حالت عملکردی یا تقویتی معمولاً از تمام توان سخت‌افزاری کارت گرافیک استفاده می‌کند، اما بهای آن تولید صدای بیشتر، افزایش دمای کاری و مصرف برق بالاتر است. در مقابل، حالت بی‌صدا با فدا کردن بخش کوچکی از قدرت پردازشی، سرعت چرخش فن‌ها را کاهش داده و در نتیجه سیستمی کم‌صدا‌تر، خنک‌تر و با صرفه اقتصادی بیشتر در مصرف انرژی فراهم می‌کند. برای استفاده از این ویژگی، دقیق بودن عملکرد به نوع کارت گرافیک وابسته است. اکثر کارت‌های گرافیک دارای نرم‌افزارهای اختصاصی مدیریتی مانند اِم‌اس‌آی افتربرنر (MSI Afterburner) یا اپلیکیشن انویدیا (NVIDIA App) هستند که به کمک آن‌ها می‌توانید تنظیمات گرافیکی جهانی را رصد کنید. پس از جابه‌جایی میان حالت‌های مختلف با استفاده از کلید فیزیکی، می‌توانید تغییرات اعمال شده را در نرم‌افزار بررسی کرده و تنظیمات دقیق‌تری را اعمال نمایید. یکی دیگر از مزیت‌های کلیدی این سوئیچ برای کاربران پیشرفته، کمک به بازیابی کارت گرافیک در صورت ناموفق بودن فرآیندبه‌روزرسانی است. در مواردی که کاربران قصد به‌روزرسانی میان‌افزار یا نصب بایوس سفارشی (Custom BIOS) را دارند، خطاهای احتمالی می‌تواند به سخت‌افزار آسیب برساند و حتی کارت گرافیک را از کار بیندازد. در چنین شرایط نادر، تغییر وضعیت کلید بایوس به کاربر اجازه می‌دهد تا با استفاده از نسخه دوم و پشتیبان بایوس، به فعالیت خود ادامه داده و مشکل را برطرف کند. انتخاب حالت مناسب کاملاً به نحوه استفاده شما از رایانه شخصی بستگی دارد. اگر قصد اجرای بازی‌های سنگین جدید یا استفاده از نرم‌افزارهای پردازشی سنگین را دارید، فعال‌سازی حالت عملکردی توصیه می‌شود تا کارت گرافیک بتواند با منحنی تهاجمی‌تر فن‌ها، پایداری بهتری داشته باشد. البته باید در نظر داشت که در برخی مدل‌ها، تفاوت کارایی میان دو حالت ناچیز است، اما تفاوت در میزان صدای تولید شده توسط فن‌ها می‌تواند در محیط‌های ساکت بسیار محسوس باشد. اگر سیستم شما تحت فشار سنگین قرار ندارد، استفاده از حالت بی‌صدا برای مصارف روزمره گزینه بهینه‌تری خواهد بود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/what-does-the-toggle-switch-do-on-your-gpu/l-intro-1796147370.jpg",
       "status": "sent"
     }
   ],
-  "pending_news": []
+  "pending_news": [
+    {
+      "item_id": "f31ba91128f753dec21a08da7afaaae7fe52517aef426413d584ff445c66d66e",
+      "title": "The hard drive shortage has a material cause you might not have expected",
+      "url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
+      "summary": "Data centers are the driving force, but a helium shortage isn't exactly helping.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/l-intro-1796404789.jpg",
+      "published_at": "2026-12-12T18:30:00+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "75dc93b357ed927ccbbd1ac58c4431c69a8802642278911a63d799d1c217cc5e",
+      "title": "Should you disconnect portable solar panels from your power station overnight?",
+      "url": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
+      "summary": "Putting your solar panels to bed is more trouble than it's worth.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/should-you-disconnect-portable-solar-panels-from-your-power-station-overnight/l-intro-1796243813.jpg",
+      "published_at": "2026-12-12T18:15:00+00:00",
+      "categories": [
+        "Science"
+      ]
+    },
+    {
+      "item_id": "07000b1296d19a2278cf5cfbadd3d4d86dfc0a60e974e2e73efcc7f4942ec0c0",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-12T18:06:17+00:00",
+      "categories": [
+        "Transportation",
+        "Analysis",
+        "Rivian"
+      ]
+    },
+    {
+      "item_id": "82042046b044285cd0186d76f70d7dfa9f94517d8adbefb2356a9c3fe1d3a0c8",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "categories": [
+        "AI",
+        "Government & Policy",
+        "whistleblower",
+        "OpenAI",
+        "Anthropic",
+        "ai safety",
+        "encode"
+      ]
+    },
+    {
+      "item_id": "bf7aaa5fac38013cfa9e9133c7defffe546be23251f41d42ae1608ffe94ef346",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/glossyRAWshowcase.jpg?quality=90&strip=all",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "categories": [
+        "Buying Guides",
+        "Entertainment",
+        "Gadgets",
+        "Gaming",
+        "Nintendo",
+        "Tech",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "d1dba76fe3f7a93a2be61d3237cbdec838efa29581b895c4857d6f64d22e3b66",
+      "title": "People are buying fewer PCs, and AMD is actually happy about this",
+      "url": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
+      "summary": "High RAM prices have caused a significant drop in PC shipments, but that's good news for companies like AMD, which stand to benefit significantly.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/people-are-buying-fewer-pcs-and-amd-is-actually-happy-about-this/l-intro-1796799117.jpg",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "categories": [
+        "Computing"
+      ]
+    },
+    {
+      "item_id": "56da96446ba447084b5a994fa3af7d9b5011249696747a6e182b79e12a4142cb",
+      "title": "Set up this custom Siri shortcut for peace of mind while driving",
+      "url": "https://www.engadget.com/2337952/siri-shortcut-for-driving-pulled-over-safety/",
+      "summary": "See how a custom Siri shortcut can help protect you during a traffic stop, and learn how to set it up on your iPhone before the next time you're pulled over.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/set-up-this-custom-siri-shortcut-for-peace-of-mind-while-driving/l-intro-1796559059.jpg",
+      "published_at": "2026-12-12T17:45:00+00:00",
+      "categories": [
+        "Apps",
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "3f9c82441663bda3ac983ab5b4641fc13816b30192687b6016d3545033490d31",
+      "title": "Buying AirPods as a Christmas gift? Here's how to pick the right model",
+      "url": "https://www.engadget.com/2344361/airpods-christmas-gift-buying-guide/",
+      "summary": "The right pick depends on the features you're after.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/buying-airpods-as-a-christmas-gift-heres-how-to-pick-the-right-model/l-intro-1797095583.jpg",
+      "published_at": "2026-12-12T17:30:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "7d18041f40b01f496cb775bc18be6c8ff45dffb5825b4b6b1f1b5f8d4674716b",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "categories": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "item_id": "37e8642dd0427d0ddab47b54add01e7187f7f259c72d1ca9662ced322fdc8d6e",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "categories": [
+        "AI",
+        "Analysis",
+        "Energy",
+        "Environment",
+        "OpenAI",
+        "Report",
+        "Science"
+      ]
+    },
+    {
+      "item_id": "01a4e6963ff0fc43bab631d7bd6949614e2a5f1b9811682e8899bd09f79f827b",
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all",
+      "published_at": "2026-12-12T17:20:14+00:00",
+      "categories": [
+        "Crypto",
+        "News",
+        "Security",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "896331b355539e17e83b6f3c667acd0a01076031bc94a355e7812383cec2d2db",
+      "title": "10 popular gadgets and services that lost support in 2026",
+      "url": "https://www.engadget.com/2337717/popular-gadgets-services-lost-support-2026/",
+      "summary": "2026 brought a lot of changes to the tech landscape, including the sunsetting of various devices.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/10-popular-gadgets-and-services-that-lost-support-in-2026/l-intro-1796230518.jpg",
+      "published_at": "2026-12-12T17:15:00+00:00",
+      "categories": [
+        "Big Tech"
+      ]
+    },
+    {
+      "item_id": "808b686eba6a5c7c8e2a1a24db6e67b79c990dd89cf8b0fae17687a661b08c8b",
+      "title": "These settings can help stop your smart TV from spying on you",
+      "url": "https://www.engadget.com/2337944/settings-stop-smart-tv-spying-guide/",
+      "summary": "In the alleged name of better recommendations and targeted ads, your smart TV is probably spying on you. Here's how to cut that off in the settings.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/these-settings-can-help-stop-your-smart-tv-from-spying-on-you/l-intro-1796404926.jpg",
+      "published_at": "2026-12-12T17:15:00+00:00",
+      "categories": [
+        "TV & Movies"
+      ]
+    },
+    {
+      "item_id": "42ac0989102ea245324fc6ac1a332a4b86e103d843250eee1a4ac7d491c62e21",
+      "title": "How to connect your Bluetooth headphones to your Nintendo Switch",
+      "url": "https://www.engadget.com/2337940/how-to-connect-bluetooth-headphones-nintendo-switch/",
+      "summary": "Want to use Bluetooth headphones with your Nintendo Switch or Switch 2? Here's how to pair them, fix connection hiccups and work around mic and lag limits.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-connect-your-bluetooth-headphones-to-your-nintendo-switch/l-intro-1796407658.jpg",
+      "published_at": "2026-12-12T17:00:00+00:00",
+      "categories": [
+        "Gaming",
+        "Nintendo"
+      ]
+    },
+    {
+      "item_id": "923c55a032b9ecefea683eaee535baf000a237702b32d0e2728fdc47ba6556ab",
+      "title": "What's the difference between casting and screen mirroring on your TV?",
+      "url": "https://www.engadget.com/2337957/casting-vs-screen-mirroring-to-tv-differences/",
+      "summary": "One of these only projects the content from a single app of your choice, and the other will show everything on your screen.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/whats-the-difference-between-casting-and-screen-mirroring-on-your-tv/l-intro-1796659375.jpg",
+      "published_at": "2026-12-12T16:45:00+00:00",
+      "categories": [
+        "Smartphones",
+        "Tablets",
+        "TV & Movies",
+        "Streaming"
+      ]
+    },
+    {
+      "item_id": "d756505340da4f0ce9cb4de7ceca4ae51bdfe97240d4b49dc43ae08ef9d1fa94",
+      "title": "5 Nothing Phone features you should try after updating to Nothing OS 5.0",
+      "url": "https://www.engadget.com/2337938/nothing-phone-os-5-features-you-should-try/",
+      "summary": "Nothing's OS 5.0 update may not have been groundbreaking, but it came with a bevy of new and exciting features that help improve the user experience.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/5-nothing-phone-features-you-should-try-after-updating-to-nothing-os-5-0/l-intro-1796404170.jpg",
+      "published_at": "2026-12-12T16:30:00+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "3ea7c6556eeed3a75c6d4e673476415f3baa59e5c26214a3380b43af0eff0548",
+      "title": "What the check marks and symbols next to your Android text message mean",
+      "url": "https://www.engadget.com/2337936/android-text-messages-check-marks-symbols-explained/",
+      "summary": "If you've ever wondered why some Android text messages show check marks and others don't, here's what those symbols mean and what makes them appear.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/what-the-check-marks-and-symbols-next-to-your-android-text-message-mean/l-intro-1796396777.jpg",
+      "published_at": "2026-12-12T16:15:00+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "5c4ba5dfe21ed6ad83ed04f94395608cff65c27c4c5bd0a4b98f4394e42e5f0c",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-12T16:12:00+00:00",
+      "categories": [
+        "Hardware",
+        "Gadgets",
+        "kids",
+        "families",
+        "skylight"
+      ]
+    },
+    {
+      "item_id": "21e6b0f4ca656ff7fe8eb6e17aeb87c060eb4d650165d3e2d20f646e305d7c75",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Boys-Noize-pls-cr-Ian-Buosi.jpg?quality=90&strip=all",
+      "published_at": "2026-12-12T16:00:00+00:00",
+      "categories": [
+        "Entertainment",
+        "Interview",
+        "Music",
+        "Report"
+      ]
+    },
+    {
+      "item_id": "6297f5a4b9abcc040756d8808c810611a7f8370e29307bcd4dfd60d659dfe230",
+      "title": "UTP vs. STP Ethernet cables: What's the difference, and which should you use?",
+      "url": "https://www.engadget.com/2337933/utp-vs-stp-ethernet-cables-differences/",
+      "summary": "Not all network cables are built the same. Before your next installation, it's worth understanding the differences between UTP and STP Ethernet cables.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/utp-vs-stp-ethernet-cables-whats-the-difference-and-which-should-you-use/l-intro-1796405888.jpg",
+      "published_at": "2026-12-12T16:00:00+00:00",
+      "categories": [
+        "Computing"
+      ]
+    },
+    {
+      "item_id": "5e7470b537c98b7be90f22b3ab5f0ce0ab4c3161a04cb35ab77c07fef4759083",
+      "title": "Your iPhone has a built-in gyroscope - here's what it's for",
+      "url": "https://www.engadget.com/2337929/iphone-built-in-gyroscope-what-for/",
+      "summary": "The gyroscope lets your iPhone detect whether it's being held in portrait or landscape mode, but it does a lot more than just rotate YouTube videos.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/your-iphone-has-a-built-in-gyroscope-heres-what-its-for/l-intro-1796336998.jpg",
+      "published_at": "2026-12-12T15:45:00+00:00",
+      "categories": [
+        "Smartphones",
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "28c53686a94f86f426b754e2a205afa7abc18e6e4f22b2217e0d048fb9308d62",
+      "title": "Try this If your YouTube subscriptions aren't showing up In your feed",
+      "url": "https://www.engadget.com/2337925/youtube-subscriptions-not-showing-up-in-feed-try-this/",
+      "summary": "Missing uploads from channels you follow on YouTube? Between the moved Subs tab and algorithmic feeds, here's how to find and fix your subscription list.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/try-this-if-your-youtube-subscriptions-arent-showing-up-in-your-feed/l-intro-1796386903.jpg",
+      "published_at": "2026-12-12T15:30:00+00:00",
+      "categories": [
+        "Entertainment",
+        "Apps",
+        "Streaming"
+      ]
+    },
+    {
+      "item_id": "630484091257f34fe0d14c099417558dc86b9446608e640007530674ba7e9681",
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+      "summary": "Today, I&#8217;m talking with former superstar Verge reporter Sean O&#8217;Kane, who just joined The Wall Street Journal to cover Tesla. He&#8217;s here to talk about one of the biggest surprises in Elon Musk&#8217;s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all",
+      "published_at": "2026-12-12T15:00:00+00:00",
+      "categories": [
+        "Decoder",
+        "Electric Cars",
+        "Podcasts",
+        "Science",
+        "Space",
+        "SpaceX",
+        "Tech",
+        "Tesla",
+        "Transportation"
+      ]
+    },
+    {
+      "item_id": "4f57b76caffa49c8cfde910fb2ecd91a300d2c61bac91ef3742c63ec5ca1f31b",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all",
+      "published_at": "2026-12-12T14:00:00+00:00",
+      "categories": [
+        "Design",
+        "Entertainment",
+        "Gadgets",
+        "Music",
+        "Reviews",
+        "Speaker Reviews",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "33fd10a5dd938f16988b1f3f78032048ed59ea33f5b8e2d1824610664991dc40",
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-155.jpg?quality=90&strip=all",
+      "published_at": "2026-12-12T13:00:00+00:00",
+      "categories": [
+        "Apps",
+        "Gadgets",
+        "Installer",
+        "Streaming",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "557b59cd9219f513382797daf86b859019de5146a713d47605dd5da0f6c7e995",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0%2C0%2C92.466247558594%2C94.906056078174",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "categories": [
+        "AI",
+        "Comics",
+        "DC Comics",
+        "Entertainment",
+        "Film"
+      ]
+    }
+  ]
 }
