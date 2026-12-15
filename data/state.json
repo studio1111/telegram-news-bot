@@ -1,34 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds",
-    "https://www.theverge.com/gadgets/1024416/apple-watch-ultra-4-ugreen-finetrack-2-bluetooth-tracker-deal-sale",
-    "https://www.theverge.com/gadgets/1025498/google-home-smart-speaker-holiday-2026-deal-sale",
-    "https://www.theverge.com/games/1025430/xbox-nano-controller-direct-cloud-wifi-connectivity",
-    "https://www.theverge.com/games/1025596/valve-steam-indie-games-missing-launch-dates",
-    "https://www.theverge.com/games/1025722/valve-steam-game-increase-submissions",
-    "https://www.theverge.com/news/1024649/xbox-chief-operating-officer-helen-chiang-depature-comments",
-    "https://www.theverge.com/streaming/1025029/netflix-ai-discover-recommendations",
-    "https://www.theverge.com/tech/1024300/europe-freezer-fridge-hack-cyberattack",
-    "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
-    "https://www.theverge.com/tech/1024748/apple-q4-2026-iphone-sales-earnings",
-    "https://www.theverge.com/tech/1024835/meta-vr-quest-2-pro-os-end-updates",
-    "https://www.theverge.com/tech/1024915/apple-iphone-duo-supply-chain-constraints",
-    "https://www.theverge.com/tech/1025002/apple-watch-audio-intelligence-watchos-beta",
-    "0bd3234d7db0609148c738c67d1a5d372a0d5186e0676a76e55defdfe51824ba",
-    "43e5e83078ae49f75b7f4a012fab1b1a6edfb7d2793fb86c3d484d38ccc4627d",
-    "4420cd7d3ed843acbc303a8c659a2eed68d8d3a741a13f50873279b6b3b75aa5",
-    "48470d89d838f8a78ff23244b97fa4a095a9f68014357da3f4912698bb32ee81",
-    "492be1c059c269941b8fc74b42e521dc85fa28f2fe107b201a1da86694147a60",
-    "49444402d88b99bf87d3d8363ed126ec237ac489aae173ae3a02f416c266889f",
-    "571b97fe1c0b007b364f6c6d86690cfe9e80a12f96242a57d2c1076137ecb6bf",
-    "5f74742f303e01951dc40e5c41c68e5d95b577eade1f8b1fee04e551eae385ff",
-    "6020cb61fd48f64ba996fd01c0644ad2b57a61fe82b005f904d5c18b62ee0f7c",
-    "6121eb0358d61aaa3e540dcbd1b364a9db641696e7df504ec1d22cd98ee98c24",
-    "6183217537fed092f2a9229775f5f5badf45abb3deb77516934d918543fb3ac0",
-    "6bd0231ef12404f74423de2a083e88d2ea47c647247562ea3415aaf690c75432",
-    "6cefb655747e80e026cc716fe31920cc921d03711ea0109999048cb57c60fe74",
-    "74b84cda37c0501449dfd2dbaeffcd2ea454b3b2118452f7becb2563c332bbf2",
     "7751f5632fd75d3ee5a87d31e66cfb78d02189a8261eba339a78622a5813b917",
     "7834870c9876eece63b78fa7ab21e186c753037b1f1362a5370e94af01b093c4",
     "7d2fb36f1531105ca5a75e61511535e9cba98c2fc56cb86f7624bcd8762f1bf3",
@@ -5000,30 +4972,37 @@
     "https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/",
     "https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro/",
     "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/",
-    "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/"
+    "https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/",
+    "f92f50df5fef75815d4f13559291050dd8813c7bc2de02888e20da856fd3c2f6",
+    "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+    "https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds",
+    "https://www.theverge.com/gadgets/1024416/apple-watch-ultra-4-ugreen-finetrack-2-bluetooth-tracker-deal-sale",
+    "e9b15ae793ea25863c4644302fa73971d0b195b416a0d05ada02ddf41f767580",
+    "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
+    "https://www.theverge.com/gadgets/1025498/google-home-smart-speaker-holiday-2026-deal-sale",
+    "https://www.theverge.com/games/1025430/xbox-nano-controller-direct-cloud-wifi-connectivity",
+    "https://www.theverge.com/games/1025596/valve-steam-indie-games-missing-launch-dates",
+    "https://www.theverge.com/games/1025722/valve-steam-game-increase-submissions",
+    "https://www.theverge.com/news/1024649/xbox-chief-operating-officer-helen-chiang-depature-comments",
+    "https://www.theverge.com/streaming/1025029/netflix-ai-discover-recommendations",
+    "973adc004ebe11961f17ad00bcead63f50fd1e65f512d243c394ff6a840216ff",
+    "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/",
+    "https://www.theverge.com/tech/1024300/europe-freezer-fridge-hack-cyberattack",
+    "https://www.theverge.com/tech/1024588/brave-lawsuit-ai-scraping-new-york-times",
+    "https://www.theverge.com/tech/1024748/apple-q4-2026-iphone-sales-earnings",
+    "https://www.theverge.com/tech/1024835/meta-vr-quest-2-pro-os-end-updates",
+    "0bd3234d7db0609148c738c67d1a5d372a0d5186e0676a76e55defdfe51824ba",
+    "43e5e83078ae49f75b7f4a012fab1b1a6edfb7d2793fb86c3d484d38ccc4627d",
+    "4420cd7d3ed843acbc303a8c659a2eed68d8d3a741a13f50873279b6b3b75aa5",
+    "48470d89d838f8a78ff23244b97fa4a095a9f68014357da3f4912698bb32ee81",
+    "51eebd7ca69466b91acccd3b0798a32f131f50a8f88a307c3674e8c05c9b1476",
+    "e15b4763a8de018d150711b7dbfbc686064aa9e916eddc823575b0a0a1d3014a",
+    "https://www.theverge.com/entertainment/1048609/best-games-2026",
+    "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+    "https://www.theverge.com/tech/1024915/apple-iphone-duo-supply-chain-constraints",
+    "https://www.theverge.com/tech/1025002/apple-watch-audio-intelligence-watchos-beta"
   ],
   "published_stories": [
-    {
-      "title": "What is the average lifespan of recordable Blu-ray discs?",
-      "summary": "How long they will last depends on a few factors.",
-      "url": "https://www.engadget.com/2307784/average-lifespan-recordable-blu-ray-discs/",
-      "display_title": "بررسی طول عمر دیسک‌های بلوری قابل ضبط (Recordable Blu-ray Discs) و چالش‌های آرشیو بلندمدت داده‌ها",
-      "display_summary": "دیسک‌های بلوری قابل ضبط (BD-R) با وجود جایگزینی توسط سرویس‌های ابری و حافظه‌های فلش، همچنان گزینه‌ای مقرون‌به‌صرفه برای آرشیو داده‌ها محسوب می‌شوند. با این حال، عوامل متعددی مانند کیفیت ساخت، پدیده پوسیدگی دیسک (Disc Rot) و کاهش پشتیبانی صنعت از سخت‌افزارهای نوری، طول عمر و قابلیت دسترسی بلندمدت به این اطلاعات را تحت تأثیر قرار می‌دهند."
-    },
-    {
-      "title": "Why your Roku might be plugged into the wrong HDMI port",
-      "summary": "A Roku isn't as sensitive to the chosen HDMI port as a game console or sound bar, but you should still choose the right one for the job.",
-      "url": "https://www.engadget.com/2307791/why-roku-plugged-into-wrong-hdmi-port/",
-      "display_title": "چرا دستگاه‌های استریم روکو (Roku) ممکن است به پورت نامناسبی متصل شده باشند؟",
-      "display_summary": "دستگاه‌های پخش استریم روکو (Roku) برخلاف کنسول‌های بازی حساسیت زیادی به نوع پورت HDMI ندارند، اما انتخاب پورت و کابل مناسب برای بهره‌مندی از بهترین کیفیت تصویر و صدا همچنان حائز اهمیت است. رعایت نکاتی مانند عدم اشغال پورت‌های مخصوص سیستم‌های صوتی و فعال‌سازی تنظیمات پیشرفته می‌تواند تجربه تماشای محتوا را بهبود ببخشد."
-    },
-    {
-      "title": "The Disney+ app on Meta Quest now includes 3D movies",
-      "summary": "Meta is starting to sell 3D films too.",
-      "url": "https://www.engadget.com/2312296/the-disney-app-on-meta-quest-now-includes-3d-movies/",
-      "display_title": "اضافه شدن فیلم‌های سه‌بعدی به اپلیکیشن دیزنی‌پلاس در هدست‌های متا کوئست",
-      "display_summary": "شرکت‌های دیزنی (Disney) و متا (Meta) با ارائه نسخه جدید اپلیکیشن دیزنی‌پلاس (Disney+) برای هدست‌های متا کوئست (Meta Quest)، امکان تماشای بیش از ۶۰ فیلم سه‌بعدی را با کیفیت‌های پیشرفته فراهم کردند. این به‌روزرسانی همچنین محیط‌های مجازی تعاملی از آثار محبوب سینمایی را برای کاربران به ارمغان می‌آورد."
-    },
     {
       "title": "New York will independently test AI models",
       "summary": "The state's research center will check AI companies' work instead of taking their word.",
@@ -8502,42 +8481,30 @@
       "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
       "display_title": "رقابت «تل‌ماسه» و «اونجرز»؛ نبردی برای تعیین روح فیلم‌های بلاک‌باستر",
       "display_summary": "هم زمانی اکران دو فیلم بزرگ «تل‌ماسه: بخش سه» (Dune: Part Three) و «اونجرز: روز قیامت» (Avengers: Doomsday) در یک روز، یادآور پدیده «باربنهایمر» است اما تفاوت‌های بنیادینی دارد. این تقابل در واقع نبردی میان سینمای مبتنی بر دیدگاه هنری و آثار فرمولی است که می‌تواند آینده فیلم‌های پرفروش هالیوود را رقم بزند."
+    },
+    {
+      "title": "Apple's Siri AI is now on HomePod mini 2",
+      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "display_title": "هوش مصنوعی سیری اپل به هوم‌پاد مینی ۲ آمد",
+      "display_summary": "شرکت اپل (Apple) با انتشار به‌روزرسانی نرم‌افزاری جدید، قابلیت‌های پیشرفته هوش مصنوعی سیری (Siri AI) را به اسپیکر هوشمند هوم‌پاد مینی ۲ (HomePod mini 2) آورد. کاربران اکنون می‌توانند با به‌روزرسانی دستگاه‌های خود، از مکالمات طبیعی‌تر و دسترسی به اطلاعات شخصی بهره‌مند شوند."
+    },
+    {
+      "title": "How to clear the browsing history on your Amazon account (and why you should)",
+      "summary": "You can also temporarily pause the tracking tools or turn them off completely.",
+      "url": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
+      "display_title": "آموزش پاکسازی تاریخچه مرور در حساب کاربری آمازون و اهمیت آن",
+      "display_summary": "شرکت آمازون (Amazon) نه‌تنها خریدهای شما، بلکه تمام صفحاتی را که پیش از نهایی کردن خرید بررسی کرده‌اید ذخیره می‌کند تا پیشنهادهای شخصی‌سازی‌شده ارائه دهد. کاربران می‌توانند با مراجعه به بخش تنظیمات، تاریخچه جستجوی خود را پاک کرده، اقلام خاص را حذف کنند یا ابزارهای ردیابی را به طور موقت یا دائم غیرفعال سازند."
+    },
+    {
+      "title": "What happens to subscription accounts when the owner dies?",
+      "summary": "If you're handling a loved one's affairs, find out what happens to their subscription accounts after death and how to stop charges you shouldn't be paying.",
+      "url": "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/",
+      "display_title": "پس از فوت فرد، چه بر سر حساب‌های اشتراکی او می‌آید؟",
+      "display_summary": "مدیریت حساب‌های اشتراکی دیجیتال پس از فوت یکی از عزیزان یکی از چالش‌های پنهان اما پرهزینه است. سرویس‌های آنلاین مانند نتفلیکس (Netflix) یا اسپاتیفای (Spotify) تا زمان لغو دستی، کسر هزینه‌ها را ادامه می‌دهند و بازماندگان باید با ارائه مدارک قانونی برای مسدودسازی آن‌ها اقدام کنند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:f56dcb0d4c9750a16dd993527699418108a72b319700c4f2ed7691a70d864057",
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-      "message": "<b>📰 توافق ۲۷.۵ میلیون دلاری اپلیکیشن راکت مانی با کمیسیون تجارت فدرال بر سر ادعاهای فریبکارانه</b>\n\nاپلیکیشن مالی راکت مانی (Rocket Money) پذیرفته است تا برای حل‌وفصل اتهامات کمیسیون تجارت فدرال ایالات متحده (FTC) و پنج ایالت درباره تبلیغات فریبنده و دشوار ساختن لغو اشتراک، مبلغ ۲۷.۵ میلیون دلار جریمه پرداخت کند. این شرکت متهم است که کاربران را برای لغو سرویس خود از میان تا ۱۵ صفحه عبور داده و وعده‌های اغراق‌آمیزی درباره میزان پس‌انداز مالی کاربران مطرح کرده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اپلیکیشن مالی و بودجه‌بندی راکت مانی (Rocket Money) که پیش‌تر با نام تری‌بیل (Truebill) شناخته می‌شد، توافق کرد تا برای پایان دادن به پرونده اتهامات کمیسیون تجارت فدرال ایالات متحده (FTC) و مقامات پنج ایالت این کشور، مبلغ ۲۷.۵ میلیون دلار پرداخت کند. این پرونده بر ادعاهای فریبکارانه شرکت و دشوار بودن فرآیند لغو اشتراک کاربران تمرکز دارد. کمیسیون تجارت فدرال (FTC) به همراه دادستان‌های ایالت‌های فلوریدا (Florida)، مریلند (Maryland)، کارولینای شمالی (North Carolina)، پنسیلوانیا (Pennsylvania) و یوتا (Utah) در شکواییه خود اعلام کردند که راکت مانی (Rocket Money) تبلیغ کرده بود که می‌تواند با کمک به کاربران در لغو اشتراک‌های ناخواسته، سالانه بیش از ۷۰۰ دلار برای آن‌ها پس‌انداز ایجاد کند. با این حال، داده‌های خود این شرکت نشان داد که میانگین پس‌انداز کاربران بسیار ناچیز بوده یا عملاً هیچ پس‌اندازی صورت نگرفته است. از سوی دیگر، این شرکت فرآیند لغو اشتراک سرویس پریمیوم (Premium) خود را به شدت پیچیده و زمان‌بر کرده بود؛ به طوری که بر اساس شکواییه، کاربران مجبور بودند برای لغو اشتراک از میان حداکثر ۱۵ صفحه عبور کنند. این توافق جدید بخشی از تلاش‌های گسترده‌تر کمیسیون تجارت فدرال (FTC) برای مقابله با الگوهای تاریک (Dark Patterns) و شیوه‌های فریبکارانه شرکت‌های فناوری در حوزه اشتراک‌ها است. در سال‌های اخیر، نهادهای نظارتی شرکت‌های بزرگی مانند آمازون (Amazon)، ادوبی (Adobe)، اوبر (Uber) و مچ گروپ (Match Group) را به دلیل استفاده از رابط‌های کاربری فریبنده برای ثبت‌نام ناخواسته یا دشوار کردن لغو اشتراک هدف قرار داده‌اند. گزارش سال ۲۰۲۴ کمیسیون تجارت فدرال نشان داد که نزدیک به ۷۶ درصد از برنامه‌ها و وب‌سایت‌های اشتراکی از حداقل یک الگوی تاریک استفاده می‌کنند. بر اساس شرایط توافق پیشنهادی که هنوز نیازمند تایید دادگاه است، راکت مانی (Rocket Money) موظف است ۲۵ میلیون دلار به کمیسیون تجارت فدرال (FTC) برای جبران خسارت مصرف‌کنندگان و ۲.۵ میلیون دلار به پنج ایالت یاد شده پرداخت کند. همچنین این شرکت باید شیوه‌های غیرقانونی خود را متوقف سازد، از اغراق درباره میزان پس‌انداز کاربران دست بردارد، پیش از دریافت هزینه اشتراک رضایت آگاهانه کسب کند و فرآیند لغو اشتراک را ساده‌تر و سریع‌تر سازد.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200%2C923",
-      "status": "sent",
-      "title": "Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims",
-      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-      "display_title": "توافق ۲۷.۵ میلیون دلاری اپلیکیشن راکت مانی با کمیسیون تجارت فدرال بر سر ادعاهای فریبکارانه",
-      "display_summary": "اپلیکیشن مالی راکت مانی (Rocket Money) پذیرفته است تا برای حل‌وفصل اتهامات کمیسیون تجارت فدرال ایالات متحده (FTC) و پنج ایالت درباره تبلیغات فریبنده و دشوار ساختن لغو اشتراک، مبلغ ۲۷.۵ میلیون دلار جریمه پرداخت کند. این شرکت متهم است که کاربران را برای لغو سرویس خود از میان تا ۱۵ صفحه عبور داده و وعده‌های اغراق‌آمیزی درباره میزان پس‌انداز مالی کاربران مطرح کرده است."
-    },
-    {
-      "key": "url:64dec583f500a821551acf95af69600282bc966ff1685462d6b3d435a638b6b4",
-      "url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
-      "message": "<b>📰 استفاده از دسته گردان کنسول پلی‌دیت (Playdate) برای مرور شبکه‌های اجتماعی بلواسکی (Bluesky) و مستودون (Mastodon)</b>\n\nیک توسعه‌دهنده نرم‌افزار با ساخت اپلیکیشنی به نام کرانکسی (Cranksy)، امکان مرور فیدهای شبکه اجتماعی بلواسکی (Bluesky) و مستودون (Mastodon) را با استفاده از دسته گردان (crank) کنسول بازی کوچک پلی‌دیت (Playdate) فراهم کرده است. این ابزار خلاقانه راهکاری جالب برای ایجاد مانع در برابر اسکرول بی‌پایان در شبکه‌های اجتماعی به شمار می‌رود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>تلاش برای کاهش زمان صرف شده در شبکه‌های اجتماعی و جلوگیری از اسکرول‌های بی‌پایان همواره یکی از دغدغه‌های کاربران بوده است. در همین راستا، یک توسعه‌دهنده با نام ریکو بکر (Rico Becker) دست به ابتکار جالبی زده و اپلیکیشن جدیدی برای کنسول بازی دستی و کوچک پلی‌دیت (Playdate) ساخت شرکت پنیک (Panic) توسعه داده است که به کاربران اجازه می‌دهد فیدهای خود در شبکه‌های اجتماعی بلواسکی (Bluesky) و مستودون (Mastodon) را با چرخاندن دسته فیزیکی این کنسول مرور کنند. این اپلیکیشن که کرانکسی (Cranksy) نام دارد، با قیمتی میان ۳ تا ۱۰ یورو (یا دلار) عرضه شده است. پس از نصب جانبی (sideload) این برنامه روی کنسول پلی‌دیت (Playdate) و ورود به حساب کاربری بلواسکی (Bluesky) یا مستودون (Mastodon)، کاربر می‌تواند با چرخاندن دسته مکانیکی کنسول، پست‌ها را یک به یک روی صفحه نمایش کوچک دستگاه بالا بیاورد و مشاهده کند. از نظر فنی، اپلیکیشن کرانکسی (Cranksy) تصاویر را به گرافیک ۱ بیتی تبدیل می‌کند تا با نمایشگر تک‌رنگ و خاص کنسول پلی‌دیت (Playdate) سازگار شوند. این برنامه از پخش ویدیو پشتیبانی نمی‌کند و در جایگاه ویدیوها تنها یک تصویر جایگزین (placeholder) نمایش می‌دهد. با استفاده از کلیدهای جهتی (D-pad) دستگاه، کاربران می‌توانند وارد مکالمات شده یا به فید اصلی بازگردند، در حالی که دکمه A امکان انجام اقداماتی مانند لایک کردن و بازنشر (repost) را فراهم می‌کند. البته در حال حاضر امکان نوشتن پاسخ مستقیم به پست‌ها وجود ندارد و نسخه بلواسکی (Bluesky) نیز تنها به تایم‌لاین پیش‌فرض Following محدود است. اگرچه این ابزار جایگزین کامل و سریعی برای اپلیکیشن‌های اصلی موبایل محسوب نمی‌شود، اما نمونه‌ای خلاقانه از کاربردهای نوآورانه و خاص سخت‌افزارهای کوچک در دنیای فناوری است که علاوه بر جنبه سرگرمی، مانعی فیزیکی در برابر عادت اسکرول بی‌رویه ایجاد می‌کند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/l-intro-1796937505.jpg",
-      "status": "sent",
-      "title": "The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds",
-      "summary": "A developer created a social media app for the teeny console.",
-      "display_title": "استفاده از دسته گردان کنسول پلی‌دیت (Playdate) برای مرور شبکه‌های اجتماعی بلواسکی (Bluesky) و مستودون (Mastodon)",
-      "display_summary": "یک توسعه‌دهنده نرم‌افزار با ساخت اپلیکیشنی به نام کرانکسی (Cranksy)، امکان مرور فیدهای شبکه اجتماعی بلواسکی (Bluesky) و مستودون (Mastodon) را با استفاده از دسته گردان (crank) کنسول بازی کوچک پلی‌دیت (Playdate) فراهم کرده است. این ابزار خلاقانه راهکاری جالب برای ایجاد مانع در برابر اسکرول بی‌پایان در شبکه‌های اجتماعی به شمار می‌رود."
-    },
-    {
-      "key": "url:f556b4ec62ae5c11375383db7bcc4f1257cccd8259e455232dfd99f90fe00a82",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "message": "<b>📰 طرح جدید جنسن هوانگ برای جلوگیری از انحراف و قاچاق تراشه‌های انویدیا</b>\n\nجنسن هوانگ، مدیرعامل انویدیا، در سومین حضور خود در کنگره ایالات متحده در ماه جاری، از تغییرات ساختاری جدید در مدل کسب‌وکار این شرکت برای جلوگیری از انحراف و قاچاق تراشه‌های هوش مصنوعی خبر داد. این اقدامات شامل تحویل سیستم‌های کامل رایانه‌ای به جای قطعات مجزا و حفظ مالکیت آن‌ها توسط انویدیا است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>جنسن هوانگ (Jensen Huang)، مدیرعامل شرکت انویدیا (Nvidia)، در جریان سومین حضور خود در برابر کنگره ایالات متحده در ماه جاری میلادی، از تغییرات عمده‌ای در مدل کسب‌وکار این شرکت خبر داد که به گفته او امنیت ملی ایالات متحده را بیشتر محافظت خواهد کرد. هوانگ در بیانیه افتتاحیه خود در یک نشست غیرعلنی با کمیته اطلاعاتی مجلس نمایندگان (House Intelligence Committee)، اعلام کرد که انویدیا از این پس یک «مدل کسب‌وکار انطباق سرتاسری» راهنگام تحویل زیرساخت‌های هوش مصنوعی انویدیا (Nvidia AI infrastructure) اجرا خواهد کرد. این رویکرد به آن معناست که انویدیا به جای فروش قطعات منفرد، سیستم‌های کامل رایانه‌ای را به ارائه‌دهندگان خدمات ابری عرضه خواهد کرد. علاوه بر این، انویدیا مالکیت این سیستم‌های رایانه‌ای را در طول مدت استفاده حفظ کرده و ارائه‌دهندگان ابری را ملزم می‌کند تا تمامی کاربران نهایی را به انویدیا معرفی کنند. بر اساس این طرح جدید، پیش از اعطای دسترسی به این کاربران، ارائه‌دهندگان خدمات ابری موظفند در صورت نیاز مجوزهای لازم را از وزارت بازرگانی ایالات متحده (U.S. Department of Commerce) دریافت کنند. هوانگ اظهار داشت که این تغییرات به انویدیا دیدگاهی دقیق می‌دهد تا بداند هر سیستم دقیقا در کجا قرار دارد و چه کسی از آن استفاده می‌کند. همچنین انویدیا بازرسی‌های فیزیکی از این رایانه‌ها انجام خواهد داد تا از انطباق مشتریان ابری با استانداردهای امنیتی اطمینان حاصل کند. انویدیا همچنین اعلام کرده است که تمامی مشتریان ابرهای نوپای غیرآمریکایی را ملزم به استفاده از نرم‌افزار هوش ناوگان (Fleet intelligence) خواهد کرد که یک برنامه نظارتی متن‌باز برای ردیابی فعالیت پردازنده‌های گرافیکی پس از استقرار است. هوانگ اذعان داشت که اگر این اقدامات از پیش اجرا شده بودند، انویدیا می‌توانست از انحراف احتمالی تراشه‌ها توسط شرکت ابری مگاسپید (Megaspeed) جلوگیری کند؛ شرکتی سنگاپوری که حکومت ایالات متحده مظنون است در انتقال پیشرفته‌ترین تراشه‌های بلک‌ول (Blackwell) انویدیا به چین و دور زدن قوانین کنترل صادرات نقش داشته است. با وجود این تمهیدات، پرسش‌ها و چالش‌های قانونی پیش روی مدیرعامل انویدیا همچنان پابرجاست. سناتور مارک وارنر (Mark Warner) اعلام کرده است که قصد دارد هوانگ را برای ادای توضیحات بیشتر در ماه ژانویه دوباره به سنا فراخواند. قانون‌گذاران همچنان ابهامات زیادی درباره میزان آگاهی هوانگ از جابجایی تراشه‌ها و چگونگی مدیریت مسائل امنیتی دارند.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
-      "status": "sent",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "display_title": "طرح جدید جنسن هوانگ برای جلوگیری از انحراف و قاچاق تراشه‌های انویدیا",
-      "display_summary": "جنسن هوانگ، مدیرعامل انویدیا، در سومین حضور خود در کنگره ایالات متحده در ماه جاری، از تغییرات ساختاری جدید در مدل کسب‌وکار این شرکت برای جلوگیری از انحراف و قاچاق تراشه‌های هوش مصنوعی خبر داد. این اقدامات شامل تحویل سیستم‌های کامل رایانه‌ای به جای قطعات مجزا و حفظ مالکیت آن‌ها توسط انویدیا است."
-    },
     {
       "key": "url:017c58d8b6d8bb81c52dc2835a8e2e75f37fc9cec6ded961a3e8de49123eaf37",
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
@@ -9604,88 +9571,654 @@
       "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Barbenheimer was a special moment for [&#8230;]",
       "display_title": "رقابت «تل‌ماسه» و «اونجرز»؛ نبردی برای تعیین روح فیلم‌های بلاک‌باستر",
       "display_summary": "هم زمانی اکران دو فیلم بزرگ «تل‌ماسه: بخش سه» (Dune: Part Three) و «اونجرز: روز قیامت» (Avengers: Doomsday) در یک روز، یادآور پدیده «باربنهایمر» است اما تفاوت‌های بنیادینی دارد. این تقابل در واقع نبردی میان سینمای مبتنی بر دیدگاه هنری و آثار فرمولی است که می‌تواند آینده فیلم‌های پرفروش هالیوود را رقم بزند."
+    },
+    {
+      "key": "url:f92f50df5fef75815d4f13559291050dd8813c7bc2de02888e20da856fd3c2f6",
+      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+      "title": "Apple's Siri AI is now on HomePod mini 2",
+      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+      "display_title": "هوش مصنوعی سیری اپل به هوم‌پاد مینی ۲ آمد",
+      "display_summary": "شرکت اپل (Apple) با انتشار به‌روزرسانی نرم‌افزاری جدید، قابلیت‌های پیشرفته هوش مصنوعی سیری (Siri AI) را به اسپیکر هوشمند هوم‌پاد مینی ۲ (HomePod mini 2) آورد. کاربران اکنون می‌توانند با به‌روزرسانی دستگاه‌های خود، از مکالمات طبیعی‌تر و دسترسی به اطلاعات شخصی بهره‌مند شوند.",
+      "message": "<b>📰 هوش مصنوعی سیری اپل به هوم‌پاد مینی ۲ آمد</b>\n\nشرکت اپل (Apple) با انتشار به‌روزرسانی نرم‌افزاری جدید، قابلیت‌های پیشرفته هوش مصنوعی سیری (Siri AI) را به اسپیکر هوشمند هوم‌پاد مینی ۲ (HomePod mini 2) آورد. کاربران اکنون می‌توانند با به‌روزرسانی دستگاه‌های خود، از مکالمات طبیعی‌تر و دسترسی به اطلاعات شخصی بهره‌مند شوند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت اپل (Apple) در قالب جدیدترین بسته به‌روزرسانی نرم‌افزاری خود، قابلیت‌های هوش مصنوعی سیری (Siri AI) را برای اسپیکر هوشمند هوم‌پاد مینی ۲ (HomePod mini 2) عرضه کرد؛ ویژگی مهمی که از زمان عرضه این مدل در ماه اکتبر وعده داده شده بود. با این به‌روزرسانی، کاربران می‌توانند مکالمات طبیعی‌تری با دستیار صوتی داشته باشند و انجام وظایفی را که نیاز به دسترسی به اطلاعات شخصی دارند، به آن بسپارند. برای دسترسی به قابلیت‌های هوش مصنوعی در این اسپیکر، کاربران باید نرم‌افزار هوم‌پاد را از طریق اپلیکیشن خانه (Home) به نسخه هوم‌پاد سافت‌ور ۲۷.۳ (HomePod Software 27.3) ارتقا دهند. از آنجا که هوم‌پاد مینی ۲ (HomePod mini 2) برای پردازش درخواست‌های سیری (Siri) به آیفون (iPhone) یا آیپد (iPad) متصل به خود وابسته است، لازم است ابتدا سیستم‌عامل‌های آی‌اواس ۲۷.۳ (iOS 27.3) یا آیپدآواس ۲۷.۳ (iPadOS 27.3) نیز روی دستگاه‌های همراه نصب شوند. پس از اتمام به‌روزرسانی‌ها، کاربران می‌توانند با ورود به اپلیکیشن خانه (Home)، انتخاب بخش هوم‌پاد (HomePod) و ورود به تنظیمات (Settings)، گزینه هوش مصنوعی سیری (Siri AI) را فعال کنند. برای اینکه دستیار صوتی مبتنی بر هوش مصنوعی اپل اینتلجنس (Apple Intelligence) بتواند پاسخ‌هایی با در نظر گرفتنcontext شخصی ارائه دهد، هوم‌پاد مینی ۲ (HomePod mini 2) باید با همان حساب کاربری اپل (Apple Account) دستگاه متصل وارد شده باشد. این قابلیت به سیری (Siri) اجازه می‌دهد برای پاسخگویی به سوالات و ارائه اطلاعات دقیق‌تر، به داده‌های برنامه‌های پیام‌ها (Messages)، ایمیل (Mail)، تصاویر (Photos)، تقویم (Calendar) و یادداشت‌ها (Notes) دسترسی داشته باشد. به عنوان مثال، کاربران می‌توانند شماره پروازی را که در صندوق ورودی ایمیل آن‌ها قرار دارد یا تاریخ یک جلسه مهم ثبت‌شده در تقویم را جویا شوند. علاوه بر این، هوش مصنوعی سیری (Siri AI) قادر است به طیف وسیعی از سوالات عمومی پاسخ دهد، پیدا کردن موسیقی و پادکست‌های جدید را تسهیل کند و امکان کنترل همزمان چندین لوازم جانبی خانه هوشمند را در قالب یک دستور واحد فراهم سازد؛ مانند خاموش کردن تمام چراغ‌های اتاق نشیمن با یک درخواست.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:e9b15ae793ea25863c4644302fa73971d0b195b416a0d05ada02ddf41f767580",
+      "url": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
+      "title": "How to clear the browsing history on your Amazon account (and why you should)",
+      "summary": "You can also temporarily pause the tracking tools or turn them off completely.",
+      "display_title": "آموزش پاکسازی تاریخچه مرور در حساب کاربری آمازون و اهمیت آن",
+      "display_summary": "شرکت آمازون (Amazon) نه‌تنها خریدهای شما، بلکه تمام صفحاتی را که پیش از نهایی کردن خرید بررسی کرده‌اید ذخیره می‌کند تا پیشنهادهای شخصی‌سازی‌شده ارائه دهد. کاربران می‌توانند با مراجعه به بخش تنظیمات، تاریخچه جستجوی خود را پاک کرده، اقلام خاص را حذف کنند یا ابزارهای ردیابی را به طور موقت یا دائم غیرفعال سازند.",
+      "message": "<b>📰 آموزش پاکسازی تاریخچه مرور در حساب کاربری آمازون و اهمیت آن</b>\n\nشرکت آمازون (Amazon) نه‌تنها خریدهای شما، بلکه تمام صفحاتی را که پیش از نهایی کردن خرید بررسی کرده‌اید ذخیره می‌کند تا پیشنهادهای شخصی‌سازی‌شده ارائه دهد. کاربران می‌توانند با مراجعه به بخش تنظیمات، تاریخچه جستجوی خود را پاک کرده، اقلام خاص را حذف کنند یا ابزارهای ردیابی را به طور موقت یا دائم غیرفعال سازند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت آمازون (Amazon) سابقه جامعی از فعالیت‌های کاربران خود ذخیره می‌کند که فراتر از خریدهای قطعی است و شامل تمامی صفحاتی می‌شود که کاربر پیش از دکمه خرید مشاهده کرده است. تاریخچه مرور (Browsing History) نقش کلیدی در نحوه ارائه پیشنهادهای خرید شخصی‌سازی‌شده به کاربران ایفا می‌کند. با این حال، حفظ این تاریخچه همواره مطلوب نیست؛ به عنوان مثال، اگر کاربری به دنبال خرید هدیه تولد یا مناسبت‌های خاص برای دیگران باشد، این جستجوها ممکن است در پیشنهادهای آتی آمازون برای خودِ کاربر تأثیر بگذارد و نتایج را تغییر دهد. علاوه بر این، بررسی کالاها برای اهداف تحقیقی یا مقایسه قیمت‌ها ممکن است این تصور اشتباه را در الگوریتم‌های آمازون ایجاد کند که کاربر علاقه ویژه‌ای به آن حوزه دارد. برخی از خریداران نیز ترجیح می‌دهند شرکت‌ها ترجیحات آن‌ها را رصد نکنند و تمایلی به دریافت پیشنهادهای مبتنی بر هوش مصنوعی (AI) ندارند. در نتیجه، مدیریت یا پاکسازی تاریخچه مرور راهکاری مناسب برای حفظ حریم خصوصی است. برای پاک کردن یا ویرایش تاریخچه مرور در آمازون، کاربران باید ابتدا وارد حساب کاربری (Account) خود شوند. در نسخه وب، این بخش از طریق منوی کشویی اصلی قابل دسترسی است. در اپلیکیشن موبایل آمازون (Amazon Shopping)، کاربران باید به تب پروفایل در نویگیشن پایین صفحه رفته و گزینه حساب کاربری را انتخاب کنند؛ سپس بخش تاریخچه مرور در تنظیمات حساب قابل مشاهده خواهد بود. در صفحه تاریخچه مرور، تصاویر بندانگشتی (Thumbnails) اقلامی که اخیراً مشاهده شده‌اند نمایش داده می‌شوند. کاربران می‌توانند محصولات را به صورت تکی از این فهرست حذف کنند. همچنین با کلیک بر روی چرخ‌دنده تنظیمات در سمت راست صفحه، کنترل‌های بیشتری برای حذف یکجا تمامی اقلام ظاهر می‌شود. در این بخش امکان متوقف کردن موقت ردیابی تاریخچه برای یک روز، سه روز، یک هفته یا دو هفته وجود دارد. بخش تنظیمات بیشتر (More settings) نیز به کاربران اجازه می‌دهد تا ثبت تاریخچه مرور را به طور کامل غیرفعال کنند. با غیرفعال شدن تاریخچه مرور، محصولات بررسی‌شده دیگر در آن صفحه نمایش داده نخواهند شد و اصطلاحات جستجوی اخیر نیز در نوار جستجو ظاهر نمی‌شوند. بررسی صفحه «درباره شما» (About You) در آمازون نیز به کاربران کمک می‌کند تا داده‌های ذخیره‌شده را مدیریت کرده و دقت پیشنهادها را بهبود ببخشند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-clear-the-browsing-history-on-your-amazon-account-and-why-you-should/l-intro-1796589928.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:973adc004ebe11961f17ad00bcead63f50fd1e65f512d243c394ff6a840216ff",
+      "url": "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/",
+      "title": "What happens to subscription accounts when the owner dies?",
+      "summary": "If you're handling a loved one's affairs, find out what happens to their subscription accounts after death and how to stop charges you shouldn't be paying.",
+      "display_title": "پس از فوت فرد، چه بر سر حساب‌های اشتراکی او می‌آید؟",
+      "display_summary": "مدیریت حساب‌های اشتراکی دیجیتال پس از فوت یکی از عزیزان یکی از چالش‌های پنهان اما پرهزینه است. سرویس‌های آنلاین مانند نتفلیکس (Netflix) یا اسپاتیفای (Spotify) تا زمان لغو دستی، کسر هزینه‌ها را ادامه می‌دهند و بازماندگان باید با ارائه مدارک قانونی برای مسدودسازی آن‌ها اقدام کنند.",
+      "message": "<b>📰 پس از فوت فرد، چه بر سر حساب‌های اشتراکی او می‌آید؟</b>\n\nمدیریت حساب‌های اشتراکی دیجیتال پس از فوت یکی از عزیزان یکی از چالش‌های پنهان اما پرهزینه است. سرویس‌های آنلاین مانند نتفلیکس (Netflix) یا اسپاتیفای (Spotify) تا زمان لغو دستی، کسر هزینه‌ها را ادامه می‌دهند و بازماندگان باید با ارائه مدارک قانونی برای مسدودسازی آن‌ها اقدام کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>هنگامی که یکی از اعضای خانواده یا دوستان فوت می‌کند، آسیب روحی ناشی از این واقعه طبیعتاً در اولویت قرار می‌گیرد و امور مالی، برنامه‌ریزی‌های مربوط به ارث و صورت‌حساب‌ها به حاشیه می‌روند. در این میان، حساب‌های اشتراکی دیجیتال در انتهای فهرست کارهای فراموش‌شده قرار می‌گیرند. در حالی که بازماندگان مشغول انجام مراسم تدفین هستند، سرویس‌های اشتراکی به کار خود ادامه می‌دهند و فرض را بر این می‌گذارند که وجهی در حساب بانکی مرتبط وجود دارد. پلتفرم‌هایی نظیر نتفلیکس (Netflix)، اسپاتیفای (Spotify) و آمازون پرایم (Amazon Prime) تا زمانی که فردی برای لغو اشتراک اقدام نکند، به برداشت خودکار از کارت بانکی متصل ادامه خواهند داد. میانگین هزینه‌های ماهانه افراد برای اشتراک‌های مختلف رقم قابل توجهی است و این هزینه‌ها تا خالی شدن حساب بانکی متوقف نخواهند شد. خوشبختانه اشتراک‌های پخش آنلاین به ارث نمی‌رسند، اما وضعیت موجودی حساب بانکی متصل به آن‌ها متفاوت است. شناسایی و لغو تمامی اشتراک‌های استفاده‌نشده در میان انبوهی از تراکنش‌های بانکی کار آسانی نیست. در صورت‌حساب‌های بانکی، نام شرکت‌هایی مانند گوگل (Google) و اپل (Apple) بدون هیچ جزئیاتی درباره نوع سرویس درج می‌شود. با این حال، شرکت‌های اپل (Apple) و گوگل (Google) روش‌هایی را برای مدیریت حساب‌ها پس از فوت افراد پیش‌بینی کرده‌اند. ساده‌ترین روش‌ها نیازمند تنظیمات قبلی هستند، اما اعضای خانواده همچنان می‌توانند با ارائه گواهی فوت از این شرکت‌ها بخواهند حساب مورد نظر را ببندند. طرح‌های اشتراک اشتراکی نیز پیچیدگی‌های خاص خود را دارند؛ اگر صاحب حساب هزینه یک طرح خانوادگی را پرداخت کرده باشد، با ناموفق بودن پرداخت، سایر اعضا ممکن است به سطح رایگان سقوط کنند. خدمات پرداخت مالی مانند پی‌پال (PayPal)، ونمو (Venmo) و کش‌اپ (Cash App) نیز وجوهی را نگهداری می‌کنند و باید مانند یک حساب بانکی معمولی مدیریت شوند. تراکنش‌های دوره‌ای جریان‌یافته از یک حساب پی‌پال (PayPal) معمولاً هنگام تمرکز بر حساب‌های بانکی سنتی به راحتی نادیده گرفته می‌شوند. برنامه‌های وفاداری مشتریان نیز مسائل مشابهی دارند؛ برخی از آن‌ها قابل انتقال پس از فوت نیستند، در حالی که برخی دیگر با ارائه مدارک لازم این اجازه را می‌دهند. بهترین راهکار برای مدیریت این وضعیت، بررسی قدم به قدم و تک‌به‌تک سرویس‌های اشتراکی و حساب‌های بانکی است. برای لغو اشتراک‌های فرد متفوف، بررسی دقیق صورت‌حساب‌های بانکی و کارت‌های اعتباری حداقل یک سال گذشته ضروری است تا اشتراک‌های سالانه یا دوره‌ای شناسایی شوند. دسترسی به رایانه شخصی، تلفن هوشمند (مانند آیفون (iPhone) یا دستگاه‌های اندرویدی) و بررسی صندوق ایمیل فرد متوفی نیز از گام‌های کلیدی به شمار می‌رود. تهیه چندین نسخه از گواهی فوت و مدارک اثبات سمت به عنوان مجری وصیت‌نامه یا نزدیک‌ترین خویشاوند الزامی است. پیش از بستن حساب‌ها، بازماندگان باید مراقب عکس‌ها و فایل‌های ذخیره‌شده در فضای ابری (Cloud) باشند و پیش از غیرفعال کردن حساب، از آن‌ها نسخه پشتیبان تهیه کنند. همچنین بستن صرف کارت بانکی همیشه به معنای توقف پرداخت‌ها نیست و مطمئن‌ترین راه، مسدودسازی کامل حساب مالی مرتبط است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/what-happens-to-subscription-accounts-when-the-owner-dies/l-intro-1796577848.jpg",
+      "status": "sent"
     }
   ],
   "pending_news": [
     {
-      "item_id": "23b2c32d53d9e2b8847bb986d90d2095840cfebde8bc94be84d34bceaa042b53",
-      "title": "What personal computers looked like in the '80s vs. today",
-      "url": "https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/",
-      "summary": "PC pricing, power and aesthetics have changed drastically since the 1980s.",
+      "item_id": "f6ba168013be46af5383e74b1aac22ca3bac4fde55168dfd15845c8b99875252",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
       "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg",
-      "published_at": "2026-12-14T01:00:00+00:00",
+      "image_url": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg",
+      "published_at": "2026-12-15T02:44:35+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "7858617e0c84aded6709372810a98bd174de4cbc401f015381c0e40fb267373f",
+      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+      "summary": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/heres-how-you-can-adjust-the-intensity-of-your-apple-watchs-vibrations/l-intro-1796751630.jpg",
+      "published_at": "2026-12-15T01:30:00+00:00",
+      "categories": [
+        "Smartphones",
+        "Wearables",
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "032baff2f9bfabcea843511f6ce106c416c548c4f93b20a4de8fb980fbf9989b",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-15T01:06:42+00:00",
+      "categories": [
+        "Enterprise",
+        "TC",
+        "oracle"
+      ]
+    },
+    {
+      "item_id": "50741e12eca91effa6fcd714007d489bfc30cf078fa28d54d2fa9c9dbe67521c",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "categories": [
+        "AI",
+        "Enterprise",
+        "TC",
+        "oracle"
+      ]
+    },
+    {
+      "item_id": "73ad5e8066146198edffe24f9cfe87c8cc39d4e6fbac48657ffd4be3ece70849",
+      "title": "5 of the most common issues with Starlink internet",
+      "url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
+      "summary": "From snow buildup to dish placement, here are some tips to improve your Starlink connection.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/5-of-the-most-common-issues-with-starlink-internet/l-intro-1796761954.jpg",
+      "published_at": "2026-12-15T00:30:00+00:00",
+      "categories": [
+        "Tomorrow"
+      ]
+    },
+    {
+      "item_id": "1b2ea3c13207646025ddad6791af1690298a51a94d238a1531360d5e3a519ef1",
+      "title": "What are considered good specs for a power bank?",
+      "url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
+      "summary": "USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/what-are-considered-good-specs-for-a-power-bank/l-intro-1796753637.jpg",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "categories": [
+        "Accessories",
+        "Best Smart Home"
+      ]
+    },
+    {
+      "item_id": "9a9f56d00da5c9eecfc5c67f13c06129614958196962bcec01dffdc51e0ed5d6",
+      "title": "4 reasons why an HDMI cable might not always be your best option",
+      "url": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+      "summary": "Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/4-reasons-why-an-hdmi-cable-might-not-always-be-your-best-option/l-intro-1796759974.jpg",
+      "published_at": "2026-12-14T23:30:00+00:00",
+      "categories": [
+        "Gaming",
+        "Accessories"
+      ]
+    },
+    {
+      "item_id": "119ce6b4c36d89e28aafdc4ffb2ebd5da8a13a2e7e48a3b22a4cd66eee5ac8ce",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&strip=all",
+      "published_at": "2026-12-14T23:29:12+00:00",
+      "categories": [
+        "News",
+        "Policy",
+        "Politics",
+        "Regulation",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "34c53aa06833c0903236449c623493491ec1764a59d194a8c656df008c44fee5",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T23:13:28+00:00",
+      "categories": [
+        "Transportation",
+        "autonomous trucking",
+        "kodiak ai"
+      ]
+    },
+    {
+      "item_id": "ee978072bb0effdcbe893f17d25ad9cd44bc7b1025105c4173b3662835169342",
+      "title": "How long do SSDs typically last?",
+      "url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
+      "summary": "An SSD is more resilient than an HDD, but it won't last forever. Thankfully, they're built to last through years of everyday tasks.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/l-intro-1796754375.jpg",
+      "published_at": "2026-12-14T23:00:00+00:00",
       "categories": [
         "Computing"
       ]
     },
     {
-      "item_id": "dde740a67f0c5969d6547b7558d06d124a0fe9266191e0afa92878e66e7c9e0c",
-      "title": "The clever way you can turn any smartphone into a pocket-sized thermal camera",
-      "url": "https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/",
-      "summary": "Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg",
-      "published_at": "2026-12-14T00:30:00+00:00",
-      "categories": [
-        "News",
-        "Mobile",
-        "Smartphones"
-      ]
-    },
-    {
-      "item_id": "e9b15ae793ea25863c4644302fa73971d0b195b416a0d05ada02ddf41f767580",
-      "title": "How to clear the browsing history on your Amazon account (and why you should)",
-      "url": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account/",
-      "summary": "You can also temporarily pause the tracking tools or turn them off completely.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/how-to-clear-the-browsing-history-on-your-amazon-account-and-why-you-should/l-intro-1796589928.jpg",
-      "published_at": "2026-12-14T13:45:00+00:00",
-      "categories": [
-        "Amazon"
-      ]
-    },
-    {
-      "item_id": "973adc004ebe11961f17ad00bcead63f50fd1e65f512d243c394ff6a840216ff",
-      "title": "What happens to subscription accounts when the owner dies?",
-      "url": "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies/",
-      "summary": "If you're handling a loved one's affairs, find out what happens to their subscription accounts after death and how to stop charges you shouldn't be paying.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/what-happens-to-subscription-accounts-when-the-owner-dies/l-intro-1796577848.jpg",
-      "published_at": "2026-12-14T13:15:00+00:00",
-      "categories": [
-        "Apps"
-      ]
-    },
-    {
-      "item_id": "e15b4763a8de018d150711b7dbfbc686064aa9e916eddc823575b0a0a1d3014a",
-      "title": "The best games of 2026",
-      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent [&#8230;]",
+      "item_id": "1bd5a832bf11c7a0b763dd32a958ffa24a16560db02a8de2cde4ec48673eed8c",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, [&#8230;]",
       "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VIDEO-GAMES.jpg?quality=90&strip=all",
-      "published_at": "2026-12-14T12:00:00+00:00",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all",
+      "published_at": "2026-12-14T22:00:00+00:00",
       "categories": [
-        "Entertainment",
-        "Gaming",
+        "Autonomous Cars",
+        "News",
+        "Transportation"
+      ]
+    },
+    {
+      "item_id": "3b6de502fbbeeea0f8a2a2142029aa23d14e9938d2e87a2a31bd2382fef328af",
+      "title": "Claude can build widgets for iOS and Android devices",
+      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+      "summary": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg",
+      "published_at": "2026-12-14T21:21:53+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "5a30cbfae22f8fa81db48eadaef41fe56fb25e509bc55803b88a1272803f8de7",
+      "title": "Where did the Roku Channel go? Here's what you need to know",
+      "url": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
+      "summary": "Where did the Roku Channel go? It hasn't actually disappeared.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/where-did-the-roku-channel-go-heres-what-you-need-to-know/l-intro-1796979867.jpg",
+      "published_at": "2026-12-14T21:00:00+00:00",
+      "categories": [
+        "Streaming"
+      ]
+    },
+    {
+      "item_id": "ba0a9d7a32030b2f695e94d2a0adc8b75ddc927cb24e69239860adee87b22ac9",
+      "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
+      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+      "summary": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/court-docs-detail-metas-plans-to-buy-millions-of-dollars-worth-of-books-for-ai-training/l-intro-1797281697.jpg",
+      "published_at": "2026-12-14T20:55:53+00:00",
+      "categories": [
+        "Meta"
+      ]
+    },
+    {
+      "item_id": "73918b210252def9eb9d8d7c4ed59199da0f0ed4dbf4ee14c8a44b6381eb75d7",
+      "title": "The EPA is about to pull the plug on 30 years of environmental records",
+      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "summary": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all",
+      "published_at": "2026-12-14T20:48:44+00:00",
+      "categories": [
+        "Analysis",
+        "Environment",
+        "Policy",
         "Report",
-        "Roundup"
+        "Science"
       ]
     },
     {
-      "item_id": "51eebd7ca69466b91acccd3b0798a32f131f50a8f88a307c3674e8c05c9b1476",
-      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
-      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in chapter two of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS540_GTA_VI_D.jpg?quality=90&strip=all",
-      "published_at": "2026-12-14T10:36:50+00:00",
+      "item_id": "fec84ff115fa7b58704c98acf6f3b4260d6e2ec5b4dc565e931920fc68293ee2",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T20:41:52+00:00",
       "categories": [
-        "Entertainment",
-        "Gaming",
+        "AI",
+        "Aravind Srinivas",
+        "In Brief",
+        "Perplexity"
+      ]
+    },
+    {
+      "item_id": "9a04b14f98fd59243eeac29415018360a6acd8c6b3bc8f2452637aaddb4cd7e0",
+      "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+      "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "summary": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/apple-is-delaying-the-siri-recap-and-live-rewind-features-for-newer-apple-watch-models/l-intro-1797277741.jpg",
+      "published_at": "2026-12-14T19:51:45+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "38cc9918e94094637ab29c4c0d420841eba931cb9d464e0889d9e42d8d5211d8",
+      "title": "One label is about to change how you shop online",
+      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "summary": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. Now, the FCC is doing something dramatic that could change which products you see on digital storefronts like Amazon. By June 1st, 2027, the agency [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&strip=all",
+      "published_at": "2026-12-14T19:41:50+00:00",
+      "categories": [
+        "Gadgets",
+        "Policy",
+        "Report",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "27b822fb1114ee66005ed6c664695b4a0c71723025ba30a91da857f7bdde7bfb",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T19:38:11+00:00",
+      "categories": [
+        "AI",
+        "OpenAI"
+      ]
+    },
+    {
+      "item_id": "614980dacc6cad257a25f5ca5e9889f9fb8c42e44f195c60db882a2904fad8bd",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T19:32:28+00:00",
+      "categories": [
+        "AI",
+        "Apps",
+        "Apple",
+        "iOS",
+        "siri ai"
+      ]
+    },
+    {
+      "item_id": "8a8b130944b4e19fcdfe8a910825d99006ffe7218e2a8ae74fafa4f9fab26dc4",
+      "title": "Why you should avoid pressing your router's reset button instead of the power button",
+      "url": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
+      "summary": "Power cycling your router is a normal step, but make sure you use the right button for it.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/why-you-should-avoid-pressing-your-routers-reset-button-instead-of-the-power-button/l-intro-1796751738.jpg",
+      "published_at": "2026-12-14T19:30:00+00:00",
+      "categories": [
+        "Computing"
+      ]
+    },
+    {
+      "item_id": "d6b7cae20776db3c98714af5946556bea4e419892cfc28e76bd6890d2089c080",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T19:20:57+00:00",
+      "categories": [
+        "Startups",
+        "Fundraising",
+        "ClickHouse",
+        "In Brief"
+      ]
+    },
+    {
+      "item_id": "525d08343e9df0e35b7d1ff595c96187bbd491cec3fddaa35ddc26d9dd3b7e40",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T19:13:47+00:00",
+      "categories": [
+        "Climate",
+        "Fundraising",
+        "Antares Nuclear",
+        "nuclear fission"
+      ]
+    },
+    {
+      "item_id": "1587daed231c526aaf93f1aa945f55e63877143dd43f8032429afba47c8f4c49",
+      "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
+      "url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+      "summary": "With AI-powered insights, Apple's aiming to help you make more sense of your health data.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/apples-redesigned-health-app-is-here-as-ios-27-3-goes-live/l-intro-1796670757.jpg",
+      "published_at": "2026-12-14T19:00:11+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "89fcd7172ac3502424aa3442032af8a79da551beeea3cd68a20332621d10927a",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all",
+      "published_at": "2026-12-14T19:00:00+00:00",
+      "categories": [
+        "AI",
+        "Apps",
         "News",
+        "OpenAI",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "2cef915fc8f9819e2007cfefb175e33b3638640f75e665c950254f09f2651bd5",
+      "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
+      "url": "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/",
+      "summary": "Solid-state drives are supposed to get way cheaper as years go by, but that's no longer the case. Hope the fun pictures of your dog driving a car were worth it.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026/l-intro-1796684310.jpg",
+      "published_at": "2026-12-14T19:00:00+00:00",
+      "categories": [
+        "Computing",
+        "PC Gaming"
+      ]
+    },
+    {
+      "item_id": "f15420edbbbbcd6034c64fe33d17b019ff948262d9c092b4855d6a019ae47402",
+      "title": "ChatGPT can now use your computer while you tell it what to do",
+      "url": "https://www.engadget.com/2345641/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/",
+      "summary": "Skydive allows the chatbot to respond nearly instantaneously to commands.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/chatgpt-can-now-use-your-computer-while-you-tell-it-what-to-do/l-intro-1797273979.jpg",
+      "published_at": "2026-12-14T19:00:00+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "f2d177cb056541d3e1564ccc7addf4a1b2d0f1b6ae3ac14c3705bafe8f055b80",
+      "title": "Google is taking a page from the Muse playbook with its new Gemini Agent",
+      "url": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+      "summary": "Gemini Agent is a \"personal, proactive and powerful way to get things done in one continuous conversation.\"",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/google-is-taking-a-page-from-the-muse-playbook-with-its-new-gemini-agent/l-intro-1797274305.jpg",
+      "published_at": "2026-12-14T18:52:47+00:00",
+      "categories": [
+        "AI",
+        "Google"
+      ]
+    },
+    {
+      "item_id": "0e967321732a71756e6410b72781e0c01fcc5007433b520fa50ee9e72df87e66",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all",
+      "published_at": "2026-12-14T18:32:19+00:00",
+      "categories": [
+        "AI",
+        "Apple",
+        "iOS",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "75a86360a1be0efc550c81d460468eadf6d745e807a71ab5fb5dbbcc4a40b5f4",
+      "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+      "url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+      "summary": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best Buy, and Walmart. Unlike most over-ear headphones, the 360 are built to better withstand sweaty workouts (or [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&strip=all",
+      "published_at": "2026-12-14T18:17:55+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "ee909dbabb9041ddf0418572ec9ba50aca1d1254c3071aa6c9445f544e2b8fb3",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T18:17:53+00:00",
+      "categories": [
+        "Apps",
+        "Media & Entertainment",
+        "Creators",
+        "Disney",
+        "TikTok"
+      ]
+    },
+    {
+      "item_id": "0fff536de88566025f4f083e938ffff12d0036a8ee190cab8c90c80923f11540",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all",
+      "published_at": "2026-12-14T18:16:12+00:00",
+      "categories": [
+        "AI",
+        "Apple",
+        "Gadgets",
+        "News",
+        "Privacy",
         "Tech",
-        "Xbox"
+        "Wearable"
+      ]
+    },
+    {
+      "item_id": "6d7f7e2a903f89bf0ecc616736bfcb0e0ca8d1779d6df12e12e26ec86a4b488a",
+      "title": "5 hidden Tesla features you probably didn't realize existed",
+      "url": "https://www.engadget.com/2339584/tesla-hidden-features-didnt-realize-existed/",
+      "summary": "Most people know about supervised self-driving and Sentry Mode, but these hidden functions can make your Tesla even better, especially if you valet it often.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/5-hidden-tesla-features-you-probably-didnt-realize-existed/l-intro-1796743429.jpg",
+      "published_at": "2026-12-14T18:15:00+00:00",
+      "categories": [
+        "EVs and Transportation"
+      ]
+    },
+    {
+      "item_id": "53bef912df49a4319d2067058517f036066ddddf527dd4be02b4db8deef43161",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T17:49:03+00:00",
+      "categories": [
+        "Enterprise",
+        "Security",
+        "Microsoft",
+        "Outage",
+        "In Brief"
+      ]
+    },
+    {
+      "item_id": "0087eba7beb61d5193782fff61492f875ecd5db8111bba1ed74b991e04201362",
+      "title": "Here's what you should do if your OLED TV is randomly getting brighter",
+      "url": "https://www.engadget.com/2339534/oled-tv-randomly-getting-brighter-fix/",
+      "summary": "OLED TVs regulate their own brightness to make things easier to see and reduce burn-in. If things are randomly get brighter, there's one feature to turn off.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/heres-what-you-should-do-if-your-oled-tv-is-randomly-getting-brighter/l-intro-1796744955.jpg",
+      "published_at": "2026-12-14T17:45:00+00:00",
+      "categories": [
+        "TV & Movies"
+      ]
+    },
+    {
+      "item_id": "7ab6feb89d816a246175ad577f80422d27823c0dadc0be4eb2c4ca3be1402118",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all",
+      "published_at": "2026-12-14T17:37:01+00:00",
+      "categories": [
+        "AI",
+        "Apple",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "71ae5cca5ac1866a9f2bc22165aeb3d1dee1aca8385c0d840ed7230a1f5305e6",
+      "title": "How long can you expect your Apple iPad to last?",
+      "url": "https://www.engadget.com/2338837/how-long-expect-apple-ipad-last/",
+      "summary": "You should get many years of use from an iPad, but how many exactly depends on the model and how you use it.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-long-can-you-expect-your-apple-ipad-to-last/l-intro-1796656014.jpg",
+      "published_at": "2026-12-14T17:15:00+00:00",
+      "categories": [
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "7f066387bc76a1654ab68a811737094f648f66381cd7aa10a3a64bcc47005fd9",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "categories": [
+        "AI",
+        "Startups",
+        "chips",
+        "data centers"
+      ]
+    },
+    {
+      "item_id": "d7fa6b30e038b1a06eae2fa21a3026f984b9a7b7fedfa1ca488e649021956484",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "categories": [
+        "AI",
+        "Apps",
+        "Google",
+        "instinct"
+      ]
+    },
+    {
+      "item_id": "4832fca640534c7c5ab58cdcad986b714940f7b510369ead19a53a9259ac9c86",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "categories": [
+        "AI",
+        "Google",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "afdd34ef5ea1db95294086f9d2e9c7f2886de0f2a29deaa42df878c0ce08d794",
+      "title": "Why you should never turn off your PC during a Windows update",
+      "url": "https://www.engadget.com/2339503/why-you-should-never-turn-off-pc-during-windows-update/",
+      "summary": "Mixing old and new system files is never a good idea.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/why-you-should-never-turn-off-your-pc-during-a-windows-update/l-intro-1796749285.jpg",
+      "published_at": "2026-12-14T16:45:00+00:00",
+      "categories": [
+        "Computing"
+      ]
+    },
+    {
+      "item_id": "050c5b6e7ba633bc454a363862a2c88383de481cf8928a561ba8847257076a0c",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T16:42:43+00:00",
+      "categories": [
+        "Transportation",
+        "robotaxis",
+        "vay"
+      ]
+    },
+    {
+      "item_id": "125ead4a41dd0e5858f956bf01f44a8ce8b7fb8839743ef85b179f00c5986783",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T16:38:52+00:00",
+      "categories": [
+        "Security",
+        "cyberattack",
+        "cybersecurity",
+        "Microsoft",
+        "us government"
+      ]
+    },
+    {
+      "item_id": "856612a1d6db2ec12218cac8dde423be553555ff15771535c1ddbef02adc89a1",
+      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-14T16:21:38+00:00",
+      "categories": [
+        "Apps",
+        "Media & Entertainment",
+        "iPhone",
+        "iPhone Duo",
+        "iPod"
       ]
     }
   ]
