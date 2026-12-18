@@ -1,30 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2298428/apple-creator-studio-update-adds-motionvfx-to-final-cut-and-ai-to-everywhere/",
-    "https://www.engadget.com/2298514/pokemon-unite-is-shutting-down/",
-    "https://www.engadget.com/2299026/chatgpt-can-work-with-your-icloud-mail-and-calendar-thanks-to-new-plugin-support/",
-    "https://www.engadget.com/2299043/iphone-18e-reportedly-comes-with-2nm-a20-chip-and-60hz-screen/",
-    "https://www.engadget.com/2299052/why-is-there-a-random-arm-taking-over-the-x-composer/",
-    "https://www.engadget.com/2299185/ios-27-2-two-new-features-apple-carplay/",
-    "https://www.engadget.com/2299633/the-xreal-aura-smartglasses-are-now-on-sale-for-a-discounted-launch-price/",
-    "https://www.engadget.com/2299925/apples-redesigned-macbook-pro-has-an-oled-touchscreen-weighs-just-three-pounds/",
-    "https://www.engadget.com/2318186/google-maps-chatbot-can-find-appointments-and-call-to-book-them-for-you/",
-    "https://www.engadget.com/2321960/gta-6-how-to-switch-camera-views/",
-    "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
-    "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
-    "https://www.engadget.com/2338767/change-samsung-camera-settings-for-better-photos/",
-    "https://www.theverge.com/ai-artificial-intelligence/1017064/visionquest-marvel-rogue-ai",
-    "https://www.theverge.com/ai-artificial-intelligence/1019470/anthropic-ipo-resist-investor-pressure-cut-corners-safety",
-    "https://www.theverge.com/ai-artificial-intelligence/1019551/firefox-smart-window-ai-fill-forms",
-    "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
-    "3e8aadf5434c8d3ea05faa391e7f0f3f9fcf7068910f9da4fda000cec9e42ea3",
-    "3fe0ba70bfa9fcc4f636d43c0c5aacd794097d0dc4096143b990ec49ef84f1ce",
-    "5036300e4ab5e1263f76bddd3b49756fdc0ab2a504613d3e9d6553fff2d1a152",
-    "532dc145c958774c717fedc39448584f119a6301b2f3b618902a6b362dee3efc",
-    "53411b42524aec7583172f9fe02519464d10d1873bbf62bc925edac541739982",
-    "54ba3d629ffd2306cf5a4d07a64cb0194675375e4ed0b893d3dadfb4ffbf73cb",
-    "55976a9852dffd2ad85f170456f83ebd63630b277b83ef87fb4646e21cb32c70",
     "5765633b99a24753f60ea78aa47fef90d28c40c4aea00154aee4d7d10bbc97ec",
     "57cf3e6ebdcea79349f7b8f59817278abf80becd30042a82122c8d24811b9ee6",
     "581a538dc5dbafad3c85a31335ebeb51dce05c73293e014f3a6831c1f5ab05f8",
@@ -5000,16 +4976,33 @@
     "https://www.engadget.com/2295625/old-nokia-phone-ai-upgrade-never-designed-for/",
     "https://www.engadget.com/2296032/apple-iphone-duo-vs-google-pixel-11-pro-fold/",
     "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
-    "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban"
+    "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+    "19031cadd24cbbceb4bba89b6b373e329b273df4f89d99d35aeb04c7ddb79c53",
+    "e5eab112a5f86dd2ec5da4380f5f893ac25c5e4d1d75abd118797beabe6d2029",
+    "ecdedc57a77c8438e0840dbf8b03786a86936ac3075e13e781bf10e3972a842a",
+    "https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/",
+    "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+    "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+    "af27b8a6f07ac739d88fff9cc12db114b1b09a7ae75a0a7ff45ce5418e118461",
+    "https://www.engadget.com/2298428/apple-creator-studio-update-adds-motionvfx-to-final-cut-and-ai-to-everywhere/",
+    "https://www.engadget.com/2298514/pokemon-unite-is-shutting-down/",
+    "https://www.engadget.com/2299026/chatgpt-can-work-with-your-icloud-mail-and-calendar-thanks-to-new-plugin-support/",
+    "https://www.engadget.com/2299043/iphone-18e-reportedly-comes-with-2nm-a20-chip-and-60hz-screen/",
+    "https://www.engadget.com/2299052/why-is-there-a-random-arm-taking-over-the-x-composer/",
+    "https://www.engadget.com/2299185/ios-27-2-two-new-features-apple-carplay/",
+    "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+    "6eaf844acfcc34c928b17ac882791f51803a9d167d1a94c3fa5c3e1fc63cc4dc",
+    "https://www.engadget.com/2299633/the-xreal-aura-smartglasses-are-now-on-sale-for-a-discounted-launch-price/",
+    "https://www.engadget.com/2299925/apples-redesigned-macbook-pro-has-an-oled-touchscreen-weighs-just-three-pounds/",
+    "https://www.engadget.com/2318186/google-maps-chatbot-can-find-appointments-and-call-to-book-them-for-you/",
+    "https://www.engadget.com/2321960/gta-6-how-to-switch-camera-views/",
+    "https://www.engadget.com/2334454/how-to-test-your-pc-power-supply/",
+    "https://www.engadget.com/2334468/google-pixel-best-take-camera-feature/",
+    "https://www.engadget.com/2338767/change-samsung-camera-settings-for-better-photos/",
+    "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+    "https://www.theverge.com/ai-artificial-intelligence/1017064/visionquest-marvel-rogue-ai"
   ],
   "published_stories": [
-    {
-      "title": "Sodium vs. lithium-ion batteries: What's the difference between them?",
-      "summary": "Lithium-ion batteries may dominate today, but emerging alternatives like sodium-ion may soon have their time in the spotlight if we can manage key differences.",
-      "url": "https://www.engadget.com/2311394/sodium-vs-lithium-ion-batteries-differences-compared/",
-      "display_title": "مقایسه باتری‌های سدیم‌یونی و لیتیوم‌یونی: تفاوت‌ها، مزایا و آینده فناوری ذخیره‌سازی انرژی",
-      "display_summary": "باتری‌های سدیم‌یونی به عنوان جایگزینی نوظهور برای باتری‌های لیتیوم‌یونی مطرح شده‌اند که مزایایی مانند فراوانی مواد اولیه، عملکرد بهتر در هوای سرد و ایمنی بالاتر دارند. با این حال، چالش‌هایی نظیر چگالی انرژی کمتر و زنجیره تأمین نوپا مانع از جایگزینی کامل آن‌ها با فناوری‌های سنتی شده است."
-    },
     {
       "title": "Outage at HR platform Workday locks millions of employees out of their account",
       "summary": "Workday outage leaves employees of thousands of businesses unable to access workplace tasks.",
@@ -8502,20 +8495,16 @@
       "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
       "display_title": "نگرانی‌های جدی درباره حریم خصوصی و جمع‌آوری داده‌ها توسط تلویزیون‌های هوشمند",
       "display_summary": "در ماه‌های پایانی سال ۲۰۲۶ میلادی، موضوع حریم خصوصی تلویزیون‌های هوشمند و نحوه جمع‌آوری داده‌های کاربران به یکی از داغ‌ترین بحث‌های حوزه فناوری تبدیل شد. انتشار یک ویدیوی افشاگرانه و نتایج یک پژوهش دانشگاهی نشان داد که شرکت‌های سازنده تلویزیون چگونه از فناوری‌های شناسایی خودکار محتوا برای رصد رفتار بینندگان و ارائه تبلیغات هدفمند استفاده می‌کنند."
+    },
+    {
+      "title": "Where to stream every first-round game of the 2026 College Football Playoff",
+      "summary": "You can stream all the games for the first round of College Football Playoff. Here's how.",
+      "url": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+      "display_title": "راهنمای پخش زنده مسابقات دور اول پلی‌آف فوتبال آمریکایی دانشگاهی ۲۰۲۶",
+      "display_summary": "مسابقات دور اول پلی‌آف فوتبال آمریکایی دانشگاهی (College Football Playoff) از امشب آغاز می‌شود و علاقه‌مندان می‌توانند این رقابت‌ها را از طریق سرویس‌های مختلف استریم آنلاین تماشا کنند. در این گزارش راهنمای کاملی برای نحوه تماشا و پلتفرم‌های پخش زنده این مسابقات ارائه شده است."
     }
   ],
   "outbox": [
-    {
-      "key": "url:0c68a8234ee2336543cb58c045202a9c0f8237a6c8a654eaa9f74a8cc9376684",
-      "url": "https://www.engadget.com/2338820/how-far-can-bluetooth-reach/",
-      "message": "<b>📰 برد واقعی فناوری بلوتوث چقدر است و چه عواملی روی آن تأثیر می‌گذارند؟</b>\n\nاگرچه برد استاندارد و رایج فناوری بلوتوث در بیشتر دستگاه‌های الکترونیکی مصرفی حدود ۱۰ متر (۳۳ فوت) است، اما برد واقعی این فناوری بسته به سخت‌افزار، کلاس دستگاه، موانع فیزیکی و شرایط محیطی می‌تواند از کمتر از یک متر تا بیش از یک کیلومتر متغیر باشد. موانعی مانند دیوارهای بتنی، فلزات، امواج تداخل‌گر و حتی رطوبت هوا نقش به‌سزایی در کاهش کیفیت و برد سیگنال دارند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>فناوری بلوتوث (Bluetooth) سال‌هاست که به یکی از ارکان اصلی ارتباطات بی‌سیم تبدیل شده است، اما برای بیشتر کاربران، شناخت این فناوری به همان محدوده استاندارد و آشنای ۱۰ متری (۳۳ فوت) محدود می‌شود. با این حال، بررسی‌های تخصصی نشان می‌دهند که برد واقعی بلوتوث می‌تواند در شرایط ایده‌آل به بیش از یک کیلومتر برسد و در شرایط نامساعد به کمتر از یک متر کاهش یابد. میزان برد این فناوری ارتباطی به طور مستقیم به مشخصات سخت‌افزاری، نسخه‌های مختلف و شرایط محیطی در لحظه انتقال داده بستگی دارد. فناوری بلوتوث به کلاس‌های مختلفی تقسیم‌بندی می‌شود که توان انتقال آن‌ها از منفی ۲۰ تا مثبت ۲۰ دسی‌بل میلی‌وات متغیر است. همچنین این فناوری شامل نسخه‌های گوناگون از بلوتوث ۱.۰ تا بلوتوث ۶.۳ بوده و در دو نوع «بلوتوث کلاسیک» (Bluetooth Classic) و «بلوتوث کم‌مصرف» (Bluetooth Low Energy) عرضه می‌شود که اولی روی ۷۹ کانال و دومی روی ۴۰ کانال فعالیت می‌کنند. بیشتر دستگاه‌های مصرفی بازار در کلاس ۲ قرار دارند و بردی حدود ۱۰ متر را ارائه می‌دهند. برخلاف تصور عمومی، ارتقای نسخه بلوتوث لزوماً به معنای افزایش چشمگیر برد نیست، بلکه بیشتر روی پایداری و بهینه‌سازی مصرف انرژی تمرکز دارد؛ هرچند نسخه‌های جدیدتری مانند بلوتوث ۵ حالت برد بلند اختیاری را برای نسخه کم‌مصرف معرفی کرده‌اند که البته با افزایش برد، ظرفیت انتقال داده کاهش می‌یابد. عوامل محیطی و فیزیکی نقش بسیار تعیین‌کننده‌ای در عملکرد بلوتوث دارند. موانعی مانند پلاستیک، چوب، شیشه و دیوارهای خشک (Drywall) تأثیر کمی روی سیگنال می‌گذارند، اما موادی نظیر آجر، بتن، فلز، شیشه‌های دودی و حتی مولکول‌های آب موجود در هوا (مانند روزهای بارانی یا بسیار مرطوب) به شدت سیگنال را تضعیف می‌کنند. این پدیده که به آن «افت مسیر» (Path Loss) گفته می‌شود، باعث جذب انرژی امواج می‌شود. علاوه بر این، تداخل امواج فرکانس ۲.۴ گیگاهرتز ناشی از شبکه‌های وای‌فای (Wi-Fi)، مایکروویو و سایر دستگاه‌های بی‌سیم پیرامون نیز عملکرد بلوتوث را با چالش مواجه می‌کنند. در نهایت، میزان شارژ باتری دستگاه نیز در قدرت ارسال و دریافت سیگنال مؤثر است و با کاهش سطح باتری، کیفیت اتصال کاهش می‌یابد. در نتیجه، با وجود اینکه بلوتوث توانایی عبور از موانع و ارائه ارتباطات سیار را دارد، اما کاربران برای دستیابی به بهترین نتیجه باید به موانع فیزیکی میان فرستنده و گیرنده، تداخل امواج و میزان شارژ دستگاه‌های خود توجه داشته باشند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/how-far-can-bluetooth-actually-reach-the-real-answer-might-surprise-you/l-intro-1796416416.jpg",
-      "status": "sent",
-      "title": "How far can Bluetooth actually reach? The real answer might surprise you",
-      "summary": "Bluetooth as it exists in most consumer electronics have an approximate range of 33 feet, but thick walls and other wireless devices nearby can hinder it.",
-      "display_title": "برد واقعی فناوری بلوتوث چقدر است و چه عواملی روی آن تأثیر می‌گذارند؟",
-      "display_summary": "اگرچه برد استاندارد و رایج فناوری بلوتوث در بیشتر دستگاه‌های الکترونیکی مصرفی حدود ۱۰ متر (۳۳ فوت) است، اما برد واقعی این فناوری بسته به سخت‌افزار، کلاس دستگاه، موانع فیزیکی و شرایط محیطی می‌تواند از کمتر از یک متر تا بیش از یک کیلومتر متغیر باشد. موانعی مانند دیوارهای بتنی، فلزات، امواج تداخل‌گر و حتی رطوبت هوا نقش به‌سزایی در کاهش کیفیت و برد سیگنال دارند."
-    },
     {
       "key": "url:1504d3a3be49a2d1b12ba13559397cd031f6cf0d0f0cb2a8d0e285bb44c1f186",
       "url": "https://www.engadget.com/2339012/roku-tv-listen-to-music-with-screen-off/",
@@ -9597,50 +9586,40 @@
     {
       "key": "url:5d71f4713a843de6f37e830deee802f167a91ce88b128aa5fa574de2f5870e43",
       "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "message": "<b>📰 نگرانی‌های جدی درباره حریم خصوصی و جمع‌آوری داده‌ها توسط تلویزیون‌های هوشمند</b>\n\nدر ماه‌های پایانی سال ۲۰۲۶ میلادی، موضوع حریم خصوصی تلویزیون‌های هوشمند و نحوه جمع‌آوری داده‌های کاربران به یکی از داغ‌ترین بحث‌های حوزه فناوری تبدیل شد. انتشار یک ویدیوی افشاگرانه و نتایج یک پژوهش دانشگاهی نشان داد که شرکت‌های سازنده تلویزیون چگونه از فناوری‌های شناسایی خودکار محتوا برای رصد رفتار بینندگان و ارائه تبلیغات هدفمند استفاده می‌کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در ماه‌های پایانی سال ۲۰۲۶ میلادی، بحث درباره حریم خصوصی تلویزیون‌های هوشمند و نحوه جمع‌آوری، انتقال و پردازش داده‌های کاربران به بالاترین سطح خود در یک دهه اخیر رسید. این موج جدید از گفتگوها پس از آن آغاز شد که کانال تخصصی «گیمرز نکسوس (Gamers Nexus)» ویدیویی طولانی منتشر کرد و در آن به ابعاد پنهان جمع‌آوری اطلاعات کاربران توسط شرکت‌های سازنده تلویزیون پرداخت. این موضوع یادآور توافق حقوقی جنجالی شرکت «ویزیو (Vizio)» در سال ۲۰۱۷ بود که به عنوان خط قرمزی برای صنعت به شمار می‌رفت، اما از آن زمان تاکنون، روند جمع‌آوری داده‌ها نه تنها متوقف نشده، بلکه پیچیده‌تر و گسترده‌تر شده است. محور اصلی این نگرانی‌ها فناوری موسوم به «شناسایی خودکار محتوا (ACR)» است که امروزه تقریباً روی تمامی تلویزیون‌های هوشمند بازار نصب شده است. این فناوری مواردی همچون آدرس پروتکل اینترنت (IP)، اطلاعات حساب کاربری، برنامه‌های در حال پخش، مدت زمان تماشا و منابع ورودی دستگاه را جمع‌آوری می‌کند. فناوری ACR معمولاً به صورت اختیاری (Opt-in) ارائه می‌شود، اما انتقادات زیادی وجود دارد که شرکت‌ها با استفاده از الگوهای فریبنده در رابط کاربری، کاربران را ناخواسته و بدون آگاهی دقیق وادار به تأیید آن می‌کنند. فناوری ACR با استفاده از اثر انگشت‌های دیجیتالی صوتی یا تصویری از آنچه روی صفحه نمایش داده می‌شود، محتوای در حال پخش را شناسایی کرده و به پایگاه داده ارسال می‌کند تا علاوه بر ارائه پیشنهادهای شخصی‌سازی شده برای تماشا، معیارهای مخاطبان را رصد کرده و آگهی‌های تبلیغاتی متناسب با سلیقه کاربر ارسال کند. اگر کاربر با حساب کاربری خود در پلتفرم‌هایی نظیر «ال‌جی (LG)»، «سامسونگ (Samsung)»، «روکو (Roku)» یا «گوگل (Google)» به تلویزیون متصل شده باشد، این داده‌های تماشا می‌توانند با اطلاعات هویتی نظیر نام کامل، آدرس و اطلاعات پرداخت پیوند بخورند که خطراتی چون قیمت‌گذاری نظارتی و تبلیغات به‌شدت فردی‌سازی‌شده را به همراه دارد. پژوهشی که توسط محققان «دانشگاه نورث‌ایسترن (Northeastern University)» منتشر شد، ابعاد تازه‌ای از این ماجرا را روشن کرد. بررسی‌ها نشان داد که اگرچه غیرفعال کردن ACR در برخی سیستم‌عامل‌ها مانند «وب‌اواس (webOS)» ال‌جی، «فایر اواس (Fire OS)» آمازون و گوگل تی‌وی سونی موفق بوده است، اما در برخی دیگر مانند سیستم‌عامل «تایزن (Tizen)» سامسونگ یا تلویزیون‌های روکو و ویزیو، حتی پس از غیرفعال کردن گزینه‌ها، همچنان فعالیت‌های شبکه و انتقال داده‌ها ادامه داشته است. در واکنش به این چالش‌ها، روزنامه‌نگاران و کارشناسان صنعت فناوری از جمله «جان هیگینس (John Higgins)» از وب‌سایت «ورج (The Verge)»، سوالات صریحی را از شرکت‌های سازنده پرسیده‌اند، اما تاکنون هیچ تعهد رسمی برای توقف این روند از سوی آن‌ها اعلام نشده است. در نتیجه، با توجه به سود سرشار حاصل از داده‌های کاربران، به نظر نمی‌رسد شرکت‌های بزرگ فناوری به این زودی‌ها از جمع‌آوری اطلاعات دست بکشند. کارشناسان تأکید می‌کنند که شفاف‌سازی در فرآیند رضایت‌گیری، ساده‌سازی امکان لغو کامل اشتراک داده‌ها و حذف روش‌های فریبنده رابط کاربری از حقوق اولیه مصرف‌کنندگان است که باید در سال‌های آینده با فشار نهادهای نظارتی و آگاهی عمومی مطالبه شود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all",
+      "status": "sent",
       "title": "In 2026, we asked what TVs were really doing with our data",
       "summary": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems [&#8230;]",
       "display_title": "نگرانی‌های جدی درباره حریم خصوصی و جمع‌آوری داده‌ها توسط تلویزیون‌های هوشمند",
-      "display_summary": "در ماه‌های پایانی سال ۲۰۲۶ میلادی، موضوع حریم خصوصی تلویزیون‌های هوشمند و نحوه جمع‌آوری داده‌های کاربران به یکی از داغ‌ترین بحث‌های حوزه فناوری تبدیل شد. انتشار یک ویدیوی افشاگرانه و نتایج یک پژوهش دانشگاهی نشان داد که شرکت‌های سازنده تلویزیون چگونه از فناوری‌های شناسایی خودکار محتوا برای رصد رفتار بینندگان و ارائه تبلیغات هدفمند استفاده می‌کنند.",
-      "message": "<b>📰 نگرانی‌های جدی درباره حریم خصوصی و جمع‌آوری داده‌ها توسط تلویزیون‌های هوشمند</b>\n\nدر ماه‌های پایانی سال ۲۰۲۶ میلادی، موضوع حریم خصوصی تلویزیون‌های هوشمند و نحوه جمع‌آوری داده‌های کاربران به یکی از داغ‌ترین بحث‌های حوزه فناوری تبدیل شد. انتشار یک ویدیوی افشاگرانه و نتایج یک پژوهش دانشگاهی نشان داد که شرکت‌های سازنده تلویزیون چگونه از فناوری‌های شناسایی خودکار محتوا برای رصد رفتار بینندگان و ارائه تبلیغات هدفمند استفاده می‌کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در ماه‌های پایانی سال ۲۰۲۶ میلادی، بحث درباره حریم خصوصی تلویزیون‌های هوشمند و نحوه جمع‌آوری، انتقال و پردازش داده‌های کاربران به بالاترین سطح خود در یک دهه اخیر رسید. این موج جدید از گفتگوها پس از آن آغاز شد که کانال تخصصی «گیمرز نکسوس (Gamers Nexus)» ویدیویی طولانی منتشر کرد و در آن به ابعاد پنهان جمع‌آوری اطلاعات کاربران توسط شرکت‌های سازنده تلویزیون پرداخت. این موضوع یادآور توافق حقوقی جنجالی شرکت «ویزیو (Vizio)» در سال ۲۰۱۷ بود که به عنوان خط قرمزی برای صنعت به شمار می‌رفت، اما از آن زمان تاکنون، روند جمع‌آوری داده‌ها نه تنها متوقف نشده، بلکه پیچیده‌تر و گسترده‌تر شده است. محور اصلی این نگرانی‌ها فناوری موسوم به «شناسایی خودکار محتوا (ACR)» است که امروزه تقریباً روی تمامی تلویزیون‌های هوشمند بازار نصب شده است. این فناوری مواردی همچون آدرس پروتکل اینترنت (IP)، اطلاعات حساب کاربری، برنامه‌های در حال پخش، مدت زمان تماشا و منابع ورودی دستگاه را جمع‌آوری می‌کند. فناوری ACR معمولاً به صورت اختیاری (Opt-in) ارائه می‌شود، اما انتقادات زیادی وجود دارد که شرکت‌ها با استفاده از الگوهای فریبنده در رابط کاربری، کاربران را ناخواسته و بدون آگاهی دقیق وادار به تأیید آن می‌کنند. فناوری ACR با استفاده از اثر انگشت‌های دیجیتالی صوتی یا تصویری از آنچه روی صفحه نمایش داده می‌شود، محتوای در حال پخش را شناسایی کرده و به پایگاه داده ارسال می‌کند تا علاوه بر ارائه پیشنهادهای شخصی‌سازی شده برای تماشا، معیارهای مخاطبان را رصد کرده و آگهی‌های تبلیغاتی متناسب با سلیقه کاربر ارسال کند. اگر کاربر با حساب کاربری خود در پلتفرم‌هایی نظیر «ال‌جی (LG)»، «سامسونگ (Samsung)»، «روکو (Roku)» یا «گوگل (Google)» به تلویزیون متصل شده باشد، این داده‌های تماشا می‌توانند با اطلاعات هویتی نظیر نام کامل، آدرس و اطلاعات پرداخت پیوند بخورند که خطراتی چون قیمت‌گذاری نظارتی و تبلیغات به‌شدت فردی‌سازی‌شده را به همراه دارد. پژوهشی که توسط محققان «دانشگاه نورث‌ایسترن (Northeastern University)» منتشر شد، ابعاد تازه‌ای از این ماجرا را روشن کرد. بررسی‌ها نشان داد که اگرچه غیرفعال کردن ACR در برخی سیستم‌عامل‌ها مانند «وب‌اواس (webOS)» ال‌جی، «فایر اواس (Fire OS)» آمازون و گوگل تی‌وی سونی موفق بوده است، اما در برخی دیگر مانند سیستم‌عامل «تایزن (Tizen)» سامسونگ یا تلویزیون‌های روکو و ویزیو، حتی پس از غیرفعال کردن گزینه‌ها، همچنان فعالیت‌های شبکه و انتقال داده‌ها ادامه داشته است. در واکنش به این چالش‌ها، روزنامه‌نگاران و کارشناسان صنعت فناوری از جمله «جان هیگینس (John Higgins)» از وب‌سایت «ورج (The Verge)»، سوالات صریحی را از شرکت‌های سازنده پرسیده‌اند، اما تاکنون هیچ تعهد رسمی برای توقف این روند از سوی آن‌ها اعلام نشده است. در نتیجه، با توجه به سود سرشار حاصل از داده‌های کاربران، به نظر نمی‌رسد شرکت‌های بزرگ فناوری به این زودی‌ها از جمع‌آوری اطلاعات دست بکشند. کارشناسان تأکید می‌کنند که شفاف‌سازی در فرآیند رضایت‌گیری، ساده‌سازی امکان لغو کامل اشتراک داده‌ها و حذف روش‌های فریبنده رابط کاربری از حقوق اولیه مصرف‌کنندگان است که باید در سال‌های آینده با فشار نهادهای نظارتی و آگاهی عمومی مطالبه شود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&strip=all",
+      "display_summary": "در ماه‌های پایانی سال ۲۰۲۶ میلادی، موضوع حریم خصوصی تلویزیون‌های هوشمند و نحوه جمع‌آوری داده‌های کاربران به یکی از داغ‌ترین بحث‌های حوزه فناوری تبدیل شد. انتشار یک ویدیوی افشاگرانه و نتایج یک پژوهش دانشگاهی نشان داد که شرکت‌های سازنده تلویزیون چگونه از فناوری‌های شناسایی خودکار محتوا برای رصد رفتار بینندگان و ارائه تبلیغات هدفمند استفاده می‌کنند."
+    },
+    {
+      "key": "url:af27b8a6f07ac739d88fff9cc12db114b1b09a7ae75a0a7ff45ce5418e118461",
+      "url": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
+      "title": "Where to stream every first-round game of the 2026 College Football Playoff",
+      "summary": "You can stream all the games for the first round of College Football Playoff. Here's how.",
+      "display_title": "راهنمای پخش زنده مسابقات دور اول پلی‌آف فوتبال آمریکایی دانشگاهی ۲۰۲۶",
+      "display_summary": "مسابقات دور اول پلی‌آف فوتبال آمریکایی دانشگاهی (College Football Playoff) از امشب آغاز می‌شود و علاقه‌مندان می‌توانند این رقابت‌ها را از طریق سرویس‌های مختلف استریم آنلاین تماشا کنند. در این گزارش راهنمای کاملی برای نحوه تماشا و پلتفرم‌های پخش زنده این مسابقات ارائه شده است.",
+      "message": "<b>📰 راهنمای پخش زنده مسابقات دور اول پلی‌آف فوتبال آمریکایی دانشگاهی ۲۰۲۶</b>\n\nمسابقات دور اول پلی‌آف فوتبال آمریکایی دانشگاهی (College Football Playoff) از امشب آغاز می‌شود و علاقه‌مندان می‌توانند این رقابت‌ها را از طریق سرویس‌های مختلف استریم آنلاین تماشا کنند. در این گزارش راهنمای کاملی برای نحوه تماشا و پلتفرم‌های پخش زنده این مسابقات ارائه شده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>مسابقات دور اول پلی‌آف فوتبال آمریکایی دانشگاهی (College Football Playoff) قرار است از امشب، ۱۸ دسامبر، با برگزاری دیدارهای حساس آغاز شود و طرفداران این رشته ورزشی می‌توانند تمامی مسابقات را به صورت زنده از پلتفرم‌های مختلف استریم دنبال کنند. دیدارهای دور نخست از شهر پرو (Provo) در ایالت یوتا (Utah) کلید می‌خورد. در نخستین مسابقه امشب، تیم دانشگاه بریگام یانگ (BYU) به عنوان سید هشتم به مصاف تیم دانشگاه ایندیانا (Indiana) به عنوان سید نهم می‌رود و برنده این دیدار در تاریخ اول ژانویه در مرحله یک‌چهارم نهایی با تیم دانشگاه جورجیا (Georgia) روبه‌رو خواهد شد. تماشای این مسابقه از طریق وب‌سایت واچ‌اس‌پی‌ان (WatchESPN) با استفاده از اطلاعات حساب کاربری تلویزیونی یا اشتراک سرویس ای‌اس‌پی‌ان آنلیمیتد (ESPN Unlimited) امکان‌پذیر است. همچنین امکان پخش زنده این بازی از طریق پلتفرم فوبو (Fubo) که برای کاربران جدید آزمایش رایگان پنج روزه ارائه می‌دهد، وجود دارد. در روز شنبه، ۱۹ دسامبر، سه مسابقه دیگر برگزار خواهد شد. در نخستین بازی روز سه‌شنبه، تیم دانشگاه آیووا (Iowa) به عنوان سید یازدهم با تیم دانشگاه تنسی (Tennessee) سید ششم دیدار می‌کند که این بازی نیز از طریق وب‌سایت واچ‌اس‌پی‌ان (WatchESPN) و سرویس فوبو (Fubo) قابل پخش است. سپس در ساعت ۳:۳۰ بعدازظهر به وقت شرقی، تیم دانشگاه بویزی استیت (Boise State) سید دوازدهم به مصاف تیم دانشگاه تگزاس (Texas) سید پنجم می‌رود. در نهایت، در ساعت ۷:۳۰ عصر، تیم دانشگاه فناوری تگزاس (Texas Tech) سید دهم با تیم دانشگاه میامی (Miami) سید هفتم مسابقه خواهد داد. برای تماشای دو مسابقه پایانی روز دوم، بینندگان می‌توانند از طریق پلتفرم اچ‌بی‌او مکس (HBO Max) یا شبکه تی‌ان‌تی (TNT) از طریق سرویس‌های تلویزیونی یوتیوب تی‌وی (YouTube TV)، هولو پلاس (Hulu+) یا اسلینگ تی‌وی (Sling TV) اقدام به تماشای زنده مسابقات کنند. این مسابقات جذاب فرصتی عالی برای علاقه‌مندان به ورزش فوتبال آمریکایی دانشگاهی فراهم کرده است تا رقابت‌های هیجان‌انگیز تیم‌های برتر را بدون نیاز به حضور در ورزشگاه و از طریق پلتفرم‌های دیجیتال و سرویس‌های استریم مختلف دنبال کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/where-to-stream-every-first-round-game-of-the-2026-college-football-playoff/l-intro-1797585957.jpg",
       "status": "sent"
     }
   ],
   "pending_news": [
     {
-      "item_id": "af27b8a6f07ac739d88fff9cc12db114b1b09a7ae75a0a7ff45ce5418e118461",
-      "title": "Where to stream every first-round game of the 2026 College Football Playoff",
-      "url": "https://www.engadget.com/2350220/where-to-stream-2026-college-football-playoff-game-first-round/",
-      "summary": "You can stream all the games for the first round of College Football Playoff. Here's how.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/where-to-stream-every-first-round-game-of-the-2026-college-football-playoff/l-intro-1797585957.jpg",
-      "published_at": "2026-12-18T10:00:00+00:00",
+      "item_id": "904e75ba2a368a0a8f4b6f46a4a9f162316f608af14f440db5c520aa2e2377fb",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all",
+      "published_at": "2026-12-18T13:00:03+00:00",
       "categories": [
-        "Streaming"
-      ]
-    },
-    {
-      "item_id": "6eaf844acfcc34c928b17ac882791f51803a9d167d1a94c3fa5c3e1fc63cc4dc",
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
-      "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/l-intro-1797584365.jpg",
-      "published_at": "2026-12-18T09:02:13+00:00",
-      "categories": [
-        "AI"
-      ]
-    },
-    {
-      "item_id": "e5eab112a5f86dd2ec5da4380f5f893ac25c5e4d1d75abd118797beabe6d2029",
-      "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
-      "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
-      "summary": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg",
-      "published_at": "2026-12-18T07:09:56+00:00",
-      "categories": [
-        "AI"
+        "AI",
+        "Anthropic",
+        "News",
+        "Science"
       ]
     }
   ]
