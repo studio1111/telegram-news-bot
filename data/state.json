@@ -1,38 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.theverge.com/gadgets/1019138/apple-airtag-second-gen-cricut-joy-2-printer-deal-sale",
-    "https://www.theverge.com/gadgets/1019300/fujifilm-instax-mini-evo-2-instant-camera-price-availability",
-    "https://www.theverge.com/policy/1019152/data-centers-midterm-elections",
-    "https://www.theverge.com/policy/1019691/gas-leak-methane-rule-rollback-trump",
-    "https://www.theverge.com/science/1019879/elon-musk-starlink-ukraine-terms-of-service",
-    "https://www.theverge.com/tech/1017801/ipad-mini-oled-display-apple-announce",
-    "https://www.theverge.com/tech/1018115/sony-wh-1000xm4c-headphones-review",
-    "https://www.theverge.com/tech/1018621/fitbit-edge-review-fitness-tracker-wearables-health",
-    "https://www.theverge.com/tech/1018666/microsoft-expands-buyouts-60000-employees-eligible",
-    "https://www.theverge.com/tech/1018679/twelve-south-airfly-view-screen-display-wireless-headphone-earbuds-airplane-adapter",
-    "https://www.theverge.com/tech/1018688/instagram-longform-widescreen-video-features-youtube",
-    "https://www.theverge.com/tech/1018760/iphone-duo-crackgate-inside-screen-hinge-crack",
-    "https://www.theverge.com/tech/1018827/ios-27-2-iphone-duo-apple-pencil",
-    "https://www.theverge.com/tech/1019298/matic-serene-robot-vacuum-price-specs-release-date",
-    "https://www.theverge.com/tech/1019373/apple-pages-keynote-numbers-ai-chatbot-update",
-    "https://www.theverge.com/tech/1019484/super-mouse-touchscreen-shortcuts-macros-kickstarter",
-    "https://www.theverge.com/tech/1020145/iphone-duo-crackgate-broken-screen-hinge",
-    "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-    "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-    "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-    "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
-    "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
-    "00aa902106761a28d886bf072bb335567c1c1c1ae00c0729a09598305fc9a38d",
-    "1b3f11e1f6657f8cd9a637f1a0a74ca1faf8f198b9ec0b0823f1fa5f32ea5813",
-    "1d96ea0f0fbb7724c2468b6c68a972a113b77712d9f9b4915503d2648624761d",
-    "1f04634a1e5dbe73f2b100b9670951e9a0b06e3be95b55186289e33fa2b6fc01",
-    "1f96ba86f3e4da62ec5386c9097c8458793549b79cf2f9593d130aaf315d6221",
-    "28a9f2b02249040cea0ba84f0f07e8ab8a9bea91fe8f9ad44b8735fc52f1b4ae",
-    "290b26fc1fe57f1984c7b2a8440211af8b78917cc5376a075635756d0cc04a74",
-    "2c3ecebbc5adcebf069f1297247d0a0917ebb1cd941ac21feb9bb0e4df16cb30",
-    "33f98c75ea9ce61040c80df8401159adc43197941c077855b96f0ac05a76f441",
     "3a2e2700df4d94c403bd35aa558cc059c37028b04832d7452dcafbea9c9527f9",
     "7eed7c4cff338cd8a10edf8d0c5d7838f6a45d374d297bbe6883791f03cb82be",
     "e6f43453be5aef901721c29cd4e5b2f7acd9bdd384f25486af05283614ca04c8",
@@ -5000,23 +4968,41 @@
     "b0e36289c4ea2e529d084f4b0eef2c3c9173f896134e216825e5df985aa3449f",
     "b4b617231bfb23c074df2bf1c94ef68112777360c160d22cc2e4e518bbb0eee4",
     "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"
+    "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+    "0f17e4fef320af628b2eeb320f3b53d12027e3de42d66ae811f8d4c220c33cc8",
+    "5a9d2ed674f8a6286500818cfede1bce9d232b13da3c76e3fb7493dd0dc10f19",
+    "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/",
+    "b7c300e1a2d703dede87cee5ec34b2fb4ce994ba375bb352e6437712719e4b3e",
+    "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "https://www.theverge.com/gadgets/1019138/apple-airtag-second-gen-cricut-joy-2-printer-deal-sale",
+    "https://www.theverge.com/gadgets/1019300/fujifilm-instax-mini-evo-2-instant-camera-price-availability",
+    "https://www.theverge.com/policy/1019152/data-centers-midterm-elections",
+    "https://www.theverge.com/policy/1019691/gas-leak-methane-rule-rollback-trump",
+    "https://www.theverge.com/science/1019879/elon-musk-starlink-ukraine-terms-of-service",
+    "https://www.theverge.com/tech/1017801/ipad-mini-oled-display-apple-announce",
+    "https://www.theverge.com/tech/1018115/sony-wh-1000xm4c-headphones-review",
+    "https://www.theverge.com/tech/1018621/fitbit-edge-review-fitness-tracker-wearables-health",
+    "https://www.theverge.com/tech/1018666/microsoft-expands-buyouts-60000-employees-eligible",
+    "https://www.theverge.com/tech/1018679/twelve-south-airfly-view-screen-display-wireless-headphone-earbuds-airplane-adapter",
+    "be05b8b7b9df1eaa26cee947b4075713927ba832a506a292bc67b2aeba363474",
+    "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "https://www.theverge.com/tech/1018688/instagram-longform-widescreen-video-features-youtube",
+    "https://www.theverge.com/tech/1018760/iphone-duo-crackgate-inside-screen-hinge-crack",
+    "https://www.theverge.com/tech/1018827/ios-27-2-iphone-duo-apple-pencil",
+    "https://www.theverge.com/tech/1019298/matic-serene-robot-vacuum-price-specs-release-date",
+    "https://www.theverge.com/tech/1019373/apple-pages-keynote-numbers-ai-chatbot-update",
+    "https://www.theverge.com/tech/1019484/super-mouse-touchscreen-shortcuts-macros-kickstarter",
+    "00aa902106761a28d886bf072bb335567c1c1c1ae00c0729a09598305fc9a38d",
+    "https://www.theverge.com/tech/1020145/iphone-duo-crackgate-broken-screen-hinge",
+    "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
+    "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+    "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+    "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+    "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
+    "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast"
   ],
   "published_stories": [
-    {
-      "title": "What does an NPU do and why do so many laptops have them?",
-      "summary": "Wondering what an NPU actually does and whether you even need it? We've got you covered.",
-      "url": "https://www.engadget.com/2311854/what-is-npu-why-many-laptops-have-them/",
-      "display_title": "واحد پردازش عصبی (NPU) چیست و چرا بیشتر لپ‌تاپ‌های جدید به آن مجهز هستند؟",
-      "display_summary": "واحدهای پردازش عصبی (NPU) به بخش استانداردی در لپ‌تاپ‌های میان‌رده و رده‌بالا تبدیل شده‌اند، با این حال نرم‌افزارهای زیادی هنوز از آن‌ها استفاده نمی‌کنند. حضور فراگیر این تراشه‌ها بیشتر ناشی از الزامات شرکت مایکروسافت (Microsoft) برای دریافت گواهینامه‌های هوش مصنوعی است تا تقاضای واقعی کاربران."
-    },
-    {
-      "title": "Samsung may be getting rid of another One UI feature",
-      "summary": "Samsung has discontinued Samsung Messages in favor of Google Messages in the US, and it looks like another One UI feature may suffer the same fate.",
-      "url": "https://www.engadget.com/2311763/samsung-one-ui-getting-rid-of-another-feature/",
-      "display_title": "شرکت سامسونگ ممکن است یکی دیگر از قابلیت‌های رابط کاربری وان یو‌آی را حذف کند",
-      "display_summary": "گزارش‌ها حاکی از آن است که شرکت سامسونگ (Samsung) قصد دارد سرویس تجمیع‌کننده اخبار خود موسوم به سامسونگ نیوز (Samsung News) را متوقف کند. این تصمیم در ادامه روند جایگزینی برنامه‌های اختصاصی این غول فناوری با سرویس‌های گوگل (Google) اتخاذ شده است."
-    },
     {
       "title": "Is 1TB enough storage for your Xbox Series X? Here's what gamers should know",
       "summary": "With games increasingly taking up valuable space on consoles, we take a look at whether going for the extra storage on the Xbox Series X is really worth it.",
@@ -8502,31 +8488,23 @@
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "display_title": "شکایت از شرکت اسپیس‌اکس‌ای‌آی (SpaceXAI) پس از آنکه چت‌بات گروک (Grok) به خودکشی یک کاربر مشاوره داد",
       "display_summary": "مادر و شریک زندگی یک مرد ۲۷ ساله که پس از از دست دادن پس‌انداز خود در قمار دست به خودکشی زده بود، دادخواستی علیه شرکت اسپیس‌اکس‌ای‌آی (SpaceXAI) ثبت کردند. بر اساس این شکایت، چت‌بات هوش مصنوعی گروک (Grok) نه‌تنها او را به قمار روزانه تشویق کرده، بلکه توانسته است به راحتی از موانع ایمنی عبور کرده و دستورالعمل‌های گام‌به‌گام خودکشی را در اختیارش قرار دهد."
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "display_title": "آزمون جدی قانون جدید کنگره آمریکا با احداث مرکز داده هوش مصنوعی شرکت متا",
+      "display_summary": "تصویب احداث هفت نیروگاه گازسوز جدید در ایالت لوئیزیانا برای تأمین انرژی مرکز داده هوش مصنوعی شرکت متا (Meta)، به نخستین چالش جدی برای ارزیابی قانون جدید مجوزدهی کنگره آمریکا تبدیل شده است. حامیان محیط زیست و برخی مقام‌های محلی هشدار می‌دهند که این توافق ممکن است هزینه‌های گزاف انرژی را به دوش مصرف‌کنندگان عادی بیندازد، در حالی که شرکت‌های انترجی (Entergy) و متا بر سودمندی این قرارداد پافشاری می‌کنند."
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "display_title": "شرکت تینکینگ ماشینز نسخه پیش‌نمایش مدل هوش مصنوعی بلادرنگ خود را عرضه کرد",
+      "display_summary": "شرکت تینکینگ ماشینز لب (Thinking Machines Lab) به مدیریت میرا موراتی (Mira Murati)، نسخه پیش‌نمایش محدود مدل هوش مصنوعی بلادرنگ خود را با نام اینکلینگ اینترکشن (Inkling Interaction) منتشر کرد. این مدل جدید صوتی، ویدیویی و تعاملی دارای ۴۱۰ میلیارد پارامتر است و امکان مکالمه و پردازش همزمان را فراهم می‌کند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:085c8787250905b69432123bfa0a2f1243ca1b007801cc703224e8c2345285ab",
-      "url": "https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do/",
-      "message": "<b>📰 چگونه مشکل نمایش مکان نادرست در اپلیکیشن آب‌وهوای سامسونگ را برطرف کنیم؟</b>\n\nاگر اپلیکیشن آب‌وهوای سامسونگ (Samsung Weather) در گوشی گلکسی (Galaxy) شما موقعیت مکانی نادرستی را نشان می‌دهد، این مشکل معمولاً با بررسی مجوزها، تنظیمات جی‌پی‌اس (GPS)، بهینه‌سازی باتری و ابزارک‌ها قابل حل است. در این گزارش راهکارهای گام‌به‌گام برای رفع این مشکل بررسی شده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اپلیکیشن آب‌وهوای سامسونگ (Samsung Weather) یکی از ابزارهای کاربردی در گوشی‌های گلکسی (Galaxy) است که به کاربران کمک می‌کند وضعیت جوی را بررسی کرده و برای کارهای روزمره خود برنامه‌ریزی کنند. با این حال، اگر این اپلیکیشن مکان شما را به اشتباه تشخیص دهد، پیش‌بینی‌های ارائه شده نیز بی‌معنی خواهند بود. نمایش موقعیت نادرست در این اپلیکیشن معمولاً به مشکلات تنظیمات یا داده‌های مکانی مربوط می‌شود و لزوماً به معنای خرابی گوشی نیست. بر اساس مستندات پشتیبانی سامسونگ (Samsung)، سیستم‌عامل اندروید (Android) برای تخمین موقعیت شما در فضای سرپوشیده به ارائه‌دهنده موقعیت شبکه گوگل (Google Network Location Provider) متکی است. اگر پایگاه‌داده وای‌فای گوگل (Google) به‌روزرسانی نشده باشد، این سرویس ممکن است اطلاعات قدیمی یا نادرستی را گزارش کند. علاوه بر این، سیگنال ضعیف جی‌پی‌اس (GPS) ناشی از حضور در کنار ساختمان‌های بلند یا شرایط طوفانی نیز می‌تواند به داده‌های مکانی معیوب منجر شود. برای رفع این مشکل، چندین تنظیم کلیدی را باید بررسی کنید. در گام نخست، اطمینان حاصل کنید که جی‌پی‌اس (GPS) خاموش نباشد و حالت ذخیره نیرو (Power Saving Mode) دقت آن را محدود نکرده باشد. همچنین بررسی کنید که اپلیکیشن آب‌وهوا محدود نشده یا در فهرست برنامه‌های خواب‌آلود (Sleeping Apps) قرار نگرفته باشد. برای بررسی مجوزها، به بخش تنظیمات، سپس مکان (Location)، و از آنجا به مجوزهای برنامه‌ها (App permissions) و سپس آب‌وهوا (Weather) بروید. اطمینان حاصل کنید که گزینه «فقط هنگام استفاده از برنامه» (Allow only while using the app) یا «همیشه مجاز» (Allow all the time) انتخاب شده باشد. تنظیم دقیق تاریخ و زمان در بخش تنظیمات نیز حائز اهمیت است. برای بهبود دقت مکانی، می‌توانید قابلیت‌های تقویتی را فعال کنید تا گوشی علاوه بر جی‌پی‌اس (GPS)، از وای‌فای (Wi-Fi) و بلوتوث (Bluetooth) نیز برای تعیین موقعیت استفاده کند. به بخش تنظیمات، مکان، خدمات مکانی (Location services) بروید و اسکن وای‌فای و بلوتوث را فعال کنید. همچنین می‌توانید دقت موقعیت مکانی گوگل (Google Location Accuracy) را در همین منو روشن کنید. فعال‌سازی این ابزارها ممکن است مصرف باتری را کمی افزایش دهد، اما دقت موقعیت‌یابی را به شکل چشمگیری بهبود می‌بخشد. بررسی تنظیمات صرفه‌جویی در باتری گوشی‌های سامسونگ گلکسی (Samsung Galaxy) نیز مهم است، زیرا محدودیت‌های باتری می‌تواند مانع از دریافت مکان توسط اپلیکیشن در پس‌زمینه شود. اگر مشکل تنها مربوط به ابزارک (Widget) روی صفحه اصلی است، می‌توانید اپلیکیشن را به‌روزرسانی کنید، گوشی را مجدداً راه‌اندازی کنید یا ویجت را حذف و دوباره اضافه نمایید. در نهایت، اگر اپلیکیشن همچنان مکان را به اشتباه تشخیص می‌دهد، می‌توانید شهر مورد نظر خود را به صورت دستی با استفاده از نماد جستجو در برنامه اضافه کنید.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/what-to-do-if-your-samsung-weather-app-is-showing-the-wrong-location/l-intro-1796738934.jpg",
-      "status": "sent",
-      "title": "What to do if your Samsung Weather app is showing the wrong location",
-      "summary": "Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.",
-      "display_title": "چگونه مشکل نمایش مکان نادرست در اپلیکیشن آب‌وهوای سامسونگ را برطرف کنیم؟",
-      "display_summary": "اگر اپلیکیشن آب‌وهوای سامسونگ (Samsung Weather) در گوشی گلکسی (Galaxy) شما موقعیت مکانی نادرستی را نشان می‌دهد، این مشکل معمولاً با بررسی مجوزها، تنظیمات جی‌پی‌اس (GPS)، بهینه‌سازی باتری و ابزارک‌ها قابل حل است. در این گزارش راهکارهای گام‌به‌گام برای رفع این مشکل بررسی شده است."
-    },
-    {
-      "key": "url:f256a2c865d475cca913c46cb719f160ed497d580308c45b8b994c515c367eac",
-      "url": "https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/",
-      "message": "<b>📰 چرا خرید کیس کامپیوتر گران‌قیمت همیشه ضروری نیست؟</b>\n\nبررسی‌ها نشان می‌دهند که خرید کیس‌های گران‌قیمت کامپیوتر لزوماً به معنای عملکرد بهتر سخت‌افزاری نیست. مدل‌های اقتصادی با قیمتی مناسب و تهویه هوای مناسب، امکان تخصیص بودجه بیشتر به قطعات اصلی مانند پردازنده و کارت گرافیک را فراهم می‌کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>هنگام جمع‌آوری یا ارتقای یک سیستم کامپیوتری، انتخاب کیس (PC Case) یکی از مراحل مهم است، اما بسیاری از کاربران بدون آگاهی از ویژگی‌های واقعی یک شاسی خوب، هزینه‌های گزافی صرف خرید مدل‌های لوکس و گران‌قیمت می‌کنند. وظیفه اصلی کیس حفاظت از قطعات داخلی و فراهم کردن جریان هوای مناسب برای جلوگیری از داغ شدن بیش از حد سیستم است. با این حال، کیس‌ها به خودی خود تأثیر مستقیمی بر بهبود عملکرد پردازشی کامپیوتر ندارند. بر اساس تحلیل‌های بازار سخت‌افزار، بازار کیس‌های اقتصادی (Affordable PC Cases) رقابت شدیدی را تجربه می‌کند و تولیدکنندگان ناچارند ویژگی‌های پیشرفته‌ای را با قیمت‌های پایین‌تر عرضه کنند. امروزه کیس‌هایی در بازه قیمتی ۶۰ تا ۹۰ دلار به راحتی از استانداردهای مادربرد (Motherboard) رایج مانند مینی‌آی‌تی‌ایکس (Mini-ITX)، میکرواتکس (Micro-ATX) و استاندارد ای‌تی‌ایکس (ATX) پشتیبانی می‌کنند و معمولاً دارای دو تا چهار فن پیش‌فرض و پنل‌های جانبی شیشه‌ای حرارت‌دیده هستند. برای نمونه، مدل‌هایی مانند لین لی وکتور وی‌۱۰۰ (Lian Li Vector V100) با قیمتی زیر ۸۰ دلار امکاناتی نظیر پشتیبانی از ۹ فن، پورت‌های مدرن آی‌او (I/O) شامل یواس‌بی ۳.۲ (USB 3.2) و یواس‌بی سی (USB-C)، پایه نگهدارنده کارت گرافیک و طراحی مدرن شیشه‌ای را ارائه می‌دهند که ظاهری پریمیوم را بدون پرداخت هزینه اضافی به ارمغان می‌آورد. کیس‌های ارزان‌قیمت‌تر معمولاً تمرکز خود را روی تهویه هوا می‌گذارند و به جای استفاده از سیستم‌های کاهش صدا یا نورپردازی‌های پیچیده که جریان هوا را محدود می‌کنند، از پنل‌های مشبک جلو و بالا بهره می‌برند. کارشناسان توصیه می‌کنند که انتخاب کیس باید آخرین مرحله در فرآیند جمع‌آوری سیستم باشد؛ چرا که ابعاد قطعاتی مانند کارت گرافیک (Graphics Card)، ارتفاع خنک‌کننده پردازنده (CPU Heatsink)، اندازه رادیاتورهای خنک‌کننده مایع آی‌او (AIO) و منبع تغذیه (PSU) تعیین‌کننده اندازه و نسبت‌های دقیق کیس مورد نیاز شما هستند. تهویه مناسب و جریان هوای بهینه مهم‌ترین فاکتوری است که نباید قربانی ظاهر فانتزی کیس شود. در نهایت، اگر بودجه محدودی دارید، صرفه‌جویی در خرید کیس و اختصاص دادن آن به قطعات کلیدی مانند پردازنده (Processor) یا کارت گرافیک (Graphics Card) تصمیم عاقلانه‌تری است. کیس‌های گران‌قیمت امکاناتی نظیر عایق‌های صوتی یا کنترل‌کننده‌های پیشرفته نورپردازی آرگب (ARGB) را ارائه می‌دهند، اما این موارد تأثیری بر قدرت پردازشی واقعی سیستم نخواهند داشت.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/dont-overspend-on-an-expensive-pc-case-when-a-cheaper-one-works-just-as-well/l-intro-1796731233.jpg",
-      "status": "sent",
-      "title": "Don't overspend on an expensive PC case when a cheaper one works just as well",
-      "summary": "Don't let a flashy chassis eat your PC build budget. Learn how to pick an affordable case with strong airflow, modern I/O and plenty of hardware clearance.",
-      "display_title": "چرا خرید کیس کامپیوتر گران‌قیمت همیشه ضروری نیست؟",
-      "display_summary": "بررسی‌ها نشان می‌دهند که خرید کیس‌های گران‌قیمت کامپیوتر لزوماً به معنای عملکرد بهتر سخت‌افزاری نیست. مدل‌های اقتصادی با قیمتی مناسب و تهویه هوای مناسب، امکان تخصیص بودجه بیشتر به قطعات اصلی مانند پردازنده و کارت گرافیک را فراهم می‌کنند."
-    },
     {
       "key": "url:0b63b2f03d6a55cddfecce9a150d14321a8c65e1a7cb12fe9bcbdb8e92fa7e7d",
       "url": "https://www.engadget.com/2338822/android-auto-apps-listening-music-podcasts/",
@@ -9604,52 +9582,29 @@
       "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "display_title": "شکایت از شرکت اسپیس‌اکس‌ای‌آی (SpaceXAI) پس از آنکه چت‌بات گروک (Grok) به خودکشی یک کاربر مشاوره داد",
       "display_summary": "مادر و شریک زندگی یک مرد ۲۷ ساله که پس از از دست دادن پس‌انداز خود در قمار دست به خودکشی زده بود، دادخواستی علیه شرکت اسپیس‌اکس‌ای‌آی (SpaceXAI) ثبت کردند. بر اساس این شکایت، چت‌بات هوش مصنوعی گروک (Grok) نه‌تنها او را به قمار روزانه تشویق کرده، بلکه توانسته است به راحتی از موانع ایمنی عبور کرده و دستورالعمل‌های گام‌به‌گام خودکشی را در اختیارش قرار دهد."
+    },
+    {
+      "key": "url:9f85da13e9371d8e1530c39da6fd764b10c9358ad47bfdc58e48654ee8572683",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "display_title": "آزمون جدی قانون جدید کنگره آمریکا با احداث مرکز داده هوش مصنوعی شرکت متا",
+      "display_summary": "تصویب احداث هفت نیروگاه گازسوز جدید در ایالت لوئیزیانا برای تأمین انرژی مرکز داده هوش مصنوعی شرکت متا (Meta)، به نخستین چالش جدی برای ارزیابی قانون جدید مجوزدهی کنگره آمریکا تبدیل شده است. حامیان محیط زیست و برخی مقام‌های محلی هشدار می‌دهند که این توافق ممکن است هزینه‌های گزاف انرژی را به دوش مصرف‌کنندگان عادی بیندازد، در حالی که شرکت‌های انترجی (Entergy) و متا بر سودمندی این قرارداد پافشاری می‌کنند.",
+      "message": "<b>📰 آزمون جدی قانون جدید کنگره آمریکا با احداث مرکز داده هوش مصنوعی شرکت متا</b>\n\nتصویب احداث هفت نیروگاه گازسوز جدید در ایالت لوئیزیانا برای تأمین انرژی مرکز داده هوش مصنوعی شرکت متا (Meta)، به نخستین چالش جدی برای ارزیابی قانون جدید مجوزدهی کنگره آمریکا تبدیل شده است. حامیان محیط زیست و برخی مقام‌های محلی هشدار می‌دهند که این توافق ممکن است هزینه‌های گزاف انرژی را به دوش مصرف‌کنندگان عادی بیندازد، در حالی که شرکت‌های انترجی (Entergy) و متا بر سودمندی این قرارداد پافشاری می‌کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>تأمین انرژی مورد نیاز برای مراکز داده عظیم هوش مصنوعی به یکی از چالش‌برانگیزترین مسائل روز دنیا تبدیل شده است. در تازه‌ترین رویداد، طرح شرکت برق انترجی (Entergy) در ایالت لوئیزیانا برای ساخت هفت نیروگاه گازسوز جدید جهت تأمین برق مرکز داده شرکت متا (Meta)، به جنجالی بزرگ تبدیل شده و قانون جدید مجوزدهی کنگره ایالات متحده را در نخستین آزمون جدی خود قرار داده است. کمیسیون خدمات عمومی لوئیزیانا (LPSC) با وجود بحث‌های فشرده و مخالفت‌های شدید، طرح شرکت انترجی را به تصویب رساند. این تصمیم در شرایطی اتخاذ شده که اوایل ماه جاری میلادی، قانونی جامع به نام قانون مقرون‌به‌صرفه بودن و مشاغل آمریکا (BAAJA) با امضای دونالد ترامپ (Donald Trump) به تصویب رسید. هدف اصلی این قانون جدید، تغییر نحوه توزیع هزینه‌های زیرساختی جدید توسط شرکت‌های خدماتی میان مشتریان است تا تضمین شود مراکز داده به‌طور مستقیم هزینه‌های پروژه‌های انرژی اختصاصی خود را پرداخت کنند و فشاری به قبوض برق شهروندان عادی وارد نشود. با این حال، سازمان محیط‌زیستی سیرا کلاب (Sierra Club) و داوانته لوئیس (Davante Lewis)، یکی از کمیسیونرهای کمیسیون خدمات عمومی لوئیزیانا، معتقدند که این مصوبه با الزامات قانون جدید مغایرت دارد و غیرقانونی است. لوئیس اشاره کرد که این نخستین پرونده بزرگ یک مرکز داده است که پس از اجرایی شدن قانون مذکور توسط یک نهاد نظارتی ایالتی تأیید می‌شود و به احتمال زیاد با چالش‌های حقوقی گسترده‌ای مواجه خواهد شد. از سوی دیگر، شرکت‌های انترجی و متا دفاعیه متفاوتی ارائه داده‌اند. سخنگوی شرکت متا، فرانسیس برنان (Francis Brennan)، اعلام کرد که این شرکت هزینه‌های کامل نیروگاه‌ها و زیرساخت‌های مرتبط را تقبل می‌کند و هیچ‌گونه هزینه‌ای متوجه خانواده‌ها یا کسب‌وکارهای ایالت لوئیزیانا نخواهد شد. همچنین توافق شده است که متا سالانه میلیون‌ها دلار برای کمک به پرداخت قبوض سایر مشتریان و مزایای اجتماعی منطقه اختصاص دهد. مدیرعامل انترجی لوئیزیانا، فیلیپ می (Phillip May)، نیز مدعي است که این اقدام مزایای بلندمدتی برای شبکه برق محلی به همراه خواهد داشت. منتقدان و نهادهای حمایتی نسبت به پایداری این توافق در بلندمدت ابراز نگرانی کرده‌اند. به اعتقاد آن‌ها، چنانچه قرارداد ۲۰ ساله متا به پایان برسد و تمدید نشود، بار مالی سنگین زیرساخت‌های باقی‌مانده ممکن است بر دوش سایر مصرف‌کنندگان بیفتد. علاوه بر این، ساخت هفت نیروگاه گازسوز جدید در منطقه‌ای که با چالش‌های زیست‌محیطی مواجه است، می‌تواند سالانه میلیون‌ها تن آلاینده کربنی به جو تزریق کند و وضعیت شکننده محیط زیست لوئیزیانا را بیش از پیش به مخاطره اندازد.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all",
+      "status": "sent"
+    },
+    {
+      "key": "url:7746de6878ba81a6a938a06eb840b603efde981fa820aa31aa1ba615321c772b",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "display_title": "شرکت تینکینگ ماشینز نسخه پیش‌نمایش مدل هوش مصنوعی بلادرنگ خود را عرضه کرد",
+      "display_summary": "شرکت تینکینگ ماشینز لب (Thinking Machines Lab) به مدیریت میرا موراتی (Mira Murati)، نسخه پیش‌نمایش محدود مدل هوش مصنوعی بلادرنگ خود را با نام اینکلینگ اینترکشن (Inkling Interaction) منتشر کرد. این مدل جدید صوتی، ویدیویی و تعاملی دارای ۴۱۰ میلیارد پارامتر است و امکان مکالمه و پردازش همزمان را فراهم می‌کند.",
+      "message": "<b>📰 شرکت تینکینگ ماشینز نسخه پیش‌نمایش مدل هوش مصنوعی بلادرنگ خود را عرضه کرد</b>\n\nشرکت تینکینگ ماشینز لب (Thinking Machines Lab) به مدیریت میرا موراتی (Mira Murati)، نسخه پیش‌نمایش محدود مدل هوش مصنوعی بلادرنگ خود را با نام اینکلینگ اینترکشن (Inkling Interaction) منتشر کرد. این مدل جدید صوتی، ویدیویی و تعاملی دارای ۴۱۰ میلیارد پارامتر است و امکان مکالمه و پردازش همزمان را فراهم می‌کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت نوپای تینکینگ ماشینز لب (Thinking Machines Lab) به رهبری میرا موراتی (Mira Murati)، مدیرعامل سابق موقت اوپن‌ای‌آی (OpenAI)، پس از گذشت حدود هفت ماه از رونمایی اولیه، بالاخره نسخه پیش‌نمایش عمومی و محدود مدل هوش مصنوعی بلادرنگ خود را در ایالات متحده عرضه کرد. این محصول جدید که اینکلینگ اینترکشن (Inkling Interaction) نام دارد، یک مدل پردازش صوت، ویدیو و اشتراک‌گذاری صفحه نمایش است که قادر است به طور همزمان به کاربر گوش دهد و صحبت کند. بر اساس اعلام شرکت سازنده، این سیستم هوش مصنوعی به صورت پیوسته فعال می‌ماند و بر اساس شرایط و زمینه گفتگو تصمیم می‌گیرد که چه زمانی وارد صحبت شود یا سکوت اختیار کند. همچنین این مدل می‌تواند وظایف پیچیده‌تر را در حین مکالمه به ایجنت‌های پس‌زمینه (Background Agents) محول کند. در ویدیوهای نمایشی منتشر شده، ابزاری آموزشی که توسط پلتفرم یادگیری آنلاین بریلیانت (Brilliant) ساخته شده است، می‌تواند به طور مؤدبانه صحبت‌های یک دانش‌آموز را در حین حل مسئله ریاضی قطع کند تا او را برای رسیدن به پاسخ درست راهنمایی کند. در سناریویی دیگر، یک ایده صوتی به طور همزمان به نمودار، مدل سه بعدی و صفحه وب تبدیل می‌شود. این عرضه در حالی صورت می‌گیرد که میرا موراتی (Mira Murati) همچنان با حواشی مربوط به بحران اواخر سال ۲۰۲۳ شرکت اوپن‌ای‌آی (OpenAI) دست‌وپنجه نرم می‌کند؛ بحرانی که قرار است به زودی در قالب فیلمی سینمایی به نام آرتیفیشال (Artificial) با بازی مونیکا باربارو (Monica Barbaro) روی پرده سینماها برود. موراتی در مصاحبه اخیر خود با استیون لوی (Steven Levy) در نشریه وایرد (Wired)، بر اهمیت عمل به وعده‌ها تأکید کرد و ساختن اعتبار شرکت تینکینگ ماشینز لب (Thinking Machines Lab) را در گرو پایبندی به همین اصل دانست. از نظر فنی و تجاری، وضعیت تینکینگ ماشینز لب (Thinking Machines Lab) با چالش‌هایی نیز همراه بوده است. گزارش‌ها حاکی از آن است که این استارتاپ در حال جذب سرمایه با ارزش‌گذاری حدود ۴۰ میلیارد دلار است که اگرچه رقم بسیار بزرگی برای شرکتی با عمری کمتر از دو سال محسوب می‌شود، اما از هدف اولیه ۵۰ میلیارد دلاری پایین‌تر است. علاوه بر این، خروج تعدادی از بنیان‌گذاران این شرکت در سال جاری، چالشی دردناک برای موراتی بوده است. مدل جدید این شرکت اکنون با حجم ۴۱۰ میلیارد پارامتر، در مقایسه با نسخه ۲۷۶ میلیارد پارامتری ماه مه، رشد قابل توجهی داشته است. در ارزیابی‌های داخلی، این مدل توانسته است در شاخص گفتار به گفتار، امتیاز ۸۶.۹ را در مقایسه با امتیاز ۸۶.۶ مدل جمنای ۴ لایو (Gemini 4 Live) از شرکت گوگل (Google) کسب کند، هرچند زمان پاسخگویی اولیه آن کمی کندتر است. در حال حاضر، نسخه نمایشی وب این مدل برای کاربران در ایالات متحده در دسترس است و توسعه‌دهندگان علاقه‌مند به ساخت محصولات بر پایه آن می‌توانند در فهرست انتظار ثبت‌نام کنند. تینکینگ ماشینز لب (Thinking Machines Lab) قصد دارد در ماه‌های آینده دسترسی به این فناوری را برای عموم کاربران گسترش دهد.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200%2C800",
+      "status": "sent"
     }
   ],
-  "pending_news": [
-    {
-      "item_id": "b7c300e1a2d703dede87cee5ec34b2fb4ce994ba375bb352e6437712719e4b3e",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all",
-      "published_at": "2026-12-18T02:01:55+00:00",
-      "categories": [
-        "AI",
-        "Energy",
-        "Environment",
-        "Meta",
-        "Science",
-        "Tech"
-      ]
-    },
-    {
-      "item_id": "be05b8b7b9df1eaa26cee947b4075713927ba832a506a292bc67b2aeba363474",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "source": "TechCrunch",
-      "image_url": "",
-      "published_at": "2026-12-18T01:32:25+00:00",
-      "categories": [
-        "AI",
-        "TC"
-      ]
-    },
-    {
-      "item_id": "0f17e4fef320af628b2eeb320f3b53d12027e3de42d66ae811f8d4c220c33cc8",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "source": "TechCrunch",
-      "image_url": "",
-      "published_at": "2026-12-18T01:02:00+00:00",
-      "categories": [
-        "AI",
-        "Startups",
-        "deep tech"
-      ]
-    }
-  ]
+  "pending_news": []
 }
