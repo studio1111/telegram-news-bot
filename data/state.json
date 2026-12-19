@@ -9606,5 +9606,18 @@
       "display_summary": "شرکت سازنده گیتار فندر (Fender) پس از افشاگری یک یوتیوبر درباره استفاده از تکنیک تزریق پرامپت برای هدایت دستیارهای خرید هوش مصنوعی به سمت خرید مستقیم، دستورالعمل‌های وب‌سایت خود را اصلاح کرد. این دستورالعمل‌ها به دستیارهای هوش مصنوعی دیکته می‌کرد که از خرید محصولات از طریق فروشندگان مستقل خودداری کنند، هرچند هیچ مدرکی دال بر فریب خوردن واقعی هیچ سیستم هوش مصنوعی گزارش نشده است."
     }
   ],
-  "pending_news": []
+  "pending_news": [
+    {
+      "item_id": "3ca22965e7a5bb88ad53e8a4471f1804eae820283a02a538585eb9bfd28062d7",
+      "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
+      "url": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
+      "summary": "The US Army Special Forces master sergeant was personally involved in the operation to raid the home of former Venezuelan leader Nicolás Maduro.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/us-soldier-who-won-400000-on-polymarket-from-maduro-bet-convicted-of-wire-fraud/l-intro-1797674760.jpg",
+      "published_at": "2026-12-19T10:10:37+00:00",
+      "categories": [
+        "News"
+      ]
+    }
+  ]
 }
