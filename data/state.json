@@ -1,8 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "94ee5d29483c628f7366e3ef1dd134545fae62f02476f6cf587c5b6c100bcda0",
-    "a08cfd44fa09797c05813c571456382fbcf5f061fcb782d5007a4c979717a939",
     "a18722681cc6672ed81b5d2410380e9787f851725db9e45d76854df53a356b65",
     "a2fe52cb3d55f9e131db0e21942092fa701fb6897aea938735df04c858380c58",
     "a9b73f50ee76d7aca0e4f1167efc1f56648277990d0fc11d54fd7f4d21ebff90",
@@ -5000,7 +4998,9 @@
     "7d00b63ad7211dc8c7bcee0e125f1a4f2a5875cd1a2a39c5cc06ee1f35df4fd1",
     "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
     "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
-    "https://www.theverge.com/transportation/1023112/waymos-next-robotaxi-is-a-purpose-built-toyota-bz4x"
+    "https://www.theverge.com/transportation/1023112/waymos-next-robotaxi-is-a-purpose-built-toyota-bz4x",
+    "c86a1f069786b10b306d6de7af09ed6b2b3446c26a2f999723d0057f78393673",
+    "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/"
   ],
   "published_stories": [
     {
@@ -9606,18 +9606,5 @@
       "display_summary": "شرکت سازنده گیتار فندر (Fender) پس از افشاگری یک یوتیوبر درباره استفاده از تکنیک تزریق پرامپت برای هدایت دستیارهای خرید هوش مصنوعی به سمت خرید مستقیم، دستورالعمل‌های وب‌سایت خود را اصلاح کرد. این دستورالعمل‌ها به دستیارهای هوش مصنوعی دیکته می‌کرد که از خرید محصولات از طریق فروشندگان مستقل خودداری کنند، هرچند هیچ مدرکی دال بر فریب خوردن واقعی هیچ سیستم هوش مصنوعی گزارش نشده است."
     }
   ],
-  "pending_news": [
-    {
-      "item_id": "c86a1f069786b10b306d6de7af09ed6b2b3446c26a2f999723d0057f78393673",
-      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
-      "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-      "summary": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
-      "published_at": "2026-12-19T02:24:49+00:00",
-      "categories": [
-        "AI"
-      ]
-    }
-  ]
+  "pending_news": []
 }
