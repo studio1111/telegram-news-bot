@@ -1,12 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "5be0d25d54d65a5f03005be9b52a1b13309afdc504d13972ec279a41d06ee0b4",
-    "7047206cb309bb8cde458c993104bb1bd169c264bcb42fdb7204dd64b34a0f1b",
-    "https://www.engadget.com/2281587/how-to-create-raid-array-your-old-hard-drives/",
-    "https://www.engadget.com/2281650/how-to-boost-gpu-performance-without-buying-new/",
-    "https://www.engadget.com/2281663/android-phone-dont-buy-cheap-without-non-negotiable-features/",
-    "https://www.engadget.com/2282149/iphone-duo-vs-xiaomi-18-fold-foldable-comparison/",
     "https://www.engadget.com/2282781/8bitdo-ultimate-2-review/",
     "https://www.engadget.com/2283704/no-mans-sky-is-coming-to-iphone-and-ipad-as-the-app-store-celebrates-indie-games-week/",
     "https://www.engadget.com/2283979/smart-just-unveiled-a-new-ultra-compact-ev-at-the-paris-motor-show/",
@@ -5000,16 +4994,15 @@
     "27d91019deac65f9fd812a4b31b07b67ce32481fd25eb943615680af001f5b66",
     "6297d577849209429478532a85f7a187aaef3967def709723c89cb568869f3c2",
     "https://www.engadget.com/2347320/reasons-start-using-vpn/",
-    "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+    "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+    "3d14b45392b94062fb44be4871e3d2914b140cc23366581b4d6b052e2a57900b",
+    "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "5be0d25d54d65a5f03005be9b52a1b13309afdc504d13972ec279a41d06ee0b4",
+    "7047206cb309bb8cde458c993104bb1bd169c264bcb42fdb7204dd64b34a0f1b",
+    "b879a4c888f493da90fec3e5cec986911a2adf8ea1ecc45d06a9fa7c66cf0630",
+    "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
   ],
   "published_stories": [
-    {
-      "title": "Why does your phone say no service even with a SIM card?",
-      "summary": "Your SIM card controls your phone's connection to your carrier, and if it's not working, standard texts and calls won't go through.",
-      "url": "https://www.engadget.com/2319140/phone-says-no-service-with-sim-card/",
-      "display_title": "چرا گوشی هوشمند با وجود داشتن سیم‌کارت پیغام «بدون آنتن» نمایش می‌دهد؟",
-      "display_summary": "نمایش پیغام عدم دسترسی به شبکه یا نبود سیم‌کارت روی گوشی‌های هوشمند می‌تواند دلایل مختلفی از جمله جابه‌جایی سیم‌کارت، قطعی شبکه اپراتور یا مشکلات نرم‌افزاری داشته باشد. با بررسی تنظیمات شبکه و وضعیت سیم‌کارت می‌توان بسیاری از این مشکلات را به راحتی برطرف کرد."
-    },
     {
       "title": "iPad Air vs. iPad Pro: The features you're actually paying $450 extra for",
       "summary": "The iPad Air and iPad Pro are both great options if you plan to use a tablet for work or creativity, but you shouldn't pay for what you won't use.",
@@ -8502,20 +8495,16 @@
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "display_title": "رسوایی انویدیا؛ کنگره آمریکا قوانین سخت‌گیرانه‌تری برای صادرات تراشه‌ها تصویب کرد",
       "display_summary": "کنگره ایالات متحده در پی رسوایی امنیتی شرکت انویدیا (Nvidia) و مدیرعامل آن، سه لایحه نظارتی جدید برای کنترل صادرات تراشه‌های پیشرفته هوش مصنوعی به رئیس‌جمهور ارسال کرد. این لوایح با هدف جلوگیری از دسترسی کشورهای رقیب به فناوری‌های حساس و افزایش نظارت دولت تصویب شده‌اند."
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "display_title": "قابلیت جدید هوش مصنوعی متا؛ دستیارهای «میوز» اکنون می‌توانند با یکدیگر گفتگو کنند",
+      "display_summary": "شرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:78ca6b25b16fe07e4b0a2d51286680b8bd8c70ff740d3ac636d023829c52917f",
-      "url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
-      "message": "<b>📰 چرا نباید به هر کپچایی (CAPTCHA) اعتماد کنید؟ آشنایی با کلاه‌برداری‌های جدید امنیتی</b>\n\nکلاه‌برداران اینترنتی با سوءاستفاده از سیستم‌های تأیید هویت کپچا (CAPTCHA) و طراحی صفحات جعلی، کاربران را به اجرای کدهای مخرب ترغیب می‌کنند. شناخت نشانه‌های این کلاه‌برداری‌ها و روش‌های مقابله با آن‌ها برای حفظ امنیت دیجیتال ضروری است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سیستم‌های تشخیص انسان از ربات یا همان کپچا (CAPTCHA) سال‌هاست که برای محافظت از وب‌سایت‌ها در برابر حملات خودکار، ارسال هرزنامه و ثبت‌نام‌های جعلی استفاده می‌شوند. این ابزارهای امنیتی که در گذشته کاربران را وادار به حل پازل‌های متنی یا تصویری می‌کردند، امروزه به بخشی آشنا از وب‌گردی تبدیل شده‌اند. با این حال، کلاه‌برداران سایبری از این اعتماد عمومی سوءاستفاده کرده و با راه‌اندازی صفحات جعلی کپچا، کاربران را به دام می‌اندازند. این روش مخرب که در حوزه امنیت سایبری به نام «کلیک‌فیکس» (ClickFix) شناخته می‌شود، نوعی حمله مهندسی اجتماعی است. برخلاف بدافزارهایی که از آسیب‌پذیری‌های سیستم‌عامل سوءاستفاده می‌کنند، کلاه‌برداران در این روش با تقلید ظاهر سرویس‌های معروفی مانند ری‌کپچا (reCAPTCHA) شرکت گوگل (Google) یا تورستایل (Turnstile) شرکت کلادفلر (Cloudflare)، کاربران را فریب می‌دهند. هدف این است که کاربر دستورات ناشناخته‌ای را کپی کرده و روی رایانه خود اجرا کند یا فایل‌های مخربی را نصب نماید. تشخیص کپچاهای جعلی از نمونه‌های اصلی ممکن است دشوار باشد، زیرا مهاجران از طراحی‌های کاملاً مشابه استفاده می‌کنند. با این حال، کپچاهای واقعی هرگز از کاربر نمی‌خواهند از میانبرهای پیچیده صفحه کلید استفاده کند، کدهای ناشناخته را در سیستم اجرا نماید یا از طریق پیوست‌های ایمیل تأیید هویت انجام دهد. درخواست‌های تکراری و غیرمتداول از نشانه‌های اصلی یک کپچای جعلی است. اگر به صورت تصادفی با چنین صفحاتی مواجه شدید و هنوز دستوری را اجرا نکرده‌اید، بستن ساده صفحه مرورگر کافی است. اما اگر دستورات مخرب را اجرا کرده‌اید، باید رایانه خود را از اینترنت قطع کرده و با استفاده از ابزارهای امنیتی معتبری مانند مایکروسافت دیفندر آنتی‌ویروس (Microsoft Defender Antivirus) سیستم را اسکن کنید. تغییر رمز عبور حساب‌های کاربری مهم مانند جیمیل (Gmail) و حساب‌های بانکی با استفاده از یک دستگاه دیگر، و در نهایت نصب مجدد سیستم‌عامل در موارد آلودگی شدید، از گام‌های ضروری برای بازیابی امنیت سیستم است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/why-you-shouldnt-trust-every-captcha-you-see/l-intro-1797248994.jpg",
-      "status": "sent",
-      "title": "Why you shouldn't trust every CAPTCHA you see",
-      "summary": "It can be easy to fall into some CAPTCHA scams. Here's how to spot them.",
-      "display_title": "چرا نباید به هر کپچایی (CAPTCHA) اعتماد کنید؟ آشنایی با کلاه‌برداری‌های جدید امنیتی",
-      "display_summary": "کلاه‌برداران اینترنتی با سوءاستفاده از سیستم‌های تأیید هویت کپچا (CAPTCHA) و طراحی صفحات جعلی، کاربران را به اجرای کدهای مخرب ترغیب می‌کنند. شناخت نشانه‌های این کلاه‌برداری‌ها و روش‌های مقابله با آن‌ها برای حفظ امنیت دیجیتال ضروری است."
-    },
     {
       "key": "url:f7a0e2eee2b39cf8f707fb7a5736fb4bcf34bea6ca8c5f84244642e6b43aab93",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
@@ -9604,20 +9593,18 @@
       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
       "display_title": "رسوایی انویدیا؛ کنگره آمریکا قوانین سخت‌گیرانه‌تری برای صادرات تراشه‌ها تصویب کرد",
       "display_summary": "کنگره ایالات متحده در پی رسوایی امنیتی شرکت انویدیا (Nvidia) و مدیرعامل آن، سه لایحه نظارتی جدید برای کنترل صادرات تراشه‌های پیشرفته هوش مصنوعی به رئیس‌جمهور ارسال کرد. این لوایح با هدف جلوگیری از دسترسی کشورهای رقیب به فناوری‌های حساس و افزایش نظارت دولت تصویب شده‌اند."
+    },
+    {
+      "key": "url:cc1108cc3182595c338533458e30ce70766186958a2399ccd42eec0c7b3a87aa",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "title": "Meta Muses can now talk to each other",
+      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+      "display_title": "قابلیت جدید هوش مصنوعی متا؛ دستیارهای «میوز» اکنون می‌توانند با یکدیگر گفتگو کنند",
+      "display_summary": "شرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند.",
+      "message": "<b>📰 قابلیت جدید هوش مصنوعی متا؛ دستیارهای «میوز» اکنون می‌توانند با یکدیگر گفتگو کنند</b>\n\nشرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت متا (Meta) در راستای گسترش قابلیت‌های هوش مصنوعی خود، ویژگی جدیدی را معرفی کرده است که به دستیارهای هوش مصنوعی موسوم به «میوز» (Muse) اجازه می‌دهد تا با یکدیگر ارتباط برقرار کرده و روی اهداف مشترک همکاری کنند. سیستم جدیدی که تحت عنوان «شبکه میوز» (Muse Network) شناخته می‌شود، به دستیار شخصی هر کاربر امکان می‌دهد تا به دستیارهای متعلق به اعضای خانواده، دوستان و همکاران متصل شود. این ارتباط به ربات‌ها اجازه می‌دهد در پس‌زمینه هماهنگی‌های لازم را انجام داده و اطلاعات را مبادله کنند تا طرفین در برنامه‌ریزی‌های روزمره و فعالیت‌های مشترک کاملاً همگام باشند. به گفته شرکت متا، نمونه‌های کاربردی این فناوری شامل مواردی چون هماهنگی والدین برای رساندن کودکان به مدرسه، تنظیم برنامه‌های سفر با توجه به زمان پروازها، یا برنامه‌ریزی برای جشن‌های تولد و تعطیلات میان دوستان با در نظر گرفتن سلایق تمامی شرکت‌کنندگان است. این قابلیت به کاربران کمک می‌کند تا زمان کمتری را صرف هماهنگی‌های خسته‌کننده کنند و زمان بیشتری را به انجام کارهای مشترک اختصاص دهند. متا تأکید کرده است که هر کاربر به طور مستقل مدیریت دستیار «میوز» (Muse)، تنظیمات و اطلاعات زمینه خود را بر عهده دارد و ارتباط میان دستیارهای مختلف در این شبکه از طریق کانال‌های رمزنگاری‌شده و امن انجام می‌شود. کاربران کنترل کامل دارند که چه کسانی را متصل کنند و دستیارشان چه اطلاعاتی را به اشتراک بگذارد. همچنین فضاهای تعاملی و اپلیکیشن‌مانند موسوم به «اسپیس» (Spaces) در درون «میوز» (Muse) نیز ارتقا یافته‌اند و اکنون می‌توانند به صورت اشتراکی برای مواردی چون خرید و برنامه‌ریزی رویدادها مورد استفاده قرار گیرند. «شبکه میوز» (Muse Network) و فضاهای اشتراکی قرار است در تمامی پلتفرم‌هایی که «میوز» (Muse) در آن‌ها حضور دارد، دردسترس قرار گیرد. کاربران می‌توانند با مراجعه به تب شبکه در منوی جانبی اپلیکیشن «میوز» (Muse) یا با درخواست مستقیم از دستیار خود، برای دیگران دعوت‌نامه ارسال کنند. پس از اتصال دستیارها، امکان نظارت و پیگیری کامل روند گفتگوها به صورت زنده برای کاربران فراهم است تا بر نحوه تعامل ربات‌ها نظارت داشته باشند. متا همچنین اعلام کرده است که این قابلیت مستقیماً به پیام‌رسان واتس‌اپ (WhatsApp) نیز اضافه خواهد شد تا گامی رو به جلو در زمینه هماهنگی‌های گروهی باشد.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all",
+      "status": "sent"
     }
   ],
-  "pending_news": [
-    {
-      "item_id": "b879a4c888f493da90fec3e5cec986911a2adf8ea1ecc45d06a9fa7c66cf0630",
-      "title": "House votes in favor of bill banning prediction market bets on deaths and wars",
-      "url": "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
-      "summary": "The US Congress has approved the Death Bets Act, which prohibits prediction market wagers on wars, terrorism and deaths.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/house-votes-in-favor-of-bill-banning-prediction-market-bets-on-deaths-and-wars/l-intro-1797915198.jpg",
-      "published_at": "2026-12-22T05:00:39+00:00",
-      "categories": [
-        "News"
-      ]
-    }
-  ]
+  "pending_news": []
 }
