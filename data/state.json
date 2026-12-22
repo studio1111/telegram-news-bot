@@ -1,26 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2282781/8bitdo-ultimate-2-review/",
-    "https://www.engadget.com/2283704/no-mans-sky-is-coming-to-iphone-and-ipad-as-the-app-store-celebrates-indie-games-week/",
-    "https://www.engadget.com/2283979/smart-just-unveiled-a-new-ultra-compact-ev-at-the-paris-motor-show/",
-    "https://www.engadget.com/2284004/citroen-has-brought-back-the-iconic-2-cv-as-an-electric-concept-car/",
-    "https://www.engadget.com/2284434/norway-fined-a-microsoft-subsidiary-96-million-for-allegedly-misusing-grindr-user-data/",
-    "https://www.engadget.com/2284478/meta-says-its-caught-up-to-the-frontier-with-its-latest-wonder-ai-models/",
-    "https://www.engadget.com/2284680/epic-reportedly-delays-its-disney-video-game-so-it-can-be-made-using-more-ai/",
-    "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-    "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-    "2405dc1a730de42f645745120e3220ae3189adb17376291dec7c007a88aa816a",
-    "7357d6a9112d41c7c5f9ea469da8e39a23eceb72ed1d75a6a229e1808b0cafba",
-    "736bedec0989ab5b2a39bf1940da95849b229682ec3588ffa4156991c171b006",
-    "7cd39cddf46314e32d615a308f35f1df8d364dfa3ab4e399f099044cf4b8654d",
-    "7dc9adee04106c6944b00df60636eb526796f516fccfa588eb88d0102c996ff2",
-    "7ecffe143cefa5e005a3effd63db3e2000d43d03fac6657a4c407c5370d138ab",
-    "8b6ef59e19100db1fa2a5ea8b5da351617fe854885bf9c9b58af188bd2ca83f4",
-    "8f8876d834b2946855126bf548ae9c5fe147ec60f89b04efbcd47582c2843f9d",
-    "93757214cd0b9afadeafe80d0482863b108239deaba459ded8db40bb2e98cd05",
-    "9e52e43324b4472f2539ad4f121c694fe240dcecd8ce9c80074a0766ec7ad970",
-    "9ede7bc5d0a4317f4754362c6cb9819ef7950c0fa9e8cd17b8be50d9995a4b80",
     "a0667fe529e5ab541ed863a076a1b1216958a2f2f10b8ba99de9c3aaf498ee6c",
     "a2627e5d3aa74c9544ffa39009cbdd8a65be0762ca7547507048587947c909fb",
     "a4bc1080709812f1c3e6625d5330b2f1304ddd219fde74f9f34f620dc5c516ad",
@@ -5000,16 +4980,29 @@
     "5be0d25d54d65a5f03005be9b52a1b13309afdc504d13972ec279a41d06ee0b4",
     "7047206cb309bb8cde458c993104bb1bd169c264bcb42fdb7204dd64b34a0f1b",
     "b879a4c888f493da90fec3e5cec986911a2adf8ea1ecc45d06a9fa7c66cf0630",
-    "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/"
+    "https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/",
+    "6351cd611d3663ab0f38b199ad2d23e0758e88fdfd75f0c720d093e8bdb25a0d",
+    "a8567ac3c0e46faac8ed4603485c96437be1b190f2217fb127933726c6fc9d3a",
+    "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+    "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "6a9cac43a73fbdeb3b8d844eddb0a72020a353d121dc0068f9f8001206dda273",
+    "https://www.engadget.com/2282781/8bitdo-ultimate-2-review/",
+    "https://www.engadget.com/2283704/no-mans-sky-is-coming-to-iphone-and-ipad-as-the-app-store-celebrates-indie-games-week/",
+    "https://www.engadget.com/2283979/smart-just-unveiled-a-new-ultra-compact-ev-at-the-paris-motor-show/",
+    "https://www.engadget.com/2284004/citroen-has-brought-back-the-iconic-2-cv-as-an-electric-concept-car/",
+    "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
+    "0160fe97f55b9366ce3dcd31c78717802617a5ed49aa4121f8e98e6b6d0f8b4b",
+    "2405dc1a730de42f645745120e3220ae3189adb17376291dec7c007a88aa816a",
+    "e748a305eec696555373339cced624de617f6dd64dd0db8e82d98ae83ce49173",
+    "https://www.engadget.com/2284434/norway-fined-a-microsoft-subsidiary-96-million-for-allegedly-misusing-grindr-user-data/",
+    "https://www.engadget.com/2284478/meta-says-its-caught-up-to-the-frontier-with-its-latest-wonder-ai-models/",
+    "https://www.engadget.com/2284680/epic-reportedly-delays-its-disney-video-game-so-it-can-be-made-using-more-ai/",
+    "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
+    "https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/",
+    "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+    "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale"
   ],
   "published_stories": [
-    {
-      "title": "iPad Air vs. iPad Pro: The features you're actually paying $450 extra for",
-      "summary": "The iPad Air and iPad Pro are both great options if you plan to use a tablet for work or creativity, but you shouldn't pay for what you won't use.",
-      "url": "https://www.engadget.com/2319122/ipad-air-vs-pro-features-compared-price-difference/",
-      "display_title": "مقایسه آیپد ایر و آیپد پرو: تفاوت‌هایی که ارزش ۴۵۰ دلار هزینه بیشتر را دارند",
-      "display_summary": "انتخاب میان آیپد ایر (iPad Air) و آیپد پرو (iPad Pro) به نوع استفاده شما از تبلت بستگی دارد. مدل پرو با بهره‌مندی از نمایشگر اولد پیشرفته، تراشه قدرتمندتر و امکانات حرفه‌ای، ۴۵۰ دلار گران‌تر از نسخه پایه ایر است."
-    },
     {
       "title": "This built-in windows tool can tell if your DirectX has a problem",
       "summary": "DxDiag is a handy and free resource for troubleshooting DirectX.",
@@ -8502,20 +8495,16 @@
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
       "display_title": "قابلیت جدید هوش مصنوعی متا؛ دستیارهای «میوز» اکنون می‌توانند با یکدیگر گفتگو کنند",
       "display_summary": "شرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند."
+    },
+    {
+      "title": "These 4 major tech brands are all owned by the same Danish company",
+      "summary": "rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.",
+      "url": "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
+      "display_title": "چهار برند بزرگ فناوری که همگی متعلق به یک شرکت دانمارکی هستند",
+      "display_summary": "بسیاری از برندهای نام‌آ آشنا در حوزه تجهیزات صوتی، اداری و بازی، زیرمجموعه یک شرکت مادر دانمارکی به نام «جی‌ان گروپ (GN Group)» هستند. این هلدینگ باسابقه، مالکیت برندهایی همچون «جبرا (Jabra)»، «استیل‌سریز (SteelSeries)»، «کنترل‌فریک (KontrolFreek)» و «بلوپروت (BlueParrott)» را در اختیار دارد."
     }
   ],
   "outbox": [
-    {
-      "key": "url:f7a0e2eee2b39cf8f707fb7a5736fb4bcf34bea6ca8c5f84244642e6b43aab93",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "message": "<b>📰 شکاف میان احتیاط آنتروپیک و خوش‌بینی وال‌استریت؛ آیا سرعت توسعه هوش مصنوعی مهار می‌شود؟</b>\n\nشرکت‌های مالی بزرگ وال‌استریت پیش‌بینی می‌کنند که درآمد سالانه شرکت آنتروپیک تا سال ۲۰۳۱ از یک تریلیون دلار فراتر رود، در حالی که این شرکت سازنده هوش مصنوعی به همراه پژوهشگران ایمنی نسبت به خطرات سرعت سرسام‌آور توسعه فناوری هشدار می‌دهند. این تناقض در حالی است که فشارهای قانونی و حقوقی جدیدی برای کنترل روند پیشرفت مدل‌های پیشرفته هوش مصنوعی شکل گرفته است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در حالی که شرکت هوش مصنوعی آنتروپیک (Anthropic) خواستار کند شدن روند توسعه هوش مصنوعی و رعایت اصول ایمنی است، تحلیلگران مالی در وال‌استریت (Wall Street) روی شتاب‌گرفتن این صنعت و رسیدن درآمد آنتروپیک به بیش از یک تریلیون دلار تا سال ۲۰۳۱ شرط بسته‌بندی کرده‌اند. گزارش‌های اخیر مؤسسات مالی بزرگ مانند جی‌پی مورگان (JPMorgan) و ولز فارگو (Wells Fargo) نشان می‌دهد که رشد این شرکت به حفظ پیشتازی آن در حوزه هوش مصنوعی پیشران وابسته است؛ امری که نیازمند سرمایه‌گذاری‌های صدها میلیارد دلاری در بخش زیرساخت و پردازش است. این استراتژی مالی در تضاد آشکار با هشدارها و وعده‌های خود آنتروپیک درباره لزوم تنظیم سرعت توسعه مدل‌های پیشرفته قرار دارد. داریو آمودی (Dario Amodei)، مدیرعامل آنتروپیک (Anthropic)، بارها خواستار وضع مقررات برای مدیریت سرعت پیشرفت هوش مصنوعی شده و حتی اقداماتی داوطلبانه مانند به تعویق انداختن پیش‌آموزش مدل بعدی خود را اجرا کرده است. با این حال، وال‌استریت بر روی یک «چرخه حیات پژوهشی» حساب باز کرده است که در آن مدل کلود (Claude) به توسعه نسخه‌های بعدی خودش کمک می‌کند و سرعت پیشرفت را دوچندان می‌سازد. در همین حال، فشارها از سوی نهادهای قانونی و پژوهشگران ایمنی به شدت در حال افزایش است. لایحه جدید اس‌بی ۲۷ (SB 27) در ایالت کالیفرنیا به دنبال محدود کردن منابع پردازشی اختصاص‌یافته به توسعه هوش مصنوعی و الزام شرکت‌ها به تخصیص بخشی از توان پردازشی به مسائل ایمنی است. علاوه بر این، گروهی از دادستان‌های کل ایالتی در ایالات متحده علیه آنتروپیک و رقبا شکایت کرده‌اند تا از انتشار سیستم‌های جدید پیش از ارزیابی مستقل ایمنی جلوگیری کنند. این تحولات حقوقی و چالش‌های ایمنی نشان می‌دهد که آینده سرعت توسعه فناوری ممکن است با موانع جدی روبه‌رو شود که محاسبات مالی وال‌استریت را تحت تأثیر قرار خواهد داد.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200%2C801",
-      "status": "sent",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "display_title": "شکاف میان احتیاط آنتروپیک و خوش‌بینی وال‌استریت؛ آیا سرعت توسعه هوش مصنوعی مهار می‌شود؟",
-      "display_summary": "شرکت‌های مالی بزرگ وال‌استریت پیش‌بینی می‌کنند که درآمد سالانه شرکت آنتروپیک تا سال ۲۰۳۱ از یک تریلیون دلار فراتر رود، در حالی که این شرکت سازنده هوش مصنوعی به همراه پژوهشگران ایمنی نسبت به خطرات سرعت سرسام‌آور توسعه فناوری هشدار می‌دهند. این تناقض در حالی است که فشارهای قانونی و حقوقی جدیدی برای کنترل روند پیشرفت مدل‌های پیشرفته هوش مصنوعی شکل گرفته است."
-    },
     {
       "key": "url:c3d08cc792b8d056794a1c7f18c079a7b4d173b822b0ade15c06995366d7bea7",
       "url": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
@@ -9597,14 +9586,291 @@
     {
       "key": "url:cc1108cc3182595c338533458e30ce70766186958a2399ccd42eec0c7b3a87aa",
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "message": "<b>📰 قابلیت جدید هوش مصنوعی متا؛ دستیارهای «میوز» اکنون می‌توانند با یکدیگر گفتگو کنند</b>\n\nشرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت متا (Meta) در راستای گسترش قابلیت‌های هوش مصنوعی خود، ویژگی جدیدی را معرفی کرده است که به دستیارهای هوش مصنوعی موسوم به «میوز» (Muse) اجازه می‌دهد تا با یکدیگر ارتباط برقرار کرده و روی اهداف مشترک همکاری کنند. سیستم جدیدی که تحت عنوان «شبکه میوز» (Muse Network) شناخته می‌شود، به دستیار شخصی هر کاربر امکان می‌دهد تا به دستیارهای متعلق به اعضای خانواده، دوستان و همکاران متصل شود. این ارتباط به ربات‌ها اجازه می‌دهد در پس‌زمینه هماهنگی‌های لازم را انجام داده و اطلاعات را مبادله کنند تا طرفین در برنامه‌ریزی‌های روزمره و فعالیت‌های مشترک کاملاً همگام باشند. به گفته شرکت متا، نمونه‌های کاربردی این فناوری شامل مواردی چون هماهنگی والدین برای رساندن کودکان به مدرسه، تنظیم برنامه‌های سفر با توجه به زمان پروازها، یا برنامه‌ریزی برای جشن‌های تولد و تعطیلات میان دوستان با در نظر گرفتن سلایق تمامی شرکت‌کنندگان است. این قابلیت به کاربران کمک می‌کند تا زمان کمتری را صرف هماهنگی‌های خسته‌کننده کنند و زمان بیشتری را به انجام کارهای مشترک اختصاص دهند. متا تأکید کرده است که هر کاربر به طور مستقل مدیریت دستیار «میوز» (Muse)، تنظیمات و اطلاعات زمینه خود را بر عهده دارد و ارتباط میان دستیارهای مختلف در این شبکه از طریق کانال‌های رمزنگاری‌شده و امن انجام می‌شود. کاربران کنترل کامل دارند که چه کسانی را متصل کنند و دستیارشان چه اطلاعاتی را به اشتراک بگذارد. همچنین فضاهای تعاملی و اپلیکیشن‌مانند موسوم به «اسپیس» (Spaces) در درون «میوز» (Muse) نیز ارتقا یافته‌اند و اکنون می‌توانند به صورت اشتراکی برای مواردی چون خرید و برنامه‌ریزی رویدادها مورد استفاده قرار گیرند. «شبکه میوز» (Muse Network) و فضاهای اشتراکی قرار است در تمامی پلتفرم‌هایی که «میوز» (Muse) در آن‌ها حضور دارد، دردسترس قرار گیرد. کاربران می‌توانند با مراجعه به تب شبکه در منوی جانبی اپلیکیشن «میوز» (Muse) یا با درخواست مستقیم از دستیار خود، برای دیگران دعوت‌نامه ارسال کنند. پس از اتصال دستیارها، امکان نظارت و پیگیری کامل روند گفتگوها به صورت زنده برای کاربران فراهم است تا بر نحوه تعامل ربات‌ها نظارت داشته باشند. متا همچنین اعلام کرده است که این قابلیت مستقیماً به پیام‌رسان واتس‌اپ (WhatsApp) نیز اضافه خواهد شد تا گامی رو به جلو در زمینه هماهنگی‌های گروهی باشد.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all",
+      "status": "sent",
       "title": "Meta Muses can now talk to each other",
       "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
       "display_title": "قابلیت جدید هوش مصنوعی متا؛ دستیارهای «میوز» اکنون می‌توانند با یکدیگر گفتگو کنند",
-      "display_summary": "شرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند.",
-      "message": "<b>📰 قابلیت جدید هوش مصنوعی متا؛ دستیارهای «میوز» اکنون می‌توانند با یکدیگر گفتگو کنند</b>\n\nشرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت متا (Meta) در راستای گسترش قابلیت‌های هوش مصنوعی خود، ویژگی جدیدی را معرفی کرده است که به دستیارهای هوش مصنوعی موسوم به «میوز» (Muse) اجازه می‌دهد تا با یکدیگر ارتباط برقرار کرده و روی اهداف مشترک همکاری کنند. سیستم جدیدی که تحت عنوان «شبکه میوز» (Muse Network) شناخته می‌شود، به دستیار شخصی هر کاربر امکان می‌دهد تا به دستیارهای متعلق به اعضای خانواده، دوستان و همکاران متصل شود. این ارتباط به ربات‌ها اجازه می‌دهد در پس‌زمینه هماهنگی‌های لازم را انجام داده و اطلاعات را مبادله کنند تا طرفین در برنامه‌ریزی‌های روزمره و فعالیت‌های مشترک کاملاً همگام باشند. به گفته شرکت متا، نمونه‌های کاربردی این فناوری شامل مواردی چون هماهنگی والدین برای رساندن کودکان به مدرسه، تنظیم برنامه‌های سفر با توجه به زمان پروازها، یا برنامه‌ریزی برای جشن‌های تولد و تعطیلات میان دوستان با در نظر گرفتن سلایق تمامی شرکت‌کنندگان است. این قابلیت به کاربران کمک می‌کند تا زمان کمتری را صرف هماهنگی‌های خسته‌کننده کنند و زمان بیشتری را به انجام کارهای مشترک اختصاص دهند. متا تأکید کرده است که هر کاربر به طور مستقل مدیریت دستیار «میوز» (Muse)، تنظیمات و اطلاعات زمینه خود را بر عهده دارد و ارتباط میان دستیارهای مختلف در این شبکه از طریق کانال‌های رمزنگاری‌شده و امن انجام می‌شود. کاربران کنترل کامل دارند که چه کسانی را متصل کنند و دستیارشان چه اطلاعاتی را به اشتراک بگذارد. همچنین فضاهای تعاملی و اپلیکیشن‌مانند موسوم به «اسپیس» (Spaces) در درون «میوز» (Muse) نیز ارتقا یافته‌اند و اکنون می‌توانند به صورت اشتراکی برای مواردی چون خرید و برنامه‌ریزی رویدادها مورد استفاده قرار گیرند. «شبکه میوز» (Muse Network) و فضاهای اشتراکی قرار است در تمامی پلتفرم‌هایی که «میوز» (Muse) در آن‌ها حضور دارد، دردسترس قرار گیرد. کاربران می‌توانند با مراجعه به تب شبکه در منوی جانبی اپلیکیشن «میوز» (Muse) یا با درخواست مستقیم از دستیار خود، برای دیگران دعوت‌نامه ارسال کنند. پس از اتصال دستیارها، امکان نظارت و پیگیری کامل روند گفتگوها به صورت زنده برای کاربران فراهم است تا بر نحوه تعامل ربات‌ها نظارت داشته باشند. متا همچنین اعلام کرده است که این قابلیت مستقیماً به پیام‌رسان واتس‌اپ (WhatsApp) نیز اضافه خواهد شد تا گامی رو به جلو در زمینه هماهنگی‌های گروهی باشد.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all",
+      "display_summary": "شرکت متا قابلیت جدیدی به نام «شبکه میوز» را معرفی کرده است که به دستیارهای هوش مصنوعی شخصی کاربران اجازه می‌دهد تا با یکدیگر ارتباط برقرار کنند. این سیستم به ربات‌ها امکان می‌دهد در پس‌زمینه برای برنامه‌ریزی فعالیت‌ها و هماهنگی کارها با هم تبادل اطلاعات داشته باشند."
+    },
+    {
+      "key": "url:6a9cac43a73fbdeb3b8d844eddb0a72020a353d121dc0068f9f8001206dda273",
+      "url": "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
+      "title": "These 4 major tech brands are all owned by the same Danish company",
+      "summary": "rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.",
+      "display_title": "چهار برند بزرگ فناوری که همگی متعلق به یک شرکت دانمارکی هستند",
+      "display_summary": "بسیاری از برندهای نام‌آ آشنا در حوزه تجهیزات صوتی، اداری و بازی، زیرمجموعه یک شرکت مادر دانمارکی به نام «جی‌ان گروپ (GN Group)» هستند. این هلدینگ باسابقه، مالکیت برندهایی همچون «جبرا (Jabra)»، «استیل‌سریز (SteelSeries)»، «کنترل‌فریک (KontrolFreek)» و «بلوپروت (BlueParrott)» را در اختیار دارد.",
+      "message": "<b>📰 چهار برند بزرگ فناوری که همگی متعلق به یک شرکت دانمارکی هستند</b>\n\nبسیاری از برندهای نام‌آ آشنا در حوزه تجهیزات صوتی، اداری و بازی، زیرمجموعه یک شرکت مادر دانمارکی به نام «جی‌ان گروپ (GN Group)» هستند. این هلدینگ باسابقه، مالکیت برندهایی همچون «جبرا (Jabra)»، «استیل‌سریز (SteelSeries)»، «کنترل‌فریک (KontrolFreek)» و «بلوپروت (BlueParrott)» را در اختیار دارد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در صنعت فناوری، شرکت‌های مادر بزرگ و هلدینگ‌ها نقش مهمی در مدیریت و مالکیت برندهای مختلف ایفا می‌کنند. برای نمونه، گوگل (Google) مالک پلتفرم‌هایی مانند یوتیوب (YouTube) و فیت‌بیت (Fitbit) است. با این حال، در بخش تجهیزات صوتی، اداری و بازی، شرکت دانمارکی «جی‌ان استور نورد (GN Store Nord AS)» که با نام «جی‌ان گروپ (GN Group)» شناخته می‌شود، مالکیت چندین برند سرشناس را بر عهده دارد که شاید بسیاری از کاربران عادی نام شرکت مادر آن‌ها را نشنیده باشند. شرکت «جی‌ان گروپ (GN Group)» که بیش از ۱۵۵ سال پیش تأسیس شده است، در زمینه تولید تجهیزات کمک‌شنوایی، هدست‌ها، ابزارهای ویدیوکنفرانس و لوازم جانبی بازی فعالیت می‌کند. محصولات این شرکت طیف گسترده‌ای از کاربران، از تیم‌های اداری و رانندگان حرفه‌ای گرفته تا نیروهای امنیتی و گیمرها را پوشش می‌دهد. در ادامه به معرفی چهار برند برجسته تحت مالکیت این شرکت دانمارکی پرداخته می‌شود. برند «جبرا (Jabra)» برند «جبرا (Jabra)» که تحت مدیریت بخش «جی‌ان آلتو (GN Audio)» فعالیت می‌کند، به تولید هدست‌ها و اسپیکرفون‌های حرفه‌ای شهرت دارد. اگرچه جبرا در گذشته هدست‌های بی‌سیم مصرفی برای کاربران عادی تولید می‌کرد، اما در سال ۲۰۲۴ از بازار هدست‌های مصرفی خارج شد تا تمام تمرکز خود را بر بازار حرفه‌ای و کسب‌وکارها معطوف کند. امروزه محصولات این برند برای استفاده در منزل و اداره هدف‌گذاری شده‌اند و بیش از ۸۰ درصد از شرکت‌های حاضر در فهرست فرچونی ۵۰۰ (Fortune 500) از محصولات آن استفاده می‌کنند. تمرکز اصلی «جبرا (Jabra)» روی قابلیت‌های پیشرفته صوتی مانند حذف نویز و ابزارهای هوش مصنوعی است. برند «استیل‌سریز (SteelSeries)» شرکت «استیل‌سریز (SteelSeries)» که در سال ۲۰۰۱ تأسیس شد، تجهیزات بازی حرفه‌ای را برای مسابقات ورزش‌های الکترونیکی (Esports) و گیمرها تولید می‌کند. این شرکت در سال ۲۰۲۱ به مالکیت «جی‌ان گروپ (GN Group)» درآمد و به این ترتیب، هلدینگ دانمارکی وارد بازار تجهیزات گیمینگ شد. محصولات این برند شامل هدست‌ها، ماوس‌ها، کیبوردها و کنترلرها است و بر دوام و طراحی مدرن و مینیمال تمرکز دارد. برند «کنترل‌فریک (KontrolFreek)» برند «کنترل‌فریک (KontrolFreek)» به خاطر تولید لوازم جانبی ارگونومیک کنترلرها شناخته می‌شود و محصولاتی مانند روکش‌های بند انگشتی برای افزایش دقت و عملکرد در بازی‌ها تولید می‌کند. این برند در اواخر سال ۲۰۲۰ توسط «استیل‌سریز (SteelSeries)» خریداری شد و به تبع آن، زیرمجموعه «جی‌ان گروپ (GN Group)» محسوب می‌شود. محصولات این شرکت با کنسول‌های مختلف مانند پلی‌استیشن ۵ (PlayStation 5) و ایکس‌باکس سری اکس‌اس (Xbox Series X|S) سازگار است. برند «بلوپروت (BlueParrott)» برند «بلوپروت (BlueParrott)» مجموعه گسترده‌ای از هدست‌های حرفه‌ای را طراحی و تولید می‌کند که به‌طور ویژه برای رانندگان خودروهای سنگین و مشاغل سیار بهینه‌سازی شده‌اند. این هدست‌ها توانایی مسدود کردن درصد بالایی از سر و صدا را دارند و با بهره‌گیری از هوش مصنوعی و یادگیری ماشین، صدای راننده را از نویز کابین تفکیک می‌کنند. شرکت «جی‌ان گروپ (GN Group)» در سال ۲۰۱۶ شرکت «وی‌اکس‌آی کورپ (VXi Corp)» را که سازنده این هدست‌ها بود، خریداری کرد. نتیجه‌گیری مجموعه «جی‌ان گروپ (GN Group)» نمونه‌ای بارز از شرکت‌های هلدینگ بزرگ در صنعت فناوری است که با تصاحب برندهای تخصصی مانند «جبرا (Jabra)»، «استیل‌سریز (SteelSeries)»، «کنترل‌فریک (KontrolFreek)» و «بلوپروت (BlueParrott)» توانسته است بازارهای گوناگون از تجهیزات اداری و پزشکی تا لوازم گیمینگ و رانندگی حرفه‌ای را تحت پوشش خود درآورد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/these-4-major-tech-brands-are-all-owned-by-the-same-danish-company/l-intro-1797426609.jpg",
       "status": "sent"
     }
   ],
-  "pending_news": []
+  "pending_news": [
+    {
+      "item_id": "cf1470a4ab2f5990cce32e2d5777214a40becee0d477e25868844223e5862652",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T15:19:40+00:00",
+      "categories": [
+        "Gaming",
+        "News",
+        "Policy"
+      ]
+    },
+    {
+      "item_id": "c75627c07cd9e80440248c3f4707ef7aea5ceebb8143b7591e853563c4823954",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "categories": [
+        "AI",
+        "encryption",
+        "NSA",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "item_id": "6979a8c07e729085f456421a5491c546a71879d6b7778e15e249ed6ae72097a2",
+      "title": "How your iPhone can help you save money on app subscriptions",
+      "url": "https://www.engadget.com/2347116/how-iphone-helps-cut-app-subscription-costs/",
+      "summary": "Subscriptions are easy to forget, especially when you have a bunch, but the good news is that your iPhone has an easy way to manage them all.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-your-iphone-can-help-you-save-money-on-app-subscriptions/l-intro-1797269998.jpg",
+      "published_at": "2026-12-22T14:45:00+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "78e655fe0760398b02437fadaf88f8e5d8ecc01841d8c70e530ec44b4c5565a9",
+      "title": "Cheap stuff that doesn’t suck, take 4",
+      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
+      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies. Enough time [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T14:44:11+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Tech",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "27f8d58adcb822d3213402dcfae6131a620a212907f8ce8ae231e0c5d76ad966",
+      "title": "The Legend of Zelda movie trailer is a greatest hits of the series' key moments",
+      "url": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+      "summary": "The live-action Legend of Zelda adaptation is coming to theaters on April 30.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/the-legend-of-zelda-movie-trailer-cherrypicks-important-elements-from-games/l-intro-1797949634.jpg",
+      "published_at": "2026-12-22T14:28:16+00:00",
+      "categories": [
+        "TV & Movies",
+        "Nintendo"
+      ]
+    },
+    {
+      "item_id": "c5584b69df9b08a310f5361a4c9b338d761f63f1fd46cf91933f6f185a540b5b",
+      "title": "Why it's tough to compare mini PC specs to standard PCs",
+      "url": "https://www.engadget.com/2347275/why-tough-compare-mini-pc-specs-to-standard-pc/",
+      "summary": "If you're thinking of buying a mini PC instead of a full-size tower desktop, you need to consider some key differences in performance specs.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/why-its-tough-to-compare-mini-pc-specs-to-standard-pcs/l-intro-1797361651.jpg",
+      "published_at": "2026-12-22T14:15:00+00:00",
+      "categories": [
+        "Computing"
+      ]
+    },
+    {
+      "item_id": "9ecaeb056efc1cd93b7cd2008fea8623c18b81c771164d3363f127f472786ecb",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda elements like the Triforce, Gorons, and the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T14:09:36+00:00",
+      "categories": [
+        "Entertainment",
+        "Film",
+        "Gaming",
+        "News",
+        "Nintendo"
+      ]
+    },
+    {
+      "item_id": "44aa1b2e9de5657dc730d52b6703032649ce0155eb70fd11e85ef32c41744b35",
+      "title": "How to protect your devices before a power outage",
+      "url": "https://www.engadget.com/2347188/protect-your-devices-before-power-outage/",
+      "summary": "Power surges and outages can cause costly damage to your electronics, but these simple precautions can protect your gadgets from serious harm.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-protect-your-devices-before-a-power-outage/l-intro-1797363209.jpg",
+      "published_at": "2026-12-22T13:45:00+00:00",
+      "categories": [
+        "Mobile"
+      ]
+    },
+    {
+      "item_id": "be0c1689826e1e29acc76646d3b31847ef8abeedf15f2fa146f1d75697138361",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-22T13:33:18+00:00",
+      "categories": [
+        "AI",
+        "Apps",
+        "Government & Policy",
+        "Social",
+        "antitrust ai",
+        "Meta",
+        "muse",
+        "WhatsApp"
+      ]
+    },
+    {
+      "item_id": "c91e0e81c1fb6613edda14e33263658bcabfe99a7b17f8deee83b15b55e1d9b2",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T13:27:18+00:00",
+      "categories": [
+        "AI",
+        "Google",
+        "News",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "bce479d050d0fdc8698afa82cb685923a64f7a3f902ccda2226d5077e29007ba",
+      "title": "What is the meaning of TFW on your iPhone's status bar?",
+      "url": "https://www.engadget.com/2347151/iphone-status-bar-tfw-explained/",
+      "summary": "Wondering what that 'TFW' icon means in your phone's status bar? It has something to do with your network carrier, and it's nothing to worry about.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/what-is-the-meaning-of-tfw-on-your-iphones-status-bar/l-intro-1797359454.jpg",
+      "published_at": "2026-12-22T13:15:00+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "e31ef5f18604ef5d777c8bd6321e778b21095feb4a7cde90ed0d2b14f8193e6e",
+      "title": "Xbox is down, stopping users from signing in and playing games",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. \"We're aware some players may be having trouble with [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T13:07:33+00:00",
+      "categories": [
+        "Gaming",
+        "News",
+        "Xbox"
+      ]
+    },
+    {
+      "item_id": "e7f75af65a64da8c0dd698ed7ae2da64e1033a67a70f453257534b9eb4d85b40",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T13:00:00+00:00",
+      "categories": [
+        "Apps",
+        "Tech",
+        "Web"
+      ]
+    },
+    {
+      "item_id": "a75c84d4c17e2e1719792a8463b9c2935b0a4e7982725fe5496d5702d620228a",
+      "title": "Chinese companies showed us that smartphones don't have to fold to be interesting",
+      "url": "https://www.engadget.com/2352870/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/",
+      "summary": "Who cares about a phone that folds when one has a robot arm?",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/chinese-companies-showed-us-that-smartphones-dont-have-to-fold-to-be-interesting/l-intro-1797950114.jpg",
+      "published_at": "2026-12-22T13:00:00+00:00",
+      "categories": [
+        "News",
+        "Mobile"
+      ]
+    },
+    {
+      "item_id": "997e1d9217764e0b3fc0fe47bdb06166a5f9a87d98126720b9a36d30a702b960",
+      "title": "Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night",
+      "url": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/",
+      "summary": "Just don't toss out your regular buds, because these things aren't great for playing normal tunes.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg",
+      "published_at": "2026-12-22T13:00:00+00:00",
+      "categories": [
+        "Headphones"
+      ]
+    },
+    {
+      "item_id": "3a9b5a2cbe9c3c22b9f7e962ec22cfb097ee2b75c01fb0226c90c79563e59d59",
+      "title": "The danger in Surprise",
+      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T12:30:00+00:00",
+      "categories": [
+        "Policy",
+        "Politics",
+        "Report"
+      ]
+    },
+    {
+      "item_id": "ae43174d409b70c39b0b8cd3e456262b661c80aeaf4121adbdda74f7b6a8cc8e",
+      "title": "An Xbox outage is stopping users from playing 'most games'",
+      "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/",
+      "summary": "Xbox's account and profile service is suffering from a major outage, preventing players from accessing most games and apps as well as social features.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/an-xbox-outage-is-stopping-users-from-playing-most-games/l-intro-1797942004.jpg",
+      "published_at": "2026-12-22T12:21:29+00:00",
+      "categories": [
+        "Gaming"
+      ]
+    },
+    {
+      "item_id": "6d446cda140afe0d60994a77680c524a139938636b036af99eeabcde74930c6e",
+      "title": "Slate's no-frills electric pickup is now in production",
+      "url": "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
+      "summary": "Slate confirmed it has begun production of its no-frills electric truck, which starts at $24,950.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/slates-no-frills-electric-pickup-is-now-in-production/l-intro-1797941295.jpg",
+      "published_at": "2026-12-22T12:11:26+00:00",
+      "categories": [
+        "EVs & Transportation"
+      ]
+    },
+    {
+      "item_id": "8a4e9a6c007c17b4f1746f061c8fb4051d9dbb9aa12d3059281620c61e6a0e48",
+      "title": "The smart home in 2026 was all talk",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&strip=all",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "categories": [
+        "Amazon",
+        "Amazon Alexa",
+        "Apple",
+        "Google",
+        "Google Assistant",
+        "Smart Home",
+        "Tech"
+      ]
+    }
+  ]
 }
