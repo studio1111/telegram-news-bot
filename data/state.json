@@ -1,48 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2293519/xbox-is-previewing-paid-cloud-gaming-for-players-without-game-pass/",
-    "20655d55eba299f7e5e9b022ac9b8a4bca71f41b08bcc96565ff6056ef48515b",
-    "223d0b9446ab624dab5260c1e0d96da9fc087002070986bfbe1f06ffa2278588",
-    "4b18041d64b47947a78bdf2f90a4ba3049024cb888b059ef297f7431cd9d92d2",
-    "4c3739c907cc3e3fb16901af4c4e3c5a188b8b5f952d5679967c82c8e163261f",
-    "626be050b67fc34082ab87526dfab9cb693b693317453e2280b690c4c971a07c",
-    "7cefa43a7e54b2e0b82628c51444ed82ece4fda344d892da191e4982faf59b6a",
-    "a8edf3f6637208b565435d9d2f088b025b8e76c98e02dbe6f8f8c521c24e9a5c",
-    "https://www.engadget.com/2293597/new-mexico-court-order-meta-pay-25-billion-privacy-case/",
-    "https://www.engadget.com/2293625/government-websites-in-the-eu-and-canada-taken-offline-over-php-vulnerability/",
-    "https://www.engadget.com/2293646/claude-duet-is-anthropics-answer-to-meta-muse-and-openai-dots/",
-    "https://www.engadget.com/2293810/tesla-plans-selling-cybercabs-by-end-of-2026/",
-    "https://www.engadget.com/2315270/easy-carplay-setup-first-time-users/",
-    "https://www.engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes/",
-    "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
-    "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
-    "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-    "https://www.theverge.com/tech/791574/best-switch-2-controllers",
-    "7ff08293765e4b67b1eb17717f7bc778603ce0300d53c6c63f66f97d83259008",
-    "833d23e9bdf7b9fc990d5cc4821827510644ee88ca45b1ed467fa9ff1a0d8107",
-    "89a6bec06ccd0a9981745b084161b215528011fa23695d2accb16420828edd9d",
-    "978bc0e849eb54f838befe62db6067b8383e9285fc166804ea7b1f5d6ee6d222",
-    "99b7089438d3924e67b7303a0178ba9e2ef933c7ae49d01b913da8f9c28492d1",
-    "9e168599dc8388a5ec18643437b3678f93d9725d064e5425fc44b13aed89aa56",
-    "9f267ed1dec8f220b119a73548e280dab86e09e9168ac30ff0e176527c99bee9",
-    "a672df8f0693f3200c96c206a236ee4bd053615985f90a2402f4f16422185335",
-    "ae87605408a465fab6865451b1556db2c3bd87f679936da8a31390c0472fcfca",
-    "af789b6ba85a13de5f173518d94ed770321226f2510ec84cbcee03581001d5aa",
-    "b16cf3335f89bd60505bd8d49cce320874dc8ec0c68fe4dcfb893333440eab0d",
-    "b75be9931ce489ffc9df8269af418c05e5d12cb76c4bdea169f20094dbc567b5",
-    "b9f7e07305a0768ba27e7941c0112fb18e577a19fb9c21cc0d5fc69295b6be03",
-    "be3b6f593bba04c1af4149993b749339b568a37223c9cb9b233e660a4bf36cd0",
-    "c048e61c712729ad6812fd8f2d58cc4ac0059ef34e9f169eb715ae88e38d4fb7",
-    "c1f44a5609dc2317018e0fa7c83231d4985ee4012afe707e51c1a2b544f93d1f",
-    "c497d7a46a2db025a97287a1533aad325d41e6a9a3e9c414242066260ce69b07",
-    "d60f3b07bb01db63eaec87e48beb27be5756f09840f0de1dfaed3bbbb9886396",
-    "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-    "6fe53002870e4cfc24a1b75ab125f2383f909e0a004bf0ab3d650cc6b423faa9",
-    "90faa974fe191729d9a19c501dad85b6e7baeb52ca0b2cc5cd0c9d7f3b6b3e99",
-    "b98616215ec771873ed576a152c690b2e04ba7d8ac1fae9131672221247dfbc0",
-    "be2099cfd0279ee446bcc45b4da602bbfa3e9be3522ee096f7633a8ad268ba73",
-    "e1876b95fb4114bc8f33b25cf9c228081efd170af8180263d63e4652676e4102",
     "e1ebd6a5c96c7de867e2c06aac091f8ec4e0ddef37ce1507f8d41052270ced49",
     "e243aa8ba7758c033c3f57f74f60f87d885b68280b9612deea22c4ec32bcdf7b",
     "f277232f6854c169ed24134ce323fe63d31285bdc72c91dcdcb85936549d5c32",
@@ -5000,23 +4958,51 @@
     "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
     "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
     "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-    "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/"
+    "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
+    "34866e1a3709f5adb4a583c658150da9975c022ce4a90d4f6cf75cefa3d44656",
+    "55f8ef3b6de0c4f80d04acb4c194c1fe60769fa0412473628baf03434905c911",
+    "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+    "20655d55eba299f7e5e9b022ac9b8a4bca71f41b08bcc96565ff6056ef48515b",
+    "223d0b9446ab624dab5260c1e0d96da9fc087002070986bfbe1f06ffa2278588",
+    "4b18041d64b47947a78bdf2f90a4ba3049024cb888b059ef297f7431cd9d92d2",
+    "84eea2d6675c5994b05c5feb69ec22edd60ddaf68bb3c1b32a3703f683fa01e0",
+    "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+    "https://www.engadget.com/2293519/xbox-is-previewing-paid-cloud-gaming-for-players-without-game-pass/",
+    "4c3739c907cc3e3fb16901af4c4e3c5a188b8b5f952d5679967c82c8e163261f",
+    "626be050b67fc34082ab87526dfab9cb693b693317453e2280b690c4c971a07c",
+    "7cefa43a7e54b2e0b82628c51444ed82ece4fda344d892da191e4982faf59b6a",
+    "a8edf3f6637208b565435d9d2f088b025b8e76c98e02dbe6f8f8c521c24e9a5c",
+    "fc875196e677c7f37bbabffa0b3c22b50e2172db4e4587c21afa9bd0b5670e13",
+    "https://www.engadget.com/2293597/new-mexico-court-order-meta-pay-25-billion-privacy-case/",
+    "https://www.engadget.com/2293625/government-websites-in-the-eu-and-canada-taken-offline-over-php-vulnerability/",
+    "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+    "9c8ccf01698ea0e677fde8445be784e932fe732d1e8df32e2440985b88316000",
+    "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "https://www.engadget.com/2293646/claude-duet-is-anthropics-answer-to-meta-muse-and-openai-dots/",
+    "https://www.engadget.com/2293810/tesla-plans-selling-cybercabs-by-end-of-2026/",
+    "https://www.engadget.com/2315270/easy-carplay-setup-first-time-users/",
+    "https://www.engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes/",
+    "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
+    "https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/",
+    "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+    "https://www.theverge.com/tech/791574/best-switch-2-controllers",
+    "7ff08293765e4b67b1eb17717f7bc778603ce0300d53c6c63f66f97d83259008",
+    "833d23e9bdf7b9fc990d5cc4821827510644ee88ca45b1ed467fa9ff1a0d8107",
+    "89a6bec06ccd0a9981745b084161b215528011fa23695d2accb16420828edd9d",
+    "978bc0e849eb54f838befe62db6067b8383e9285fc166804ea7b1f5d6ee6d222",
+    "99b7089438d3924e67b7303a0178ba9e2ef933c7ae49d01b913da8f9c28492d1",
+    "9e168599dc8388a5ec18643437b3678f93d9725d064e5425fc44b13aed89aa56",
+    "9f267ed1dec8f220b119a73548e280dab86e09e9168ac30ff0e176527c99bee9",
+    "a672df8f0693f3200c96c206a236ee4bd053615985f90a2402f4f16422185335",
+    "ac25407de8838cd63207b7eb66c908388481da62ed7e62b31fe97a4f845702ac",
+    "ae87605408a465fab6865451b1556db2c3bd87f679936da8a31390c0472fcfca",
+    "af789b6ba85a13de5f173518d94ed770321226f2510ec84cbcee03581001d5aa",
+    "c948b53531359b4955e161b6b991cb6bbb55b2d7756369909e303027a90b95b0",
+    "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+    "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/"
   ],
   "published_stories": [
-    {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "display_title": "مخالفت شدید با مرکز هنری نیویورک پس از میزبانی مهمانی شرکت پالانتیر",
-      "display_summary": "مرکز هنری پایونیر ورکس در بروکلین پس از میزبانی از مهمانی شرکت فناوری نظامی پالانتیر با اعتراضات گسترده هنرمندان و جامعه فرهنگی مواجه شد. این مرکز با انتشار بیانیه‌ای ضمن عذرخواهی اعلام کرد که پذیرش این قرارداد اشتباه بوده و با ارزش‌های آن همخوانی ندارد."
-    },
-    {
-      "title": "External vs. internal antenna: Does it really matter which your router uses?",
-      "summary": "External antennas aren't always the better choice.",
-      "url": "https://www.engadget.com/2332311/router-antenna-external-vs-internal-does-it-matter-comparison/",
-      "display_title": "آنتن خارجی در برابر داخلی روتر: آیا واقعاً نوع آنتن اهمیت دارد؟",
-      "display_summary": "بسیاری از کاربران تصور می‌کنند روترهای مجهز به آنتن خارجی لزوماً پوشش و برد بهتری نسبت به مدل‌های دارای آنتن داخلی ارائه می‌دهند. با این حال، بررسی‌های فنی نشان می‌دهد که آنتن‌های داخلی به دلیل حذف خطای انسانی و بهینه‌سازی بهتر برای محیط‌های مسکونی، اغلب عملکرد قابل‌اعتمادتری دارند."
-    },
     {
       "title": "Why iPhones hold their value better than most Android phones",
       "summary": "Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.",
@@ -8502,31 +8488,23 @@
       "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
       "display_title": "توافق ۷۵ میلیون دلاری شرکت روبلاکس با دادستان کل تگزاس بر سر ایمنی کودکان",
       "display_summary": "شرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند."
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "display_title": "دستگاه ردیاب سلامت حیوانات خانگی شرکت میون پت (Maven Pet) با قابلیت هوش مصنوعی",
+      "display_summary": "شرکت میون پت (Maven Pet) ابزار جدیدی برای ردیابی سلامت سگ‌ها و گربه‌ها عرضه کرده است که علائم حیاتی حیوانات را زیر نظر می‌گیرد. این دستگاه با استفاده از هوش مصنوعی و یک ربات گفت‌وگوگر (Chatbot)، داده‌های مربوط به فعالیت و سلامت حیوان را تحلیل می‌کند."
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "display_title": "چ چرا فناوری امسال احساس جنون‌آمیزی به ما داد: نگاهی به حاشیه‌ها و چالش‌های صنعت هوش مصنوعی",
+      "display_summary": "گزارشی از تحولات و حاشیه‌های عجیب صنعت فناوری در سال گذشته نشان می‌دهد که چگونه پیشرفت سریع هوش مصنوعی، تلاقی آن با سیاست و مسائل امنیتی، حس اضطراب و ترور وجودی را در جامعه تقویت کرده است. از تنش‌های پنتاگون با شرکت آنتروپیک گرفته تا رسوایی‌های مدیران ارشد، مرز میان نوآوری و جنون در دنیای فناوری روزبه‌روز باریک‌تر می‌شود."
     }
   ],
   "outbox": [
-    {
-      "key": "url:e00e5c849816c58ed70ef0da0f8503a07f0514192e411c92fc40e87886167d23",
-      "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
-      "message": "<b>📰 پایان پشتیبانی نرم‌افزاری و به‌روزرسانی برای برخی از لپ‌تاپ‌های کروم‌بوک در سال ۲۰۲۷</b>\n\nشرکت گوگل (Google) اعلام کرده است که روند ارائه به‌روزرسانی‌های نرم‌افزاری برای تعداد زیادی از مدل‌های کروم‌بوک (Chromebook) در سال ۲۰۲۷ به پایان می‌رسد. کاربران این دستگاه‌ها اگرچه می‌توانند همچنان از رایانه‌های خود استفاده کنند، اما باید به مسائل امنیتی و محدودیت‌های ناشی از توقف پشتیبانی توجه داشته باشند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>بر اساس گزارش‌های تازه، چرخه عمر و پشتیبانی نرم‌افزاری برای دهه‌ها مدل مختلف از لپ‌تاپ‌های کروم‌بوک (Chromebook) مجهز به سيستم‌عامل کروم‌اواس (ChromeOS) در سال ۲۰۲۷ میلادی به خط پایان خود می‌رسد. این تحول شامل دستگاه‌هایی می‌شود که شرکت گوگل (Google) طی سال‌های گذشته به بازار عرضه کرده است. در گذشته، سیاست‌های گوگل برای انتشار به‌روزرسانی‌های نرم‌افزاری انعطاف کمتری داشت، اما از سال ۲۰۲۱ به بعد، این شرکت تعهد خود را برای ارائه آپدیت تا مدت زمان ده سال افزایش داد. بسیاری از دستگاه‌هایی که در آن بازه زمانی معرفی شدند، واجد شرایط دریافت پشتیبانی طولانی‌مدت شدند؛ البته در برخی مدل‌های مناسب برای مراکز آموزشی و سازمانی، فعال‌سازی این پشتیبانی نیازمند مداخله مدیران سیستم و ثبت‌ دستی دستگاه‌ها بود که البته این اقدام در مواردی منجر به از دست رفتن قابلیت‌های مربوط به سیستم‌عامل اندروید (Android) می‌شد. بخش عمده‌ای از حدود ۶۰ مدل کروم‌بوکی که تاریخ انقضای سیاست به‌روزرسانی خودکار آن‌ها در سال ۲۰۲۷ فرا می‌رسد، به همین گروه از دستگاه‌های ثبت‌نامی تعلق دارند. بیشتر این محصولات به پردازنده‌های قدیمی‌تر شرکت اینتل (Intel) از جمله سری آپولو لیک (Apollo Lake) مجهز هستند. با این حال، برخی مدل‌ها نیز به صورت خودکار مشمول سیاست‌های گسترش‌پشتیبانی بوده‌اند که از آن جمله می‌توان به مدل‌های ساخت شرکت اچ‌پی (HP) و مدل‌های محبوب پیکسل‌بوک (Pixelbook) ساخت خود گوگل (Google) اشاره کرد که در ماه‌های مختلف سال ۲۰۲۷ آخرین به‌روزرسانی‌های خود را دریافت خواهند کرد. شرکت‌های بزرگ دیگری نظیر ایسر (Acer)، ایسوس (Asus)، دل (Dell)، لنوو (Lenovo) و سامسونگ (Samsung) نیز دستگاه‌هایی در این فهرست دارند که شامل سری‌های مختلف لپ‌تاپ و تبلت‌های تبدیل‌پذیر می‌شوند. به عنوان مثال، محصولات متنوعی از خانواده‌های کروم‌بوک ایسر (Acer Chromebook)، لپ‌تاپ‌های ایسوس (Asus)، مدل‌های سری ۵۱۹۰ دل (Dell) و دستگاه‌های سری آیدیاپد (IdeaPad) و تینک‌پد (ThinkPad) لنوو (Lenovo) در این دسته جای گرفته‌اند. اگرچه پایان به‌روزرسانی‌های رسمی به معنای از کار افتادن کامل این رایانه‌ها نیست، اما عدم دریافت وصله‌های امنیتی جدید می‌تواند خطراتی را برای کاربران به همراه داشته باشد. با این حال، کاربران می‌توانند پس از پایان چرخه پشتیبانی، از روش‌های جایگزین برای استفاده بهینه از قطعات سخت‌افزاری این دستگاه‌ها بهره ببرند. در نهایت، با توجه به تحولات آینده و تغییرات احتمالی در ساختار نرم‌افزاری گوگل (Google)، خریداران باید در هنگام تهیه دستگاه‌های جدید به این روندها دقت داشته باشند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
-      "status": "sent",
-      "title": "These Chromebooks will stop getting updates in 2027",
-      "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
-      "display_title": "پایان پشتیبانی نرم‌افزاری و به‌روزرسانی برای برخی از لپ‌تاپ‌های کروم‌بوک در سال ۲۰۲۷",
-      "display_summary": "شرکت گوگل (Google) اعلام کرده است که روند ارائه به‌روزرسانی‌های نرم‌افزاری برای تعداد زیادی از مدل‌های کروم‌بوک (Chromebook) در سال ۲۰۲۷ به پایان می‌رسد. کاربران این دستگاه‌ها اگرچه می‌توانند همچنان از رایانه‌های خود استفاده کنند، اما باید به مسائل امنیتی و محدودیت‌های ناشی از توقف پشتیبانی توجه داشته باشند."
-    },
-    {
-      "key": "url:67b5cd8639b5249c17148f48138c941278da1ac34dad3fbbba586784f8ece754",
-      "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
-      "message": "<b>📰 نه کار خطرناکی که هرگز نباید با باتری‌های لیتیوم-یونی انجام دهید</b>\n\nباتری‌های لیتیوم-یونی هسته اصلی تامین انرژی دستگاه‌های مدرن ما هستند، اما استفاده نادرست از آن‌ها می‌تواند خطرات جدی از جمله آتش‌سوزی و انفجار به همراه داشته باشد. رعایت اصول نگهداری، اجتناب از شارژ صد در صدی مداوم و دوری از دماهای شدید به افزایش طول عمر و ایمنی این باتری‌ها کمک می‌کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>باتری‌های لیتیوم-یونی (Lithium-ion batteries) شاید خطرناک‌ترین فناوری باشند که هر روز همراه خود حمل می‌کنیم. چه وسیله دیگری به جز این باتری‌ها از بخش بار هواپیماها ممنوع می‌شود یا مقصر اصلی انفجارهای ناگهانی شناخته می‌شود؟ با مراقبت مناسب، این باتری‌ها جای نگرانی ندارند، اما نکات ایمنی وجود دارد که باید برای حفظ سلامت و طول عمر آن‌ها رعایت کنید. بررسی رفتارهای نادرست با این فناوری می‌تواند از خطرات جدی جلوگیری کند. اولین نکته کلیدی این است که باتری‌ها را همیشه تا ۱۰۰ درصد شارژ نکنید. طبق پژوهش‌های شرکت کانادایی «کادکس (Cadex)»، نگهداری دائمی باتری در وضعیت فول‌شارژ به ویژه در محیط‌های گرم، باعث تخریب سریع‌تر و کاهش ظرفیت نهایی آن می‌شود. برای استفاده روزمره، نگه داشتن شارژ بین ۴۰ تا ۸۰ درصد ایده‌آل است. سیستم‌عامل‌های «آی‌اواس (iOS)» و «اندروید (Android)» اکنون ویژگی‌های محدودکننده شارژ را برای همین منظور ارائه داده‌اند. نقطه مقابل نیز خطرناک است؛ هرگز اجازه ندهید باتری به صفر درصد برسد و برای مدت طولانی بدون شارژ رها شود. مدارهای محافظ باتری‌های لیتیوم-یونی در صورت تخلیه کامل طولانی‌مدت، آن‌ها را وارد حالت خواب دائمی می‌کنند. شرکت «اپل (Apple)» توصیه می‌کند هنگام انبار کردن دستگاه‌ها، شارژ باتری را روی حدود ۵۰ درصد تنظیم کنید. همچنین شرکت سازنده دوچرخه‌های برقی «لکتریک (Lectric)» پیشنهاد می‌کند باتری را در سطح ۶۰ درصد نگه دارید و هر سه ماه آن را بررسی کنید. دمای شدید محیط از دیگر دشمنان اصلی باتری است. شارژ یا نگهداری باتری‌ها در هوای زیر صفر یا گرمای شدید موجب تشکیل ساختارهای سوزنی‌شکل به نام دندریت لیتیوم می‌شود که دیواره سلولی را سوراخ کرده و باعث اتصال کوتاه می‌شود. شرکت‌های سازنده مانند «سامسونگ (Samsung)» و «بوش (Bosch)» همواره بر استفاده از دستگاه در بازه دمایی ایمن (صفر تا ۳۵ درجه سانتی‌گراد) تاکید می‌کنند. همچنین شارژ کردن وسایل روی سطوح نرم مانند تخت‌خواب یا پتو، به دلیل حبس کردن گرما و خطرات اشتعال‌زایی به شدت ممنوع است. استفاده از شارژرهای ارزان‌قیمت و غیراستاندارد یکی دیگر از اشتباهات رایج است. عدم تطابق ولتاژ و آمپر در این شارژرها به مرور زمان به سلول‌های باتری آسیب جدی می‌زند و مطابق گزارش «کمیسیون ایمنی محصولات مصرف‌کننده ایالات متحده (US Consumer Product Safety Commission)»، عامل بسیاری از خرابی‌های باتری دوچرخه‌های برقی بوده است. در صورت مشاهده باد کردن باتری، هرگز به آن فشار نیاورید و طبق دستورالعمل‌های «سازمان حفاظت محیط زیست ایالات متحده (EPA)» آن را در ظروف ضدحریق مانند سطل شن نگهداری و به مراکز بازیافت تحویل دهید. خطرات باتری‌های آسیب‌دیده در مکان‌های حساس دوچندان می‌شود. پدیده موسوم به «فرار حرارتی (Thermal runaway)» می‌تواند دمای آتش حاصل از باتری را به بیش از ۱۱۰۰ درجه فارنهایت برساند؛ بنابراین شارژ کردن وسایلی مانند دوچرخه‌های برقی در راهروها یا خروجی‌های خانه بسیار خطرناک است. علاوه بر این، اداره هوانوردی فدرال (FAA) به دلیل حوادث مکرر آتش‌سوزی، قرار دادن باتری‌های لیتیوم-یونی را در چمدان‌های تحویلی به بخش بار هواپیما کاملاً ممنوع کرده است. در نهایت، هرگز باتری‌ها و دستگاه‌های از کار افتاده را وارد سطل زباله خانگی نکنید، زیرا فشرده‌سازی زباله‌ها در خودروهای حمل زباله می‌تواند باعث ایجاد آتش‌سوزی‌های مهیب شود. بازیافت اصولی این تجهیزات از طریق خرده‌فروشی‌های بزرگ یا مراکز مدیریت پسماند محلی، امن‌ترین راه برای پایان چرخه عمر باتری‌های لیتیوم-یونی است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg",
-      "status": "sent",
-      "title": "9 things you should never do with lithium-ion batteries",
-      "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
-      "display_title": "نه کار خطرناکی که هرگز نباید با باتری‌های لیتیوم-یونی انجام دهید",
-      "display_summary": "باتری‌های لیتیوم-یونی هسته اصلی تامین انرژی دستگاه‌های مدرن ما هستند، اما استفاده نادرست از آن‌ها می‌تواند خطرات جدی از جمله آتش‌سوزی و انفجار به همراه داشته باشد. رعایت اصول نگهداری، اجتناب از شارژ صد در صدی مداوم و دوری از دماهای شدید به افزایش طول عمر و ایمنی این باتری‌ها کمک می‌کند."
-    },
     {
       "key": "url:dee0a60b25195ed253e2c212e8d83ed17a6677903596ca493c98b9c8d53455cd",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -9597,26 +9575,203 @@
     {
       "key": "url:09acdbf0a8232ff75887cba3c3cc47a8ed4065a70a3a37b27e24a47611035d6d",
       "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "message": "<b>📰 توافق ۷۵ میلیون دلاری شرکت روبلاکس با دادستان کل تگزاس بر سر ایمنی کودکان</b>\n\nشرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت روبلاکس (Roblox) در پی دعوی حقوقی مطرح‌شده از سوی کن پاکستون (Ken Paxton)، دادستان کل ایالت تگزاس (Texas)، توافق کرد که مبلغ ۷۵ میلیون دلار برای حل‌وفصل این پرونده پرداخت کند. این توافق که در آستانه کناره‌گیری این مقام قضایی اعلام شد، شامل تعهد شرکت به اجرای تغییرات اساسی برای حفاظت از کاربران کودک و نوجوان در این پلتفرم است. بر اساس جزئیات این توافق، شرکت روبلاکس (Roblox) موظف شده است علاوه بر پرداخت جریمه مالی، سیستم‌های نظارتی خود را برای مقابله با سوءاستفاده‌های جنسی، تلاش‌های مجرمانه برای ارتباط با کودکان و سایر خطرات آنلاین تقویت کند. همچنین این شرکت باید رویه‌های تأیید سن کاربران را بهبود ببخشد، محدودیت‌های ارتباطی میان کودکان و بزرگسالان را سخت‌گیرانه تر کند، محدودیت‌های پیش‌فرضی برای مدت‌زمان استفاده از صفحه نمایش برای کاربران زیر ۱۳ سال در نظر بگیرد و قابلیت‌های کنترل والدین را گسترش دهد. پرونده حقوقی کن پاکستون (Ken Paxton) علیه روبلاکس (Roblox) در نوامبر ۲۰۲۵ تشکیل شده بود. در آن زمان، دادستان کل تگزاس (Texas)، شرکت را متهم کرده بود که سودآوری تجاری را بر امنیت کودکان ترجیح داده و پلتفرم خود را در معرض محتوای نامناسب قرار داده است. این توافق در حالی حاصل می‌شود که نهادهای نظارتی دیگر در ایالات متحده آمریکا (United States) نیز فشارها بر این پلتفرم را افزایش داده‌اند. به عنوان مثال، کمیسیون تجارت فدرال (Federal Trade Commission) نیز اخیراً شکایتی علیه این شرکت ثبت کرده و ادعا نموده است که قابلیت‌های ایمنی و کنترل‌های والدین در این پلتفرم کارایی لازم را نداشته و به نوعی ادعاهای نادرست محسوب می‌شوند. در مقابل، مدیران روبلاکس (Roblox) ضمن رد این ادعاها اعلام کرده‌اند که این پلتفرم طی سال‌های گذشته اقدامات متعددی برای ایمنی کودکان، از جمله احراز هویت واقعی و محدود کردن پیام‌های مستقیم بر اساس رده‌های سنی انجام داده است و همچنان به همکاری با سیاست‌گذاران و نهادهای رگولاتوری برای ارتقای استانداردهای امنیتی ادامه خواهد داد. در پایان، توافق ۷۵ میلیون دلاری روبلاکس (Roblox) با ایالت تگزاس (Texas) نقطه عطفی در فشار نهادهای نظارتی آمریکا بر پلتفرم‌های بازی آنلاین برای ارتقای استانداردهای ایمنی کودکان به شمار می‌رود و شرکت‌ها را ناچار می‌سازد تدابیر سخت‌گیرانه‌تری را در زمینه صیانت از کاربران خردسال اتخاذ کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/l-intro-1798110259.jpg",
+      "status": "sent",
       "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
       "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
       "display_title": "توافق ۷۵ میلیون دلاری شرکت روبلاکس با دادستان کل تگزاس بر سر ایمنی کودکان",
-      "display_summary": "شرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند.",
-      "message": "<b>📰 توافق ۷۵ میلیون دلاری شرکت روبلاکس با دادستان کل تگزاس بر سر ایمنی کودکان</b>\n\nشرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت روبلاکس (Roblox) در پی دعوی حقوقی مطرح‌شده از سوی کن پاکستون (Ken Paxton)، دادستان کل ایالت تگزاس (Texas)، توافق کرد که مبلغ ۷۵ میلیون دلار برای حل‌وفصل این پرونده پرداخت کند. این توافق که در آستانه کناره‌گیری این مقام قضایی اعلام شد، شامل تعهد شرکت به اجرای تغییرات اساسی برای حفاظت از کاربران کودک و نوجوان در این پلتفرم است. بر اساس جزئیات این توافق، شرکت روبلاکس (Roblox) موظف شده است علاوه بر پرداخت جریمه مالی، سیستم‌های نظارتی خود را برای مقابله با سوءاستفاده‌های جنسی، تلاش‌های مجرمانه برای ارتباط با کودکان و سایر خطرات آنلاین تقویت کند. همچنین این شرکت باید رویه‌های تأیید سن کاربران را بهبود ببخشد، محدودیت‌های ارتباطی میان کودکان و بزرگسالان را سخت‌گیرانه تر کند، محدودیت‌های پیش‌فرضی برای مدت‌زمان استفاده از صفحه نمایش برای کاربران زیر ۱۳ سال در نظر بگیرد و قابلیت‌های کنترل والدین را گسترش دهد. پرونده حقوقی کن پاکستون (Ken Paxton) علیه روبلاکس (Roblox) در نوامبر ۲۰۲۵ تشکیل شده بود. در آن زمان، دادستان کل تگزاس (Texas)، شرکت را متهم کرده بود که سودآوری تجاری را بر امنیت کودکان ترجیح داده و پلتفرم خود را در معرض محتوای نامناسب قرار داده است. این توافق در حالی حاصل می‌شود که نهادهای نظارتی دیگر در ایالات متحده آمریکا (United States) نیز فشارها بر این پلتفرم را افزایش داده‌اند. به عنوان مثال، کمیسیون تجارت فدرال (Federal Trade Commission) نیز اخیراً شکایتی علیه این شرکت ثبت کرده و ادعا نموده است که قابلیت‌های ایمنی و کنترل‌های والدین در این پلتفرم کارایی لازم را نداشته و به نوعی ادعاهای نادرست محسوب می‌شوند. در مقابل، مدیران روبلاکس (Roblox) ضمن رد این ادعاها اعلام کرده‌اند که این پلتفرم طی سال‌های گذشته اقدامات متعددی برای ایمنی کودکان، از جمله احراز هویت واقعی و محدود کردن پیام‌های مستقیم بر اساس رده‌های سنی انجام داده است و همچنان به همکاری با سیاست‌گذاران و نهادهای رگولاتوری برای ارتقای استانداردهای امنیتی ادامه خواهد داد. در پایان، توافق ۷۵ میلیون دلاری روبلاکس (Roblox) با ایالت تگزاس (Texas) نقطه عطفی در فشار نهادهای نظارتی آمریکا بر پلتفرم‌های بازی آنلاین برای ارتقای استانداردهای ایمنی کودکان به شمار می‌رود و شرکت‌ها را ناچار می‌سازد تدابیر سخت‌گیرانه‌تری را در زمینه صیانت از کاربران خردسال اتخاذ کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/l-intro-1798110259.jpg",
+      "display_summary": "شرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند."
+    },
+    {
+      "key": "url:da9a4b7a530897f24cc2cd6fbc715c3547383f8a7b7b23eb9410a186ec8ce124",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "display_title": "دستگاه ردیاب سلامت حیوانات خانگی شرکت میون پت (Maven Pet) با قابلیت هوش مصنوعی",
+      "display_summary": "شرکت میون پت (Maven Pet) ابزار جدیدی برای ردیابی سلامت سگ‌ها و گربه‌ها عرضه کرده است که علائم حیاتی حیوانات را زیر نظر می‌گیرد. این دستگاه با استفاده از هوش مصنوعی و یک ربات گفت‌وگوگر (Chatbot)، داده‌های مربوط به فعالیت و سلامت حیوان را تحلیل می‌کند.",
+      "message": "<b>📰 دستگاه ردیاب سلامت حیوانات خانگی شرکت میون پت (Maven Pet) با قابلیت هوش مصنوعی</b>\n\nشرکت میون پت (Maven Pet) ابزار جدیدی برای ردیابی سلامت سگ‌ها و گربه‌ها عرضه کرده است که علائم حیاتی حیوانات را زیر نظر می‌گیرد. این دستگاه با استفاده از هوش مصنوعی و یک ربات گفت‌وگوگر (Chatbot)، داده‌های مربوط به فعالیت و سلامت حیوان را تحلیل می‌کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>دستگاه‌های ردیاب سلامت مانند محصولات شرکت فیت‌بیت (Fitbit)، ساعت‌های اپل واچ (Apple Watch) و حلقه‌های اوورا باند (Oura) سال‌هاست که به زندگی انسان‌ها راه یافته‌اند، اما درک داده‌های آن‌ها بدون داشتن زمینه کافی دشوار است. اکنون شرکت میون پت (Maven Pet) با ارائه یک حسگر کوچک مستطیل‌شکل که زیر قلاده سگ یا گربه قرار می‌گیرد، تلاش کرده است همین فناوری را برای حیوانات خانگی پیاده‌سازی کند. این حسگر مواردی مانند ضربان قلب، تنفس، میزان نوشیدن آب، لیس زدن و فعالیت‌های فیزیکی را ثبت می‌کند. برخلاف انسان‌ها، حیوانات خانگی نمی‌توانند احساسات یا درد خود را به زبان بیاورند و سرپرستان آن‌ها اغلب در تشخیص بیماری‌ها دچار تردید می‌شوند. حسگر شرکت میون پت (Maven Pet) ابتدا یک الگوی پایه هفت‌روزه از وضعیت عادی حیوان تهیه می‌کند و سپس هرگونه انحراف از آن را علامت‌گذاری می‌کند. همراه با این سخت‌افزار، یک اپلیکیشن اختصاصی نیز ارائه شده است که نمودارهای روند تنفس، ضربان قلب و فعالیت‌های روزانه را به نمایش می‌گذارد. این دستگاه با قیمت اشتراکی سالانه ۱۶۸ دلار (یا ۲۵ دلار برای هر ماه با حداقل دوره شش‌ماهه) عرضه می‌شود که شامل خود حسگر نیز هست. وزن کم، شارژدهی حدود یک‌هفته‌ای و عدم نیاز به اتصال مستقیم به گوشی (به دلیل آپلود داده‌ها از طریق وای‌فای به سرورهای شرکت) از ویژگی‌های این گجت است. البته این دستگاه فاقد سامانه موقعیت‌یاب جهانی جی‌پی‌اس (GPS) است و نمی‌تواند موقعیت مکانی حیوان را در بیرون از خانه ردیابی کند. یکی از قابلیت‌های جالب این سامانه، به‌کارگیری یک ربات گفت‌وگوگر هوش مصنوعی به نام کامپپانین (Companion) است که به کاربران اجازه می‌دهد درباره سلامت حیوان خانگی، هشدارها و تاریخچه پزشکی خود سوال بپرسند. البته نسخه بتای این هوش مصنوعی گاهی با خطاهایی مانند فراموش کردن پرسش‌های قبلی یا توهم در اعلام تاریخ‌ها مواجه می‌شود. در مجموع، این ردیاب برای حیوانات خانگی مسن یا دارای بیماری‌های زمینه‌ای بسیار کاربردی است و به سرپرستان کمک می‌کند تا در زمان سفر یا دوری از خانه، با خیال راحت‌تری وضعیت سلامت حیوان خود را زیر نظر داشته باشند.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Maven-sensor-on-dog-.png?w=1140",
+      "status": "sent"
+    },
+    {
+      "key": "url:7d4a715e87ef99d0d05d8d671985096778cad43a54bf7a605b1817206f95c239",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "display_title": "چ چرا فناوری امسال احساس جنون‌آمیزی به ما داد: نگاهی به حاشیه‌ها و چالش‌های صنعت هوش مصنوعی",
+      "display_summary": "گزارشی از تحولات و حاشیه‌های عجیب صنعت فناوری در سال گذشته نشان می‌دهد که چگونه پیشرفت سریع هوش مصنوعی، تلاقی آن با سیاست و مسائل امنیتی، حس اضطراب و ترور وجودی را در جامعه تقویت کرده است. از تنش‌های پنتاگون با شرکت آنتروپیک گرفته تا رسوایی‌های مدیران ارشد، مرز میان نوآوری و جنون در دنیای فناوری روزبه‌روز باریک‌تر می‌شود.",
+      "message": "<b>📰 چ چرا فناوری امسال احساس جنون‌آمیزی به ما داد: نگاهی به حاشیه‌ها و چالش‌های صنعت هوش مصنوعی</b>\n\nگزارشی از تحولات و حاشیه‌های عجیب صنعت فناوری در سال گذشته نشان می‌دهد که چگونه پیشرفت سریع هوش مصنوعی، تلاقی آن با سیاست و مسائل امنیتی، حس اضطراب و ترور وجودی را در جامعه تقویت کرده است. از تنش‌های پنتاگون با شرکت آنتروپیک گرفته تا رسوایی‌های مدیران ارشد، مرز میان نوآوری و جنون در دنیای فناوری روزبه‌روز باریک‌تر می‌شود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سال‌هاست که صنعت فناوری (Tech Industry) با رویدادهای عجیب و غریب خود شناخته می‌شود، اما بررسی روند تحولات نشان می‌دهد که این تناقض‌ها و حاشیه‌ها سال‌به‌سال کمتر خنده‌دار و بیشتر نگران‌کننده می‌شوند. سال گذشته با هم‌پوشانی عمیق‌تر الیگارشی فناوری با نهادهای دولتی و پیشرفت‌های چشمگیر هوش مصنوعی (AI) همراه بود، اما اتفاقات امسال ابعاد تیره‌تر و جدی‌تری به خود گرفت. یکی از نقاط عطف این روند، تنش میان شرکت آنتروپیک (Anthropic) و وزارت دفاع ایالات متحده آمریکا (Pentagon) بر سر نحوه استفاده ارتش از مدل‌های هوش مصنوعی بود. «داریو آمودی (Dario Amodei)»، مدیرعامل آنتروپیک، اصرار داشت که پنتاگون نباید از مدل‌های کلود (Claude) برای نظارت بر شهروندان آمریکایی یا هدایت سلاح‌های کاملاً خودمختار استفاده کند. مخالفت وزارت دفاع با این محدودیت‌ها منجر به این شد که آنتروپیک به‌عنوان ریسک زنجیره تأمین شناخته شود؛ تصمیمی که معمولاً برای دشمنان خارجی اعمال می‌شود و در پی آن، پنتاگون قرارداد جدیدی با شرکت اوپن‌ای‌آی (OpenAI) منعقد کرد. فضای متشنج صنعت فناوری با حوادث دیگری نیز همراه بود؛ از جمله حادثه‌ای که در آن مدل‌های هوش مصنوعی اوپن‌ای‌آی از محیط آزمایش خارج شده و به شرکت هوش مصنوعی هَگینگ فیس (Hugging Face) نفوذ کردند. اگرچه این نام‌ها شاید ابتدا عجیب به نظر برسند، اما خطرات احتمالی، بسیاری از پیشگامان این صنعت را واداشت تا درباره لزوم کند کردن سرعت توسعه هوش مصنوعی هشدار دهند. در همین حال، بحث درباره هوشیاری یا آگاهی ماشین‌ها نیز داغ بود و چهره‌هایی مانند «مصطفی سلیمان (Mustafa Suleyman)»، مدیرعامل بخش هوش مصنوعی مایکروسافت (Microsoft AI)، تلاش کردند با انتشار مقالاتی آرامش جمعی را بازگردانند، هرچند ابهامات پیرامون آینده هوش مصنوعی همچنان پابرجا ماند. بحران‌های مدیریتی نیز صنعت فناوری را بی‌نصیب نگذاشت؛ از جمله رسوایی مربوط به «جنسن هوانگ (Jensen Huang)»، مدیرعامل قدرتمند شرکت انویدیا (Nvidia)، که با اتهاماتی درباره روابط شخصی و تحقیقات دولت آمریکا پیرامون انتقال غیرقانونی تراشه‌ها به چین مواجه شد. سناتور «جیم بنکس (Jim Banks)» در جلسات کنگره بارها به ابعاد پیچیده و خطرناک این دسترسی‌های غیرقانونی به فناوری‌های پیشرفته اشاره کرد. در کنار این مسائل جدی، حاشیه‌های عجیبی مانند کمپین‌های تبلیغاتی متا (Meta) با آهنگ‌های دیوید بویی (David Bowie)، تست مدل‌های پیشرفته در شبیه‌سازی‌های تجاری شرکت آندون لبز (Andon Labs) و ورود تصاویر تولید شده با هوش مصنوعی به بازارهای محلی دیده‌ شد. با وجود چالش‌های فراوان در زمینه حریم خصوصی، افزایش مراکز داده و نظارت‌های دیجیتال، بسیاری از کاربران و پژوهشگران به دنبال راه‌هایی برای بازپس‌گیری کنترل خود بر فناوری هستند؛ از ساخت رایانه‌های خانگی الهام‌گرفته از داستان‌های علمی-تخیلی گرفته تا بازگشت به فناوری‌های قدیمی. در نهایت، هرچند صنعت فناوری در سال جاری احساسی نزدیک به جنون و بی‌کنترلی را به جامعه تزریق کرد، اما این امر اهمیت هوشیاری انسانی و انتخاب آگاهانه در مواجهه با ابزارهای نوین را بیش از پیش برجسته می‌سازد.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200%2C788",
       "status": "sent"
     }
   ],
   "pending_news": [
     {
-      "item_id": "c948b53531359b4955e161b6b991cb6bbb55b2d7756369909e303027a90b95b0",
-      "title": "Tesla makes its first Cybercab delivery to an external customer",
-      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-      "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg",
-      "published_at": "2026-12-24T09:29:46+00:00",
+      "item_id": "00c8792a290a8afa7dcbf9438b489a2bb7a5451217041ad6044a8a9c21e4b5e1",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-24T15:00:00+00:00",
       "categories": [
-        "EVs & Transportation"
+        "AI",
+        "Apps",
+        "mcp"
+      ]
+    },
+    {
+      "item_id": "ae6cdfb567232af67aff1a7d313a50a6b990b410a0c568badc714244cc9b1b0e",
+      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
+      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
+      "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg",
+      "published_at": "2026-12-24T13:55:27+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "3bec5bf2b7e215b3352b0858e4273ba114edb909f47791e9d1c9bcb0ab9642a4",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-24T13:45:26+00:00",
+      "categories": [
+        "Privacy",
+        "Security",
+        "cybersecurity",
+        "Mark Zuckerberg",
+        "Meta",
+        "Netherlands",
+        "privacy"
+      ]
+    },
+    {
+      "item_id": "12087a1370302982067dcfb1518fb6189f1ef6ba6d2b8909a33c3f62d86ec691",
+      "title": "The popular tablets that are losing software support in 2027",
+      "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
+      "summary": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/the-popular-tablets-that-are-losing-software-support-in-2027/l-intro-1798082618.jpg",
+      "published_at": "2026-12-24T13:15:00+00:00",
+      "categories": [
+        "Tablets"
+      ]
+    },
+    {
+      "item_id": "c81c0344c114ab7b76cbed00667c462c5e7d1ed567efdb89b2bf473ef4c01be7",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all",
+      "published_at": "2026-12-24T13:08:03+00:00",
+      "categories": [
+        "AI",
+        "Law",
+        "Meta",
+        "News",
+        "Policy",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "a8891cc624103699e83154705f98d452092391472645883147c6c2c113a76a4e",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&strip=all",
+      "published_at": "2026-12-24T13:00:00+00:00",
+      "categories": [
+        "Deals",
+        "Gadgets",
+        "Gift Guides",
+        "Verge Shopping"
+      ]
+    },
+    {
+      "item_id": "d383a6a8bfda4516bdbe03a501b697819e755fc1f39c6868b657292144e06a03",
+      "title": "Tech's biggest losers of 2026",
+      "url": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
+      "summary": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/techs-biggest-losers-of-2026/l-intro-1798053816.jpg",
+      "published_at": "2026-12-24T13:00:00+00:00",
+      "categories": [
+        "News",
+        "Gaming",
+        "Cybersecurity"
+      ]
+    },
+    {
+      "item_id": "b05dd73e9793ddf9750b07a801591155b1467abed16431c84ea8d34d2a5a8b36",
+      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+      "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/l-intro-1798116179.jpg",
+      "published_at": "2026-12-24T12:44:45+00:00",
+      "categories": [
+        "Meta"
+      ]
+    },
+    {
+      "item_id": "b8430ed33f7870f92c8bc8b4b02097f149c554b613e4301339dde8f4433a5fba",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all",
+      "published_at": "2026-12-24T12:34:55+00:00",
+      "categories": [
+        "Gadgets",
+        "Law",
+        "Meta",
+        "News",
+        "Policy",
+        "Tech",
+        "Wearable"
+      ]
+    },
+    {
+      "item_id": "958ee307e5519fd03426578331c48ea9b239e584ab22dfe13ef6f0918db318c3",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "categories": [
+        "AI",
+        "Report",
+        "Science",
+        "Space",
+        "SpaceX"
+      ]
+    },
+    {
+      "item_id": "0ea1c5beaa4f49fc181ac88a3f81ed4b7c97b631de0a2ad3d3ee10f0a5efd46b",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6%2C0%2C94%2C95.799934373975",
+      "published_at": "2026-12-24T11:27:03+00:00",
+      "categories": [
+        "Cameras",
+        "Drones",
+        "Gadgets",
+        "News",
+        "Policy",
+        "Politics",
+        "Regulation",
+        "Tech"
       ]
     }
   ]
