@@ -1,24 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "da4a2edb99454736a89cb88907a84b1933d616415da484a1aea5323a11e2d47d",
-    "db509196398daed4c1812712a5c251c198926d6995da121dec5514a14fcf7345",
-    "fc309f0869fc332fa2075173e0ae412d151afacf84333f95ae0b093c68609851",
-    "https://techcrunch.com/2026/10/22/canva-releases-its-first-image-generation-model/",
-    "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-    "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
-    "daf05e3d59872a824a02290aceebdc2e941ff2125417268b76285a94f9b59915",
-    "https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/",
-    "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/",
-    "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-    "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-    "https://www.engadget.com/2292644/openai-agents-disabled-own-safety-monitoring-systems/",
-    "https://www.engadget.com/2292647/two-dangerous-internet-security-issues-are-putting-site-admins-on-edge/",
-    "https://www.engadget.com/2293056/supernaturals-vr-exercise-app-has-relaunched-on-meta-vr-headsets/",
-    "https://www.engadget.com/2293077/sonys-playstation-pulse-headset-arrives-on-november-19-for-dollar100/",
     "https://www.engadget.com/2293519/xbox-is-previewing-paid-cloud-gaming-for-players-without-game-pass/",
     "20655d55eba299f7e5e9b022ac9b8a4bca71f41b08bcc96565ff6056ef48515b",
     "223d0b9446ab624dab5260c1e0d96da9fc087002070986bfbe1f06ffa2278588",
@@ -5000,16 +4982,27 @@
     "c7df602b5cd2fbf8df4a561cc3acf3bec3590dea17f10939d3f687be99bbd4e8",
     "cabcf38419b3386af37531ac9700d86d60c170e02548da82a94957a768d8dfa0",
     "cba68535250c47374ac40d4c903ee25c5fffdd092f34667933ba2427c680f1f6",
-    "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/"
+    "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
+    "82d5dc4ed14ab5ceb4dd9668f059636c8a54960693d4c9db91c124fdc4ffb251",
+    "9b36cb1347dd19a9d63e00887ba2a10c54522d125c8b19aae2b5fdc7bf8b5ad0",
+    "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "09acdbf0a8232ff75887cba3c3cc47a8ed4065a70a3a37b27e24a47611035d6d",
+    "da4a2edb99454736a89cb88907a84b1933d616415da484a1aea5323a11e2d47d",
+    "db509196398daed4c1812712a5c251c198926d6995da121dec5514a14fcf7345",
+    "fc309f0869fc332fa2075173e0ae412d151afacf84333f95ae0b093c68609851",
+    "https://techcrunch.com/2026/10/22/canva-releases-its-first-image-generation-model/",
+    "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+    "daf05e3d59872a824a02290aceebdc2e941ff2125417268b76285a94f9b59915",
+    "e970901de172dd9d139d3c4103244b6b880f5a859ab3299e7c9c22a73ed7ba85",
+    "https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/",
+    "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+    "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+    "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+    "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/"
   ],
   "published_stories": [
-    {
-      "title": "The pros and cons of overclocking your PC's GPU",
-      "summary": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
-      "url": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-      "display_title": "مزایا و معایب اورکلاک کردن پردازنده گرافیکی رایانه شخصی",
-      "display_summary": "ابزارهای تک‌کلیکی فرآیند اورکلاک کردن پردازنده‌های گرافیکی را بسیار ساده‌تر کرده‌اند و به کاربران اجازه می‌دهند تا بدون زحمت زیاد، عملکرد سخت‌افزار خود را ارتقا دهند. با این حال، این روش همچنان با خطراتی نظیر افزایش مصرف انرژی، تولید گرمای بیشتر و چالش‌های مربوط به گارانتی شرکت‌ها همراه است."
-    },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
@@ -8502,20 +8495,16 @@
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "display_title": "شرکت پالو آلتو نتورکس برای مقابله با تهدیدات سایبری مبتنی بر هوش مصنوعی، استارتاپ ترا سکوریتی را می‌خرد",
       "display_summary": "شرکت امنیت سایبری پالو آلتو نتورکس (Palo Alto Networks) اعلام کرد که استارتاپ اسرائیلی ترا سکوریتی (Terra Security) را با هدف بهبود قابلیت‌های دفاعی خود در برابر حملات سایبری مبتنی بر هوش مصنوعی خریداری می‌کند. این معامله که ارزش آن حدود ۵۵۰ میلیون دلار برآورد شده است، به سازمان‌ها کمک می‌کند تا پیش از سوءاستفاده مهاجمان، آسیب‌پذیری‌های شبکه خود را شناسایی و برطرف کنند."
+    },
+    {
+      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+      "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "display_title": "توافق ۷۵ میلیون دلاری شرکت روبلاکس با دادستان کل تگزاس بر سر ایمنی کودکان",
+      "display_summary": "شرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:2a1171b103eb713dcbc1279e0ca8d195edc481ff4e4d1483a8b4fc0c8473c0db",
-      "url": "https://www.engadget.com/2339685/phone-photos-reveal-location-through-metadata/",
-      "message": "<b>📰 چگونه تصاویر گوشی هوشمند شما مکان دقیق‌تان را از طریق فراداده فاش می‌کنند</b>\n\nتصاویری که با گوشی‌های هوشمند ثبت می‌شوند حاوی اطلاعات پنهانی موسوم به فراداده (EXIF) هستند که جزئیات دقیقی مانند موقعیت جغرافیایی، زمان و مدل دستگاه را در خود ذخیره می‌کنند. کاربران می‌توانند با تغییر تنظیمات حریم خصوصی یا حذف این اطلاعات پیش از اشتراک‌گذاری، از افشای ناخواسته موقعیت مکانی خود جلوگیری کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>هنگامی که با گوشی هوشمند خود از یک منظره، حیوان خانگی یا هر سوژه دیگری عکاسی می‌کنید، فایل خروجی فراتر از یک تصویر ساده است. این تصاویر حاوی لایه پنهانی از متن به نام فراداده (EXIF - Exchangeable Image File Format) هستند که از دهه ۱۹۹۰ میلادی تاکنون به عنوان یک استاندارد جهانی در دوربین‌ها و تلفن‌های همراه استفاده می‌شود. این اطلاعات مستقیماً درون فایل عکس ذخیره می‌شوند و ممکن است جزئیاتی فراتر از تصورات کاربران را فاش کنند. بخش موقعیت‌یاب جهانی یا همان جی‌پی‌اس (GPS) در فراداده می‌تواند شامل عرض، طول و ارتفاع جغرافیایی باشد و حتی مکان دقیق کاربر را با دقت چند متر مشخص کند. برخی از دستگاه‌ها مانند آیفون‌های شرکت اپل (Apple) حتی جهت قرارگیری دوربین را نیز ثبت می‌کنند. علاوه بر مکان، اطلاعات دیگری نظیر زمان محلی ثبت عکس، زمان جهانی هماهنگ (UTC)، نام سازنده و مدل گوشی، نسخه نرم‌افزار و تنظیمات دوربین مانند سرعت شاتر و ایزو (ISO) نیز در این فایل‌ها ذخیره می‌شوند. از آنجا که این داده‌ها در تصویر نهایی قابل مشاهده نیستند، بسیاری از کاربران از حضور آن‌ها بی‌خبرند. برنامه دوربین گوشی‌ها تنها به ماهواره‌ها متکی نیست، بلکه از شبکه‌های سلولی، وای‌فای (Wi-Fi)، جی‌پی‌اس و بلوتوث (Bluetooth) برای محاسبه مختصات پیش از درج در عکس استفاده می‌کند. اگرچه این داده‌ها به برنامه‌هایی مانند گوگل فوتوز (Google Photos) اجازه می‌دهند گالری تصاویر را بر اساس مکان جستجو کنند، اما مشکل اینجاست که اطلاعات مذکور هنگام ارسال فایل اصلی باقی می‌مانند. برنامه‌های پیام‌رسان و شبکه‌های اجتماعی مانند واتس‌اپ (WhatsApp)، سیگنال (Signal) و مایکروسافت تیمز (Microsoft Teams) به طور خودکار این داده‌ها را حذف می‌کنند، اما ارسال عکس به عنوان سند (Document) یا استفاده از سرویس‌های ابری مانند گوگل درایو (Google Drive)، دراپ‌باکس (Dropbox) و وان‌درایو (OneDrive) باعث حفظ کامل فراداده می‌شود. برای بررسی وجود داده‌های مکانی در تصاویر، کاربران آیفون می‌توانند تصویر را در برنامه Photos باز کرده و به سمت بالا بکشند تا نقشه و مکان ثبت عکس را مشاهده کنند. کاربران اندروید نیز می‌توانند از طریق گوگل فوتوز یا گالری سامسونگ (Samsung) به همین اطلاعات دسترسی پیدا کنند. در رایانه‌های ویندوزی (Windows) و مک (Mac) نیز با بررسی ویژگی‌های فایل (Properties) یا ابزار Preview می‌توان به راحتی مختصات جغرافیایی را مشاهده کرد. بهترین راهکار برای مقابله با این مسئله، غیر فعال کردن دسترسی به مکان در تنظیمات دوربین گوشی است. در آیفون می‌توان از مسیر تنظیمات و بخش خدمات موقعیت مکانی (Location Services) دسترسی دوربین را روی گزینه هرگز (Never) قرار داد. در گوشی‌های اندرویدی نیز گزینه‌های مشابهی تحت عنوان تگ‌های مکانی (Location tags) یا ذخیره موقعیت (Save location) در تنظیمات دوربین وجود دارد. همچنین کاربران می‌توانند فراداده تصاویر قدیمی‌تر را از طریق ابزارهای داخلی گوشی یا رایانه ویرایش و حذف کنند تا امنیت و حریم خصوصی خود را حفظ نمایند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/how-your-phones-photos-reveal-your-location-through-metadata/l-intro-1796750756.jpg",
-      "status": "sent",
-      "title": "How your phone's photos reveal your location through metadata",
-      "summary": "Your coordinates are embedded into your photos, but you can wipe them clean.",
-      "display_title": "چگونه تصاویر گوشی هوشمند شما مکان دقیق‌تان را از طریق فراداده فاش می‌کنند",
-      "display_summary": "تصاویری که با گوشی‌های هوشمند ثبت می‌شوند حاوی اطلاعات پنهانی موسوم به فراداده (EXIF) هستند که جزئیات دقیقی مانند موقعیت جغرافیایی، زمان و مدل دستگاه را در خود ذخیره می‌کنند. کاربران می‌توانند با تغییر تنظیمات حریم خصوصی یا حذف این اطلاعات پیش از اشتراک‌گذاری، از افشای ناخواسته موقعیت مکانی خود جلوگیری کنند."
-    },
     {
       "key": "url:e00e5c849816c58ed70ef0da0f8503a07f0514192e411c92fc40e87886167d23",
       "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
@@ -9604,19 +9593,30 @@
       "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
       "display_title": "شرکت پالو آلتو نتورکس برای مقابله با تهدیدات سایبری مبتنی بر هوش مصنوعی، استارتاپ ترا سکوریتی را می‌خرد",
       "display_summary": "شرکت امنیت سایبری پالو آلتو نتورکس (Palo Alto Networks) اعلام کرد که استارتاپ اسرائیلی ترا سکوریتی (Terra Security) را با هدف بهبود قابلیت‌های دفاعی خود در برابر حملات سایبری مبتنی بر هوش مصنوعی خریداری می‌کند. این معامله که ارزش آن حدود ۵۵۰ میلیون دلار برآورد شده است، به سازمان‌ها کمک می‌کند تا پیش از سوءاستفاده مهاجمان، آسیب‌پذیری‌های شبکه خود را شناسایی و برطرف کنند."
+    },
+    {
+      "key": "url:09acdbf0a8232ff75887cba3c3cc47a8ed4065a70a3a37b27e24a47611035d6d",
+      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
+      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+      "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
+      "display_title": "توافق ۷۵ میلیون دلاری شرکت روبلاکس با دادستان کل تگزاس بر سر ایمنی کودکان",
+      "display_summary": "شرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند.",
+      "message": "<b>📰 توافق ۷۵ میلیون دلاری شرکت روبلاکس با دادستان کل تگزاس بر سر ایمنی کودکان</b>\n\nشرکت روبلاکس (Roblox) پذیرفته است که برای پایان دادن به دعوی حقوقی مطرح شده توسط کن پاکستون (Ken Paxton)، دادستان کل تگزاس (Texas)، مبلغ ۷۵ میلیون دلار پرداخت کند. این توافق همچنین شرکت را ملزم به اعمال تغییرات گسترده برای حفاظت از کودکان در برابر خطرات آنلاین و بهبود ابزارهای نظارتی می‌کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت روبلاکس (Roblox) در پی دعوی حقوقی مطرح‌شده از سوی کن پاکستون (Ken Paxton)، دادستان کل ایالت تگزاس (Texas)، توافق کرد که مبلغ ۷۵ میلیون دلار برای حل‌وفصل این پرونده پرداخت کند. این توافق که در آستانه کناره‌گیری این مقام قضایی اعلام شد، شامل تعهد شرکت به اجرای تغییرات اساسی برای حفاظت از کاربران کودک و نوجوان در این پلتفرم است. بر اساس جزئیات این توافق، شرکت روبلاکس (Roblox) موظف شده است علاوه بر پرداخت جریمه مالی، سیستم‌های نظارتی خود را برای مقابله با سوءاستفاده‌های جنسی، تلاش‌های مجرمانه برای ارتباط با کودکان و سایر خطرات آنلاین تقویت کند. همچنین این شرکت باید رویه‌های تأیید سن کاربران را بهبود ببخشد، محدودیت‌های ارتباطی میان کودکان و بزرگسالان را سخت‌گیرانه تر کند، محدودیت‌های پیش‌فرضی برای مدت‌زمان استفاده از صفحه نمایش برای کاربران زیر ۱۳ سال در نظر بگیرد و قابلیت‌های کنترل والدین را گسترش دهد. پرونده حقوقی کن پاکستون (Ken Paxton) علیه روبلاکس (Roblox) در نوامبر ۲۰۲۵ تشکیل شده بود. در آن زمان، دادستان کل تگزاس (Texas)، شرکت را متهم کرده بود که سودآوری تجاری را بر امنیت کودکان ترجیح داده و پلتفرم خود را در معرض محتوای نامناسب قرار داده است. این توافق در حالی حاصل می‌شود که نهادهای نظارتی دیگر در ایالات متحده آمریکا (United States) نیز فشارها بر این پلتفرم را افزایش داده‌اند. به عنوان مثال، کمیسیون تجارت فدرال (Federal Trade Commission) نیز اخیراً شکایتی علیه این شرکت ثبت کرده و ادعا نموده است که قابلیت‌های ایمنی و کنترل‌های والدین در این پلتفرم کارایی لازم را نداشته و به نوعی ادعاهای نادرست محسوب می‌شوند. در مقابل، مدیران روبلاکس (Roblox) ضمن رد این ادعاها اعلام کرده‌اند که این پلتفرم طی سال‌های گذشته اقدامات متعددی برای ایمنی کودکان، از جمله احراز هویت واقعی و محدود کردن پیام‌های مستقیم بر اساس رده‌های سنی انجام داده است و همچنان به همکاری با سیاست‌گذاران و نهادهای رگولاتوری برای ارتقای استانداردهای امنیتی ادامه خواهد داد. در پایان، توافق ۷۵ میلیون دلاری روبلاکس (Roblox) با ایالت تگزاس (Texas) نقطه عطفی در فشار نهادهای نظارتی آمریکا بر پلتفرم‌های بازی آنلاین برای ارتقای استانداردهای ایمنی کودکان به شمار می‌رود و شرکت‌ها را ناچار می‌سازد تدابیر سخت‌گیرانه‌تری را در زمینه صیانت از کاربران خردسال اتخاذ کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/l-intro-1798110259.jpg",
+      "status": "sent"
     }
   ],
   "pending_news": [
     {
-      "item_id": "9b36cb1347dd19a9d63e00887ba2a10c54522d125c8b19aae2b5fdc7bf8b5ad0",
-      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-      "summary": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+      "item_id": "c948b53531359b4955e161b6b991cb6bbb55b2d7756369909e303027a90b95b0",
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
       "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/spacex-says-it-throttled-ukraines-starlink-connection-due-to-unauthorized-drone-use/l-intro-1798098492.jpg",
-      "published_at": "2026-12-24T07:53:55+00:00",
+      "image_url": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg",
+      "published_at": "2026-12-24T09:29:46+00:00",
       "categories": [
-        "News"
+        "EVs & Transportation"
       ]
     }
   ]
