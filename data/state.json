@@ -1,20 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2292018/google-quietly-linking-phone-number-to-android-accounts/",
-    "https://www.engadget.com/2294278/why-wires-in-ethernet-cable-twisted-explained/",
-    "https://www.engadget.com/2294585/ken-kutaragi-father-of-playstation-sides-with-sony-physical-games/",
-    "https://www.engadget.com/2295366/engadget-review-recap-iphone-duo-rivian-r2-and-more/",
-    "https://www.engadget.com/2295856/peak-on-consoles-hockey-roguelites-and-other-new-indie-games-worth-checking-out/",
-    "https://www.engadget.com/2296019/openai-says-its-cutting-off-internet-access-for-frontier-model-training/",
-    "https://www.engadget.com/2296124/meta-delaying-controversial-business-terms-scraping-concerns/",
-    "https://www.engadget.com/2296211/the-uk-is-investing-134-million-into-an-ai-biosecurity-lab/",
-    "https://www.engadget.com/2296218/capcom-confirms-data-breach-that-affected-117-million-users/",
-    "https://www.engadget.com/2296222/xbox-game-pass-pick-which-features/",
-    "https://www.engadget.com/2296237/steam-rolls-out-personal-calendar-feature-that-constantly-updates-recommended-games/",
-    "https://www.engadget.com/2319193/unified-disney-plus-and-hulu-app-is-set-to-arrive-in-december/",
-    "https://www.engadget.com/2333625/check-old-kindle-for-updates/",
-    "https://www.engadget.com/2333660/think-mac-hacked-take-these-steps-immediately/",
     "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/",
     "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
     "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
@@ -5000,16 +4986,23 @@
     "c06808d19f450e947a58f8b4497ac6eb5bb9f1d165b02248d79c5de4fd9ff953",
     "c4c83428b2d20d0ab587695689249fd37fe32410e9cd1df4265e8eb76a624f1b",
     "c55d83455353b77f935f2a79d740356a2e491bf59d8a91c333a96f4232cc889c",
-    "d020cbd9539b435b49fa3d77e1764a48f40444e66f659666eb983ac76b5ea5ce"
+    "d020cbd9539b435b49fa3d77e1764a48f40444e66f659666eb983ac76b5ea5ce",
+    "270333355b2c0e2ed3c70356c2b95a75e4f1c3166b6b85d7edfab896ac322a65",
+    "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+    "21902cb42e2367e73b9e2e03bcb1872ee14c0e262ca8cf447e74d0fa7350fa13",
+    "923c556eb7478937d90a01e7c3c92f276194050b74cd9355ab36426175b55d86",
+    "https://www.engadget.com/2292018/google-quietly-linking-phone-number-to-android-accounts/",
+    "https://www.engadget.com/2294278/why-wires-in-ethernet-cable-twisted-explained/",
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "https://www.engadget.com/2294585/ken-kutaragi-father-of-playstation-sides-with-sony-physical-games/",
+    "https://www.engadget.com/2295366/engadget-review-recap-iphone-duo-rivian-r2-and-more/",
+    "https://www.engadget.com/2295856/peak-on-consoles-hockey-roguelites-and-other-new-indie-games-worth-checking-out/",
+    "https://www.engadget.com/2296019/openai-says-its-cutting-off-internet-access-for-frontier-model-training/",
+    "https://www.engadget.com/2296124/meta-delaying-controversial-business-terms-scraping-concerns/",
+    "https://www.engadget.com/2296211/the-uk-is-investing-134-million-into-an-ai-biosecurity-lab/"
   ],
   "published_stories": [
-    {
-      "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
-      "summary": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
-      "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/",
-      "display_title": "شرکت ای‌بی (eBay) حراج صد میلیون دلاری آرشیو گیم اینفورمر (Game Informer Vault) توسط گیم‌استاپ (GameStop) را متوقف کرد",
-      "display_summary": "شرکت ای‌بی (eBay) حراج جنجالی و صد میلیون دلاری آرشیو تاریخی مجله گیم اینفورمر (Game Informer) توسط شرکت گیم‌استاپ (GameStop) را به دلیل نقض قوانین حذف کرد. این تصمیم پس از اعتراضات گسترده فعالان صنعت بازی و مدیران پیشین این نشریه اتخاذ شد که این مجموعه را گنجینه‌ای از تاریخ بازی‌های ویدیویی می‌دانند."
-    },
     {
       "title": "How to get your Apple Music Replay 2026",
       "summary": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
@@ -8502,31 +8495,16 @@
       "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "display_title": "تست نوشیدنی ۳۰۰ دلاری آدام موسری؛ آیا نسخه پیچیده این کوکتل ارزش امتحان کردن را دارد؟",
       "display_summary": "آدام موسری (Adam Mosseri)، مدیر اینستاگرام (Instagram)، اخیراً دستورالعمل متفاوتی برای کوکتل کلاسیک نِگرونی منتشر کرده که شامل هفت ترکیب مختلف است و هیچ شباهتی به نسخه سنتی ندارد. یک خبرنگار حوزه فناوری با استفاده از دستیار هوش مصنوعی متا (Meta) تمام مواد اولیه این نوشیدنی گران‌قیمت را تهیه کرده و طعم آن را مورد ارزیابی قرار داده است."
+    },
+    {
+      "title": "Common reasons your iPhone battery can drain while charging",
+      "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
+      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+      "display_title": "دلایل رایج تخلیه شارژ باتری آیفون در هنگام اتصال به شارژر",
+      "display_summary": "بسیاری از کاربران آیفون (iPhone) ممکن است متوجه شده باشند که دستگاه‌شان حتی در زمان اتصال به شارژر نیز درصد باتری از دست می‌دهد. این پدیده معمولاً به دلایلی همچون استفاده از کلیدهای شارژ ضعیف، اجرای برنامه‌های سنگین یا داغ شدن بیش از حد دستگاه رخ می‌دهد."
     }
   ],
   "outbox": [
-    {
-      "key": "url:a33bb39b37eb569752150aadf9db130fb3ccfbd6c0ff86d690407f84b7782c76",
-      "url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
-      "message": "<b>📰 ۵ نشانه کلیدی که به شما می‌گوید دوربین نظارتی خانه (Home Security Camera) نیاز به تعویض دارد</b>\n\nدوربین‌های نظارتی خانگی عمر مفیدی بین ۵ تا ۱۰ سال دارند و با گذشت زمان دچار افت کیفیت، مشکلات سخت‌افزاری و آسیب‌پذیری‌های امنیتی می‌شوند. قطع مکرر اتصال، تصاویر تار در شب، از دست رفتن رکوردها، آسیب‌های فیزیکی و پایان پشتیبانی نرم‌افزاری از مهم‌ترین نشانه‌های زمان تعویض این تجهیزات است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>دوربین‌های نظارتی خانگی (Home Security Camera) نقش مهمی در بازدارندگی مجرمان و نظارت بر رفت‌وآمدها دارند؛ اما مانند هر فناوری دیگری عمر مفیدی دارند که معمولاً بین ۵ تا ۱۰ سال تخمین زده می‌شود. با گذشت زمان، قطعات فرسوده شده و دستگاه کارایی خود را از دست می‌دهد. در ادامه به بررسی ۵ نشانه کلیدی می‌پردازیم که هشدار می‌دهند سیستم حفاظتی شما دیگر کارایی لازم را ندارد و نیازمند تعویض است. اولین نشانه، قطع مکرر اتصال به شبکه یا مشکلات تغذیه است. اگر دوربین شما مدام از دسترس خارج می‌شود یا فریم‌های ویدئویی فریز می‌شوند، نخست باید سیگنال وای‌فای (Wi-Fi) را بررسی کنید. با این حال، در دوربین‌های قدیمی که باتری آن‌ها قابل تعویض نیست، فرسودگی باتری پس از سال‌ها کارکرد مداوم به معنای پایان عمر مفید دستگاه خواهد بود. دومین نشانه، افت شدید کیفیت تصویر و ناتوانی در تشخیص چهره است. لنزهای قدیمی در مواجهه با شرایط جوی آسیب می‌بینند و پوشش رویی آن‌ها کدر می‌شود. همچنین قابلیت دید در شب در بسیاری از مدل‌های ارزان‌قیمت یا قدیمی با ضعف جدی روبه‌روست و سنسورها در تاریکی نمی‌توانند جزئیات چهره را ثبت کنند که در زمان وقوع حادثه ارزش مستندات را به شدت کاهش می‌دهد. سومین مشکل، مفقود شدن لحظات حساس و نقص در ذخیره‌سازی است. اگر ویدئوهای ضبط‌شده تحویل بسته‌های پستی یا ترددها را نشان نمی‌دهند یا کلیپ‌ها پخش نمی‌شوند، احتمالاً حافظه داخلی یا کارت حافظه (Memory Card) آسیب دیده است. اگر با تعویض کارت حافظه مشکل برطرف نشد، خود دستگاه دچار نقص فنی شده است. چهارمین نشانه، فرسودگی و آسیب‌های فیزیکی بدنه است. دوربین‌های فضای باز روزانه در معرض تابش آفتاب، باران و سرما قرار دارند. با گذشت زمان پلاستیک بدنه زرد و ترد می‌شود، وازرهای آب‌بندی خاصیت خود را از دست می‌دهند و نفوذ رطوبت به داخل برد الکترونیکی (PCB) موجب خرابی کامل دستگاه می‌شود. پنجمین و مهم‌ترین دلیل، پایان به‌روزرسانی‌های امنیتی است. دوربین‌های هوشمند مدرن به اینترنت متصل هستند و توقف پشتیبانی سازنده به معنای باقی ماندن آسیب‌پذیری‌های امنیتی بدون وصله (Patch) است. این موضوع نه تنها حریم خصوصی شما را به خطر می‌اندازد، بلکه راه نفوذی برای هکرها به سایر دستگاه‌های متصل به شبکه وای‌فای خانگی فراهم می‌کند. شرکت‌هایی مانند گوگل (Google) با پروژه دراپ‌کم (Dropcam) و وایز (Wyze) سابقه کنار گذاشتن محصولات قدیمی به دلیل همین چالش‌ها را دارند. در نهایت، اگر دوربین شما در انجام وظیفه اصلی خود یعنی نظارت قابل اعتماد و ایمن دچار مشکل شده است، زمان آن رسیده که با یک مدل جدیدتر و به‌روزتر جایگزین شود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg",
-      "status": "sent",
-      "title": "5 signs you need to replace your home security camera",
-      "summary": "Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.",
-      "display_title": "۵ نشانه کلیدی که به شما می‌گوید دوربین نظارتی خانه (Home Security Camera) نیاز به تعویض دارد",
-      "display_summary": "دوربین‌های نظارتی خانگی عمر مفیدی بین ۵ تا ۱۰ سال دارند و با گذشت زمان دچار افت کیفیت، مشکلات سخت‌افزاری و آسیب‌پذیری‌های امنیتی می‌شوند. قطع مکرر اتصال، تصاویر تار در شب، از دست رفتن رکوردها، آسیب‌های فیزیکی و پایان پشتیبانی نرم‌افزاری از مهم‌ترین نشانه‌های زمان تعویض این تجهیزات است."
-    },
-    {
-      "key": "url:b02bc76948f820bdcf521b0784f7531c9eda25ce1fc68bdf2f5793ab7e5b593f",
-      "url": "https://www.engadget.com/2345414/how-to-clear-chrome-browser-cache/",
-      "message": "<b>📰 آموزش پاکسازی حافظه پنهان در مرورگر گوگل کروم (Google Chrome) و پیامدهای آن</b>\n\nحافظه پنهان یا همان کش در مرورگر گوگل کروم (Google Chrome) با ذخیره داده‌های وب‌سایت‌ها به بارگذاری سریع‌تر صفحات کمک می‌کند، اما انباشت بیش از حد آن می‌تواند سرعت سیستم را کاهش دهد. در این گزارش به بررسی نحوه پاکسازی این حافظه در رایانه‌ها و دستگاه‌های موبایل و تأثیرات آن پرداخته شده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>حافظه پنهان یا کش (Cache) در مرورگر گوگل کروم (Google Chrome) ابزاری کارآمد است که با ذخیره‌سازی موقت داده‌های وب‌سایت‌ها، سرعت بارگذاری صفحات را در بازدیدهای مکرر افزایش می‌دهد. با این حال، انباشته شدن حجم زیادی از این اطلاعات موقت می‌تواند برعکس عمل کرده و باعث کندی عملکرد مرورگر یا بروز اختلال در بارگذاری برخی تارنماها شود. ### حافظه پنهان چه زمانی مشکل‌ساز می‌شود؟ هنگامی که مرورگر فایل‌های موقت مانند تصاویر، اسکریپت‌ها و برگه‌های سبک (Stylesheets) را برای مدت طولانی نگه می‌دارد، حجم داده‌های ذخیره‌شده افزایش می‌یابد. این پدیده گاهی اوقات موجب بروز خطاهای نمایشی، به روز نشدن محتوای صفحات و حتی کندی کلی سیستم می‌شود. پاکسازی این اطلاعات به تخلیه فضای ذخیره‌سازی و رفع بسیاری از مشکلات رایج کمک می‌کند. ### نحوه پاکسازی کش در رایانه برای حذف حافظه پنهان در نسخه‌های دسکتاپ گوگل کروم (Google Chrome)، کاربران باید مراحل زیر را دنبال کنند: ۱. مرورگر را باز کرده و روی سه نقطه عمودی در گوشه بالا و سمت راست کلیک کنید. ۲. گزینه تنظیمات یا همان Settings را انتخاب کنید. ۳. از منوی سمت چپ، بخش حریم خصوصی و امنیت (Privacy and security) را باز کرده و روی گزینه حذف داده‌های مرورگر (Delete browsing data) کلیک کنید. ۴. در پنجره باز شده، گزینه تصاویر و فایل‌های ذخیره‌شده (Cached images and files) را انتخاب کرده و عملیات را تأیید کنید. کاربران سیستم‌عامل مک (Mac) همچنین می‌توانند مستقیماً از منوی سه‌نقطه‌ای به بخش حذف داده‌های مرورگر دسترسی پیدا کنند. ### نحوه پاکسازی کش در تلفن همراه این فرآیند در گوشی‌های هوشمند نیز مشابه رایانه‌ها است. در دستگاه‌های اندرویدی (Android)، سه‌نقطه در گوشه بالا و راست و در دستگاه‌های مبتنی بر سیستم‌عامل آی‌او‌اس (iOS)، این دکمه در گوشه پایین و راست قرار دارد. کاربران پس از ورود به بخش تنظیمات (Settings) و سپس حریم خصوصی و امنیت (Privacy and security)، می‌توانند داده‌های مرورگر را پاکسازی کنند. کاربران اندروید (Android) همچنین این امکان را دارند که از طریق تنظیمات اصلی گوشی و بخش مدیریت برنامه‌ها، حافظه پنهان کروم (Google Chrome) را پاک کنند. ### اقدامات تکمیلی در صورت تداوم مشکلات اگر پاکسازی حافظه پنهان مشکل کندی مرورگر را برطرف نکرد، ممکن است نیاز باشد کوکی‌ها (Cookies) و تاریخچه مرورگر نیز پاک شوند. البته باید توجه داشت که حذف کوکی‌ها باعث خروج کاربر از حساب‌های کاربری‌اش در وب‌سایت‌های مختلف خواهد شد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/how-to-clear-your-browser-cache-on-google-chrome-and-what-happens-when-you-do/l-intro-1797025017.jpg",
-      "status": "sent",
-      "title": "How to clear your browser cache on Google Chrome and what happens when you do?",
-      "summary": "Cache helps speed up browsing by saving webpage data on your device, but hanging onto too much of it can slow things down. Here's how to clear it on Chrome.",
-      "display_title": "آموزش پاکسازی حافظه پنهان در مرورگر گوگل کروم (Google Chrome) و پیامدهای آن",
-      "display_summary": "حافظه پنهان یا همان کش در مرورگر گوگل کروم (Google Chrome) با ذخیره داده‌های وب‌سایت‌ها به بارگذاری سریع‌تر صفحات کمک می‌کند، اما انباشت بیش از حد آن می‌تواند سرعت سیستم را کاهش دهد. در این گزارش به بررسی نحوه پاکسازی این حافظه در رایانه‌ها و دستگاه‌های موبایل و تأثیرات آن پرداخته شده است."
-    },
     {
       "key": "url:bc0a9840c5fe51e1fc77ebe752e784fa414f8c53883f89ae46f21e5df94ed35b",
       "url": "https://www.engadget.com/2345412/what-little-satellite-icon-means-iphone/",
@@ -9597,52 +9575,38 @@
     {
       "key": "url:2cd0c62e6691e64f4ad087c6cbf025e65b02fbf2a8a714b6140f94650082463d",
       "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "message": "<b>📰 تست نوشیدنی ۳۰۰ دلاری آدام موسری؛ آیا نسخه پیچیده این کوکتل ارزش امتحان کردن را دارد؟</b>\n\nآدام موسری (Adam Mosseri)، مدیر اینستاگرام (Instagram)، اخیراً دستورالعمل متفاوتی برای کوکتل کلاسیک نِگرونی منتشر کرده که شامل هفت ترکیب مختلف است و هیچ شباهتی به نسخه سنتی ندارد. یک خبرنگار حوزه فناوری با استفاده از دستیار هوش مصنوعی متا (Meta) تمام مواد اولیه این نوشیدنی گران‌قیمت را تهیه کرده و طعم آن را مورد ارزیابی قرار داده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کوکتل نگرونی (Negroni) یکی از مشهورترین و در عین حال ساده‌ترین نوشیدنی‌های جهان است که به‌طور سنتی با سه ترکیب به نسبت‌های مساوی شامل جین (gin)، ورموت شیرین (sweet vermouth) و کامپاری (Campari) تهیه می‌شود. اما «آدام موسری (Adam Mosseri)»، مدیر بخش اینستاگرام (Instagram) در شرکت متا (Meta)، در اوایل سال جاری میلادی دستورالعمل شخصی و متفاوتی از این نوشیدنی را به اشتراک گذاشت که حاوی هفت ماده مختلف است و نامی از کامپاری در آن دیده نمی‌شود. انتشار این دستورالعمل عجیب و طولانی، کنجکاوی بسیاری از علاقه‌مندان، از جمله «الیسون جانسون (Allison Johnson)»، خبرنگار وب‌سایت «ورج (The Verge)» را برانگیخت تا در نهایت در ماه دسامبر تصمیم بگیرد این نسخه پیچیده را شخصاً امتحان کند. برای تهیه این نوشیدنی گران‌قیمت که هزینه مواد اولیه آن با احتساب مالیات ایالتی به بیش از ۳۰۰ دلار می‌رسد، خبرنگار ورج از دستیار هوش مصنوعی متا (Meta AI agent) برای یافتن و سفارش اقلام مورد نیاز از یک فروشگاه محلی استفاده کرد. این دستورالعمل غیرمعمول شامل مواردی همچون ورموت شیرین و خشک، مقدار بیشتری جین، نوشیدنی تلخ «بروت آمریکانو (Bruto Americano)»، و ترکیباتی نظیر «گراند کلاسیکو (Grand Classico)» و «چاینا-چاینا (China-China)» است. همچنین در این نسخه از جین خاص «اولد راج (Old Raj)» که با زعفران طعم‌دار شده و مقداری بیتِرز پرتقال (orange bitters) استفاده شده است. اگرچه پرداخت حدود ۳۰۰ دلار برای تهیه مواد اولیه یک کوکتل تصمیمی تعجب‌آور به نظر می‌رسد و هوش مصنوعی متا نیز در حین ثبت سفارش با طعنه به قیمت بالای آن اشاره کرد، اما نتیجه نهایی شگفت‌انگیز بود. برخلاف رنگ قرمز یاقوتی نگرونی سنتی، این نوشیدنی رنگ کهربایی گرمی داشت و طعم آن بسیار پیچیده‌تر، گلی‌تر و یادآور قدم زدن در طبیعت بود. این نوشیدنی اگرچه بیشتر برای کسانی جذاب است که تجربه زیادی در نوشیدن نسخه‌های کلاسیک نگرونی دارند، اما نشان داد که گاهی ایجاد تغییرات خلاقانه در فرمول‌های قدیمی می‌تواند نتایج جالب و لذت‌بخشی به همراه داشته باشد؛ هرچند تهیه تک‌تک این بطری‌ها با هزینه‌های گزاف گزینه‌ای منطقی برای همه نخواهد بود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all",
+      "status": "sent",
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
       "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
       "display_title": "تست نوشیدنی ۳۰۰ دلاری آدام موسری؛ آیا نسخه پیچیده این کوکتل ارزش امتحان کردن را دارد؟",
-      "display_summary": "آدام موسری (Adam Mosseri)، مدیر اینستاگرام (Instagram)، اخیراً دستورالعمل متفاوتی برای کوکتل کلاسیک نِگرونی منتشر کرده که شامل هفت ترکیب مختلف است و هیچ شباهتی به نسخه سنتی ندارد. یک خبرنگار حوزه فناوری با استفاده از دستیار هوش مصنوعی متا (Meta) تمام مواد اولیه این نوشیدنی گران‌قیمت را تهیه کرده و طعم آن را مورد ارزیابی قرار داده است.",
-      "message": "<b>📰 تست نوشیدنی ۳۰۰ دلاری آدام موسری؛ آیا نسخه پیچیده این کوکتل ارزش امتحان کردن را دارد؟</b>\n\nآدام موسری (Adam Mosseri)، مدیر اینستاگرام (Instagram)، اخیراً دستورالعمل متفاوتی برای کوکتل کلاسیک نِگرونی منتشر کرده که شامل هفت ترکیب مختلف است و هیچ شباهتی به نسخه سنتی ندارد. یک خبرنگار حوزه فناوری با استفاده از دستیار هوش مصنوعی متا (Meta) تمام مواد اولیه این نوشیدنی گران‌قیمت را تهیه کرده و طعم آن را مورد ارزیابی قرار داده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کوکتل نگرونی (Negroni) یکی از مشهورترین و در عین حال ساده‌ترین نوشیدنی‌های جهان است که به‌طور سنتی با سه ترکیب به نسبت‌های مساوی شامل جین (gin)، ورموت شیرین (sweet vermouth) و کامپاری (Campari) تهیه می‌شود. اما «آدام موسری (Adam Mosseri)»، مدیر بخش اینستاگرام (Instagram) در شرکت متا (Meta)، در اوایل سال جاری میلادی دستورالعمل شخصی و متفاوتی از این نوشیدنی را به اشتراک گذاشت که حاوی هفت ماده مختلف است و نامی از کامپاری در آن دیده نمی‌شود. انتشار این دستورالعمل عجیب و طولانی، کنجکاوی بسیاری از علاقه‌مندان، از جمله «الیسون جانسون (Allison Johnson)»، خبرنگار وب‌سایت «ورج (The Verge)» را برانگیخت تا در نهایت در ماه دسامبر تصمیم بگیرد این نسخه پیچیده را شخصاً امتحان کند. برای تهیه این نوشیدنی گران‌قیمت که هزینه مواد اولیه آن با احتساب مالیات ایالتی به بیش از ۳۰۰ دلار می‌رسد، خبرنگار ورج از دستیار هوش مصنوعی متا (Meta AI agent) برای یافتن و سفارش اقلام مورد نیاز از یک فروشگاه محلی استفاده کرد. این دستورالعمل غیرمعمول شامل مواردی همچون ورموت شیرین و خشک، مقدار بیشتری جین، نوشیدنی تلخ «بروت آمریکانو (Bruto Americano)»، و ترکیباتی نظیر «گراند کلاسیکو (Grand Classico)» و «چاینا-چاینا (China-China)» است. همچنین در این نسخه از جین خاص «اولد راج (Old Raj)» که با زعفران طعم‌دار شده و مقداری بیتِرز پرتقال (orange bitters) استفاده شده است. اگرچه پرداخت حدود ۳۰۰ دلار برای تهیه مواد اولیه یک کوکتل تصمیمی تعجب‌آور به نظر می‌رسد و هوش مصنوعی متا نیز در حین ثبت سفارش با طعنه به قیمت بالای آن اشاره کرد، اما نتیجه نهایی شگفت‌انگیز بود. برخلاف رنگ قرمز یاقوتی نگرونی سنتی، این نوشیدنی رنگ کهربایی گرمی داشت و طعم آن بسیار پیچیده‌تر، گلی‌تر و یادآور قدم زدن در طبیعت بود. این نوشیدنی اگرچه بیشتر برای کسانی جذاب است که تجربه زیادی در نوشیدن نسخه‌های کلاسیک نگرونی دارند، اما نشان داد که گاهی ایجاد تغییرات خلاقانه در فرمول‌های قدیمی می‌تواند نتایج جالب و لذت‌بخشی به همراه داشته باشد؛ هرچند تهیه تک‌تک این بطری‌ها با هزینه‌های گزاف گزینه‌ای منطقی برای همه نخواهد بود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all",
+      "display_summary": "آدام موسری (Adam Mosseri)، مدیر اینستاگرام (Instagram)، اخیراً دستورالعمل متفاوتی برای کوکتل کلاسیک نِگرونی منتشر کرده که شامل هفت ترکیب مختلف است و هیچ شباهتی به نسخه سنتی ندارد. یک خبرنگار حوزه فناوری با استفاده از دستیار هوش مصنوعی متا (Meta) تمام مواد اولیه این نوشیدنی گران‌قیمت را تهیه کرده و طعم آن را مورد ارزیابی قرار داده است."
+    },
+    {
+      "key": "url:270333355b2c0e2ed3c70356c2b95a75e4f1c3166b6b85d7edfab896ac322a65",
+      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+      "title": "Common reasons your iPhone battery can drain while charging",
+      "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
+      "display_title": "دلایل رایج تخلیه شارژ باتری آیفون در هنگام اتصال به شارژر",
+      "display_summary": "بسیاری از کاربران آیفون (iPhone) ممکن است متوجه شده باشند که دستگاه‌شان حتی در زمان اتصال به شارژر نیز درصد باتری از دست می‌دهد. این پدیده معمولاً به دلایلی همچون استفاده از کلیدهای شارژ ضعیف، اجرای برنامه‌های سنگین یا داغ شدن بیش از حد دستگاه رخ می‌دهد.",
+      "message": "<b>📰 دلایل رایج تخلیه شارژ باتری آیفون در هنگام اتصال به شارژر</b>\n\nبسیاری از کاربران آیفون (iPhone) ممکن است متوجه شده باشند که دستگاه‌شان حتی در زمان اتصال به شارژر نیز درصد باتری از دست می‌دهد. این پدیده معمولاً به دلایلی همچون استفاده از کلیدهای شارژ ضعیف، اجرای برنامه‌های سنگین یا داغ شدن بیش از حد دستگاه رخ می‌دهد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اگرچه آیفون‌های مدرن (Modern iPhones) امروزی به باتری‌های باکیفیت و فناوری شارژ سریع مجهز هستند، اما گاهی اوقات کاربران با پدیده عجیبی روبه‌رو می‌شوند: کم شدن درصد باتری در حالی که گوشی به شارژر متصل است. این موضوع لزوماً به معنای خرابی سخت‌افزاری دستگاه نیست، بلکه به نحوه مصرف انرژی گوشی مربوط می‌شود. هنگامی که آیفون (iPhone) به برق متصل است، فرایند مصرف انرژی متوقف نمی‌شود. چنانچه پردازنده یا صفحه نمایش دستگاه انرژی بیشتری نسبت به توان خروجی شارژر مصرف کنند، باتری ناچار است این کسری را جبران کند که نتیجه آن تخلیه شارژ به جای شارژ شدن است. یکی از دلایل اصلی این مشکل، استفاده از کلید شارژ یا کابل نامناسب است. آیفون‌های جدید برای شارژ بهینه به توان بالاتری نیاز دارند؛ در حالی که کلیدهای شارژ قدیمی ۵ واتی (5W) که برای دستگاه‌های قدیمی‌تر طراحی شده بودند، توان کافی برای تامین انرژی گوشی‌های امروزی را ندارند. در حال حاضر، اپل (Apple) آداپتورهای ۲۰ واتی (20W) را به عنوان گزینه پایه ارائه می‌دهد و مدل‌های جدیدتر حتی از توان‌های بالاتر نیز پشتیبانی می‌کنند. علاوه بر توان شارژر، نوع استفاده از گوشی نیز تاثیر مستقیم دارد. اجرای بازی‌های سه‌بعدی سنگین، برنامه‌های دوربین، مسیریاب‌های GPS و استفاده از قابلیت کارپلی (CarPlay) در خودروهایی با درگاه‌های USB ضعیف، انرژی فراوانی مصرف می‌کنند و باعث کندی یا معکوس شدن روند شارژ می‌شوند. عامل مهم دیگر، افزایش دماست. اگر آیفون (iPhone) بیش از حد داغ شود، سیستم به صورت خودکار جریان برق را قطع می‌کند تا دستگاه خنک شود. برای حل این مشکل، کاربران سیستم‌عامل آی‌اواس (iOS) می‌توانند با مراجعه به بخش تنظیمات باتری در برنامه تنظیمات (Settings)، هشدار مربوط به شارژر کند یا ناسازگار را مشاهده کنند. استفاده از آداپتورهای مدرن مجهز به فناوری توان‌رسانی یو‌اس‌بی-سی (USB-C Power Delivery)، خودداری از استفاده سنگین از گوشی هنگام شارژ و به‌روزرسانی سیستم‌عامل از راهکارهای اصلی رفع این مشکل به شمار می‌روند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/common-reasons-your-iphone-battery-can-drain-while-charging/l-intro-1797967332.jpg",
       "status": "sent"
+    },
+    {
+      "key": "url:c1af029e081422857f7041a59688ed7182be4b5faedd6d181b79678181f8ba83",
+      "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+      "title": "X's free users can now post long-form articles",
+      "summary": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
+      "display_title": "کاربران رایگان شبکه اجتماعی ایکس (X) اکنون می‌توانند مقالات طولانی منتشر کنند",
+      "display_summary": "شبکه اجتماعی ایکس (X) قابلیت انتشار مقالات و نوشته‌های طولانی را برای تمامی کاربران رایگان خود فعال کرد. این ویژگی که پیش‌تر تنها در انحصار مشترکین پولی و سازمان‌های تاییدشده بود، با رابط کاربری جدیدی برای سیستم‌عامل آی‌اواس (iOS) ارائه شده است.",
+      "message": "<b>📰 کاربران رایگان شبکه اجتماعی ایکس (X) اکنون می‌توانند مقالات طولانی منتشر کنند</b>\n\nشبکه اجتماعی ایکس (X) قابلیت انتشار مقالات و نوشته‌های طولانی را برای تمامی کاربران رایگان خود فعال کرد. این ویژگی که پیش‌تر تنها در انحصار مشترکین پولی و سازمان‌های تاییدشده بود، با رابط کاربری جدیدی برای سیستم‌عامل آی‌اواس (iOS) ارائه شده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>روزهای محدودیت کاراکتر در شبکه اجتماعی توییتر (Twitter) که کاربران را ناچار می‌کرد افکار خود را در قالب جملات کوتاه بیان کنند، اکنون به خاطره‌ای دور تبدیل شده است. بر اساس تازه‌ترین اخبار حوزه فناوری، شبکه اجتماعی ایکس (X) تصمیم گرفته است تا قابلیت انتشار مقالات و نوشته‌های طولانی را از انحصار مشترکین پولی خارج کرده و آن را در اختیار تمامی کاربران رایگان قرار دهد. این تغییر مهم توسط «مریدول سینگای (Mridul Singhai)»، از مهندسان محصول شرکت ایکس (X)، اعلام شد. تا پیش از این، قابلیت انتشار مقالات طولانی که در سال ۲۰۲۴ معرفی شده بود، تنها برای سازمان‌های تاییدشده و مشترکین اشتراک ویژه پریمیوم‌پلاس (Premium+) با هزینه ماهانه ۴۰ دلار یا سالانه ۳۹۵ دلار دسترس‌پذیر بود. با تصمیم جدید مدیریت این پلتفرم، تمامی کاربران بدون نیاز به خرید اشتراک می‌توانند از این امکان بهره‌مند شوند. مطابق با ضوابط رسمی شبکه اجتماعی ایکس (X)، مقالات و پست‌های طولانی می‌توانند شامل متن، تصویر، تصاویر متحرک گیف (GIF) و ویدیو باشند و محدودیت حجم آن‌ها تا ۲۵ هزار کاراکتر تعیین شده است. این میزان معادل ۳ هزار تا ۵ هزار واژه است که فضایی کافی برای نگارش یک مقاله مفصل یا داستان کوتاه فراهم می‌کند. با این حال، در بررسی‌های اولیه ابزار ویرایش متن این پلتفرم، سقف بالاتری تا ۱۰۰ هزار کاراکتر نیز مشاهده شده است. همزمان با این تغییر، «مریدول سینگای (Mridul Singhai)» از بازطراحی کامل بخش نمایشگر مقالات و همچنین ارائه یک ویرایشگر بومی برای کاربران سیستم‌عامل آی‌اواس (iOS) خبر داد. این ابزار جدید به کاربران آیفون (iPhone) اجازه می‌دهد تا نوشته‌های طولانی خود را با دقت و راحتی بیشتری ویرایش و قالب‌بندی کنند. شرکت ایکس (X) اعلام کرده است که نسخه اندروید (Android) این ابزارها نیز در آینده نزدیک عرضه خواهد شد. در مجموع، این اقدام گامی تازه در جهت تغییر ساختار محتوایی شبکه اجتماعی ایکس (X) به شمار می‌رود و به کاربران عادی اجازه می‌دهد تا تحلیل‌ها و مقالات مبسوط‌تری را در این بستر به اشتراک بگذارند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
+      "status": "pending"
     }
   ],
   "pending_news": [
-    {
-      "item_id": "21902cb42e2367e73b9e2e03bcb1872ee14c0e262ca8cf447e74d0fa7350fa13",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all",
-      "published_at": "2026-12-25T12:00:00+00:00",
-      "categories": [
-        "AI",
-        "Business",
-        "Culture",
-        "Entertainment",
-        "Internet Culture",
-        "Nvidia",
-        "Policy",
-        "Politics",
-        "Tech"
-      ]
-    },
-    {
-      "item_id": "923c556eb7478937d90a01e7c3c92f276194050b74cd9355ab36426175b55d86",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all",
-      "published_at": "2026-12-25T12:00:00+00:00",
-      "categories": [
-        "Cars",
-        "Policy",
-        "Report",
-        "Transportation",
-        "Volkswagen"
-      ]
-    },
     {
       "item_id": "c1af029e081422857f7041a59688ed7182be4b5faedd6d181b79678181f8ba83",
       "title": "X's free users can now post long-form articles",
