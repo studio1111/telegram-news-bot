@@ -1,10 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/",
-    "https://www.theverge.com/ai-artificial-intelligence/1017906/jack-dorsey-block-dessa-ai-voice-speech",
-    "161dec5df984ae52549dca8f538fdab8c2fd0df05b6d11074d5ff70a82357a14",
-    "2f1e7c098275e2fd4a0daa9de40281ade8b8a98c445ca58394e44c056e17816e",
     "2fa02b78bc5d578d066e88dda902f062df348da961c0d0922e822e5825b9e47d",
     "32912eda73dfbb0d05d2f1f296895abffe98d2fd5b51873422900b9323ee78e1",
     "37cad53e3fc2bf1c04a878e3227d87eef77c0caa3fe7faa2af0af522550bb867",
@@ -5000,7 +4996,11 @@
     "https://www.engadget.com/2296211/the-uk-is-investing-134-million-into-an-ai-biosecurity-lab/",
     "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
     "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro/",
-    "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/"
+    "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/",
+    "3f91592439d63304c798189bbd737fca2af6342fc11ec7e17ee34526882f0657",
+    "ab0b4e617a72e679b74820959fdb6317a1a6c6a32481728790d789de039f9129",
+    "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+    "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/"
   ],
   "published_stories": [
     {
@@ -9606,18 +9606,5 @@
       "display_summary": "شبکه اجتماعی ایکس (X) قابلیت انتشار مقالات و نوشته‌های طولانی را برای تمامی کاربران رایگان خود فعال کرد. این ویژگی که پیش‌تر تنها در انحصار مشترکین پولی و سازمان‌های تاییدشده بود، با رابط کاربری جدیدی برای سیستم‌عامل آی‌اواس (iOS) ارائه شده است."
     }
   ],
-  "pending_news": [
-    {
-      "item_id": "ab0b4e617a72e679b74820959fdb6317a1a6c6a32481728790d789de039f9129",
-      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
-      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/heres-how-much-applecare-cost-in-2020-vs-2026/l-intro-1797103241.jpg",
-      "published_at": "2026-12-25T17:45:00+00:00",
-      "categories": [
-        "Apple"
-      ]
-    }
-  ]
+  "pending_news": []
 }
