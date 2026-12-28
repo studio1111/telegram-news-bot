@@ -1,30 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2312487/new-york-will-independently-test-ai-models/",
-    "https://www.engadget.com/2312808/how-to-get-ipad-siri-camera-upgrade-early/",
-    "https://www.engadget.com/2312864/meta-warns-some-of-its-ai-glasses-may-get-too-warm-if-they-get-wet/",
-    "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
-    "01b8a5492c23a99d903d6a66c342f51972f5ef9fc1c2691682c1cedb59a5aec6",
-    "025fb2b67141a6f6fe07f5075ce6572bc5f3e5d94263d21723c06439b1f43cf7",
-    "0f0e6fc9cc2da4fca89bdf8b6ec27b5b83408607afd99cff781425d00ae54218",
-    "10fe7f83b9de4e336dd7f2dab02df995b19c76abc079376eda1e5554ddc99bd6",
-    "11a56e1c490eac0ef3a766656ae5209fc58a8a723193872ce3ec8c2ef9a6ea33",
-    "12e40022da080040fa0bd628bc099b879ae1be8092877f60885973091e36c475",
-    "13c05cf93eb45ed16d54f892ad2c4a8faccd3d79d2ac315de072f721efcb0390",
-    "158f2968f5eea681bd7a451a307033adf2c88593a2ee0d106a573516127de586",
-    "18f48672a0c1276d5178d15e7099453151eb32cb2b27b23190280f6bde5cf31b",
-    "1979c378d63076d8232e1afeea9045b10c34606a6283e23fc2ddb910b61543a7",
-    "1af9f3a7603c9edbbc8bb45790f69c639deb4be6cb87de84b5f155cadd99a402",
-    "1cddf2f54f4a73a0fd6ee0e6130cda9ab35518ca5e0437e1185d5d786c311ab7",
-    "1ce7f8118628e047d5a06a3c510290390a54fbea973865ad8d00828f09db3a97",
-    "210839a04786d8e50fbd631fd737ae01ddc137789456fd901519c24009d9395d",
-    "211c0b71815097a22e91d8c74c60346beb5f2d687c5ff8900d736d9c4c1245ad",
-    "235c1719e11b153220af153e4f36a7ff4d460890c76b8b6bf73416a1335afa46",
-    "240365f53a58ab7ccfb166b0002f5c1aaa790ad3a751f575f76b0e691b3461bf",
-    "264b125e10aa07bce10b0c7a37bc63c9703e0fece2d0c679209998be68e9e3b5",
-    "2d5dda8794a8356fd553cf590adca07e8c8639c39c213ea9a69f2603d79c976a",
-    "2f6401a5538b7c541a9f10090d57f248f6747fc87b741a94a08ef37bbae53cde",
     "https://www.engadget.com/2312947/nvidia-shareholders-are-suing-the-company-and-ceo-jensen-huang/",
     "https://www.engadget.com/2312969/ifixit-teardown-shows-how-apples-glowing-proled-macbook-logo-works/",
     "https://www.engadget.com/2326733/dont-ditch-old-home-audio-system-modernize-instead/",
@@ -5000,30 +4976,33 @@
     "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
     "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
     "https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/",
-    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "a6f48ce5fdf6230a60b53494678b14d2e0f3480b14f59ad88c3c67e7f4319842",
+    "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+    "https://www.engadget.com/2312487/new-york-will-independently-test-ai-models/",
+    "https://www.engadget.com/2312808/how-to-get-ipad-siri-camera-upgrade-early/",
+    "a88ebac41a55844e8f7e380180fed5d933dd0ac09e1cbb674f40b41eedd626af",
+    "https://www.engadget.com/2312864/meta-warns-some-of-its-ai-glasses-may-get-too-warm-if-they-get-wet/",
+    "https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/",
+    "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+    "01b8a5492c23a99d903d6a66c342f51972f5ef9fc1c2691682c1cedb59a5aec6",
+    "025fb2b67141a6f6fe07f5075ce6572bc5f3e5d94263d21723c06439b1f43cf7",
+    "0f0e6fc9cc2da4fca89bdf8b6ec27b5b83408607afd99cff781425d00ae54218",
+    "10fe7f83b9de4e336dd7f2dab02df995b19c76abc079376eda1e5554ddc99bd6",
+    "11a56e1c490eac0ef3a766656ae5209fc58a8a723193872ce3ec8c2ef9a6ea33",
+    "12e40022da080040fa0bd628bc099b879ae1be8092877f60885973091e36c475",
+    "13c05cf93eb45ed16d54f892ad2c4a8faccd3d79d2ac315de072f721efcb0390",
+    "158f2968f5eea681bd7a451a307033adf2c88593a2ee0d106a573516127de586",
+    "b3ab331ac99c50e931e4fa5ad015f23ecfd70a200b8546a05aff52acc9c5e502",
+    "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+    "18f48672a0c1276d5178d15e7099453151eb32cb2b27b23190280f6bde5cf31b",
+    "1979c378d63076d8232e1afeea9045b10c34606a6283e23fc2ddb910b61543a7",
+    "1af9f3a7603c9edbbc8bb45790f69c639deb4be6cb87de84b5f155cadd99a402",
+    "1cddf2f54f4a73a0fd6ee0e6130cda9ab35518ca5e0437e1185d5d786c311ab7",
+    "1ce7f8118628e047d5a06a3c510290390a54fbea973865ad8d00828f09db3a97",
+    "210839a04786d8e50fbd631fd737ae01ddc137789456fd901519c24009d9395d"
   ],
   "published_stories": [
-    {
-      "title": "Can your iPhone 18 Pro really replace a dedicated digital camera?",
-      "summary": "Apple's iPhone 18 Pro can take great shots, but bigger sensors, real glass, and more control mean it's still no match over a dedicated camera in skilled hands.",
-      "url": "https://www.engadget.com/2335331/can-iphone-18-pro-replace-digital-camera/",
-      "display_title": "آیا آیفون ۱۸ پرو واقعاً می‌تواند جایگزین دوربین دیجیتال حرفه‌ای شود؟",
-      "display_summary": "با وجود پیشرفت‌های چشمگیر دوربین آیفون ۱۸ پرو (iPhone 18 Pro) و استفاده از فناوری‌های هوش مصنوعی و سنسورهای پیشرفته، عکاسان حرفه‌ای معتقدند که قوانین فیزیک مانع از رقابت کامل گوشی‌های هوشمند با دوربین‌های عکاس‌محور می‌شود. سنسورهای بزرگ‌تر، لنزهای شیشه‌ای واقعی و کنترل‌های دستی دقیق در دوربین‌های سنتی همچنان برتری محسوسی در کیفیت نهایی تصاویر به ویژه در نور کم ایجاد می‌کنند."
-    },
-    {
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "summary": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
-      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "display_title": "سقوط قیمت بیت‌کوین شرکت رسانه‌ای ترامپ (Trump Media) را در دردسر انداخت",
-      "display_summary": "افت شدید قیمت بیت‌کوین در روزهای اخیر شرکت رسانه‌ای و فناوری ترامپ (Trump Media & Technology Group) را با چالشی جدی مواجه کرده است. این شرکت برای پروژه‌های رمزارزی خود وام کلانی دریافت کرده بود که اکنون با سقوط ارزش دارایی‌ها، مشمول فراخوان مارجین کال (Margin Call) شده است."
-    },
-    {
-      "title": "Reddit is expanding age verification and working on parental controls",
-      "summary": "The company said the step would help it move to a logged-in only experience.",
-      "url": "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/",
-      "display_title": "پلتفرم ردیت (Reddit) سیستم احراز هویت سنی و کنترل‌های والدین را گسترش می‌دهد",
-      "display_summary": "شرکت ردیت (Reddit) در حال توسعه ابزارهای جدید برای تایید سن کاربران و ایجاد کنترل‌های والدین است تا از کاربران نوجوان محافظت کند. این تغییرات زیرساختی بخشی از برنامه کلان این پلتفرم برای تبدیل شدن به فضایی است که فعالیت در آن نیازمند ورود به حساب کاربری (Logged-in) است."
-    },
     {
       "title": "One WhatsApp setting could be slowly filling up your phone",
       "summary": "You really don't need all those memes your friends send you.",
@@ -8502,42 +8481,30 @@
       "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
       "display_title": "چگونه خودروهای برقی چین به یک تهدید مرگبار برای ایالات متحده تبدیل شدند؟",
       "display_summary": "مایکل دان (Michael Dunne)، کارشناس ارشد صنعت خودرو، در مصاحبه‌ای تازه توضیح می‌دهد که چگونه ظهور خودروهای برقی در چین و حمایت‌های دولتی، این صنعت را به چالشی جدی برای خودروسازان سنتی آمریکا و اروپا تبدیل کرده است. به گفته او، شرکت‌های چینی با تکیه بر نوآوری، سرعت در تجاری‌سازی و صادرات گسترده، اکنون بازار جهانی را هدف گرفته‌اند."
+    },
+    {
+      "title": "The purpose of the four colored dots button on your Samsung remote",
+      "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+      "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+      "display_title": "هدف از دکمه چهار نقطه رنگی روی کنترل تلویزیون سامسونگ چیست؟",
+      "display_summary": "کنترل‌های تلویزیون سامسونگ (Samsung) دارای دکمه‌ای با چهار نقطه رنگی هستند که برای بسیاری از کاربران ناشناخته مانده است. این دکمه که به عنوان میانبری متنی عمل می‌کند، بسته به برنامه در حال اجرا کاربردهای متفاوتی دارد و ریشه‌های تاریخی آن به فناوری‌های قدیمی تلویزیون بازمی‌گردد."
+    },
+    {
+      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "display_title": "برخی از قابلیت‌های رابط کاربری وان‌یوآی ۹ در گوشی گلکسی اس ۲۴ اولترا غایب هستند",
+      "display_summary": "با وجود قابلیت‌های سخت‌افزاری مناسب، شرکت سامسونگ برخی از ویژگی‌های جدید به‌روزرسانی وان‌یوآی ۹ را برای گوشی پرچمدار گلکسی اس ۲۴ اولترا عرضه نکرده است. این موضوع نگرانی‌هایی را درباره پشتیبانی نرم‌افزاری از این دستگاه در سال‌های آینده ایجاد کرده است."
+    },
+    {
+      "title": "The sound system setup mistakes you do not want to make",
+      "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
+      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "display_title": "اشتباهات رایج در راه‌اندازی سیستم صوتی که کیفیت موسیقی را کاهش می‌دهند",
+      "display_summary": "هزینه کردن زیاد برای خرید تجهیزات صوتی تضمینی برای صدای باکیفیت نیست و نحوه چیدمان و اتصال قطعات نقش کلیدی دارد. رعایت نکاتی مانند فاصله مناسب بلندگوها از دیوار، دوری از لرزش‌ و استفاده از کابل‌های باکیفیت می‌تواند عملکرد سیستم صوتی را به شکل چشمگیری بهبود ببخشد."
     }
   ],
   "outbox": [
-    {
-      "key": "url:997e1d9217764e0b3fc0fe47bdb06166a5f9a87d98126720b9a36d30a702b960",
-      "url": "https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/",
-      "message": "<b>📰 بررسی هدفون اسلیپ‌بادز ۲ (Ozlo Sleepbuds 2): راحت‌ترین ابزار صوتی برای خواب شبانه</b>\n\nنسل دوم هدفون‌های مخصوص خواب شرکت «ازلو (Ozlo)» با طراحی بسیار کوچک و راحت، راهکاری ایده‌آل برای افرادی است که با مشکل بی‌خوابی یا سر و صدا مواجهند. این گنجه صوتی مجهز به قابلیت ردیابی خواب و صداهای آرامش‌بخش است، اما به عنوان یک هدفون معمولی برای کارهای روزمره کارایی چندانی ندارد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>به دست آوردن خواب کافی و باکیفیت برای سلامت جسم و روان امری حیاتی است، اما بسیاری از افراد در تحقق آن با چالش مواجهند. طبق آمارهای «آکادمی پزشکی خواب آمریکا (American Academy of Sleep Medicine)»، بخش قابل‌توجهی از افراد نسل‌های مختلف برای خوابیدن به دستگاه‌ها یا اپلیکیشن‌های تولیدکننده صدای سفید (White Noise) متکی هستند. با این حال، استفاده از هدفون‌ها و هندزفری‌های سنتی به دلیل ابعاد بزرگ، به‌ویژه برای افرادی که به پهلو می‌خوابند، آزاردهنده است. شرکت «ازلو (Ozlo)» با معرفی هدفون «اسلیپ‌بادز ۲ (Ozlo Sleepbuds 2)» تلاش کرده است تا این مشکل را به شکل0کارآمدی حل کند. طراحی این محصول به گونه‌ای است که گوشی‌های آن بسیار کوچک بوده و با داشتن سری‌های سیلیکونی نرم و باله‌های انعطاف‌پذیر، به خوبی درون گوش جای می‌گیرند؛ به طوری که حتی هنگام خوابیدن به پهلو نیز هیچ‌گونه فشار یا ناراحتی ایجاد نمی‌کنند. برخلاف هدفون‌های معمولی که مستقیماً به گوشی هوشمند وصل می‌شوند، جعبه شارژ «اسلیپ‌بادز ۲ (Ozlo Sleepbuds 2)» به عنوان یک ایستگاه پایه و واسطه عمل می‌کند و مجهز به حسگرهای پیشرفته برای پایش وضعیت خواب کاربر است. اگرچه این جعبه به اندازه یک هاکی‌پاک بزرگ‌تر از کیس‌های معمولی مانند «ایردپادز (AirPods)» شرکت «اپل (Apple)» است، اما امکانات متنوعی را ارائه می‌دهد. کاربران می‌توانند از طریق اپلیکیشن اختصاصی این گجت (قابل نصب روی سیستم‌عامل‌های اندروید و آی‌اواس) به مجموعه‌ای از صداهای طبیعی و آرامش‌بخش دسترسی داشته باشند یا حتی فایل‌های صوتی دلخواه خود مانند پادکست‌ها را پخش کنند. یکی از ویژگی‌های جالب این سیستم آن است که پس از تشخیص به خواب رفتن کاربر، پخش صوت را به طور خودکار به صدای سفید یا حالت دلخواه تغییر می‌دهد. همچنین این هدفون دارای زنگ هشدار اختصاصی است که تنها درون گوش کاربر طنین‌انداز می‌شود و مزاحم دیگران نخواهد شد. کیفیت صدای این هدفون برای پخش موسیقی‌های سنگین مناسب نیست، اما برای تولید صداهای بسیار ضعیف و آرام در آستانه خواب عملکردی بی‌نظیر دارد. بخش پایش خواب در «اسلیپ‌بادز ۲ (Ozlo Sleepbuds 2)» مواردی همچون مراحل خواب (REM)، میزان روشنایی، دمای اتاق و سر و صداهای مزاحم را زیر نظر می‌گیرد. باتری این دستگاه نیز عملکرد بسیار خوبی دارد و با هر بار شارژ تا ۱۴ ساعت دوام می‌آورد که برای یک شبانه‌روز خواب کامل کافی است. در مجموع، با اینکه این محصول قیمت نسبتاً بالایی دارد، سرعت اتصال آن به دستگاه‌ها گاهی با تاخیر مواجه می‌شود و برای استفاده روزمره و گوش دادن به موسیقی عادی طراحی نشده است، اما برای کسانی که به دنبال آرامش و کیفیت خواب بهتر هستند، «اسلیپ‌بادز ۲ (Ozlo Sleepbuds 2)» یک انتخاب ارزشمند و بسیار راحت محسوب می‌شود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg",
-      "status": "sent",
-      "title": "Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night",
-      "summary": "Just don't toss out your regular buds, because these things aren't great for playing normal tunes.",
-      "display_title": "بررسی هدفون اسلیپ‌بادز ۲ (Ozlo Sleepbuds 2): راحت‌ترین ابزار صوتی برای خواب شبانه",
-      "display_summary": "نسل دوم هدفون‌های مخصوص خواب شرکت «ازلو (Ozlo)» با طراحی بسیار کوچک و راحت، راهکاری ایده‌آل برای افرادی است که با مشکل بی‌خوابی یا سر و صدا مواجهند. این گنجه صوتی مجهز به قابلیت ردیابی خواب و صداهای آرامش‌بخش است، اما به عنوان یک هدفون معمولی برای کارهای روزمره کارایی چندانی ندارد."
-    },
-    {
-      "key": "url:78ee47dc0cfc24b7639b745b223676c92aaec38984ee66dc78b0066b4f91b418",
-      "url": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
-      "message": "<b>📰 چرا تمیز کردن منظم ساعت هوشمند فیت‌بیت (Fitbit) اهمیت بالایی دارد؟</b>\n\nپژوهش‌ها نشان می‌دهند که مچ‌بندهای ردیاب سلامت و ساعت‌های هوشمند می‌توانند به انواع باکتری‌های خطرناک آلوده شوند. رعایت نکات بهداشتی و تمیز کردن منظم این گجت‌ها برای پیشگیری از مشکلات پوستی و عفونی امری ضروری است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>استفاده مداوم از ساعت‌های هوشمند و مچ‌بندهای ردیاب سلامت مانند فیت‌بیت (Fitbit) ممکن است چالش‌های بهداشتی پنهانی را به همراه داشته باشد. از آنجا که کاربران این گجت‌ها را در طول شبانه‌روز، هنگام خواب و فعالیت‌های ورزشی به دست می‌بندند، مچ‌بندها در صورت عدم نگهداری مناسب می‌توانند به بستری برای رشد باکتری‌ها تبدیل شوند. بررسی‌های علمی اخیر زوایای نگران‌کننده‌ای از این آلودگی‌ها را نمایان کرده است. بر اساس پژوهشی که در سال ۲۰۲۳ توسط محققان آزمایشگاه بیوتکنولوژی میکروبی در دانشگاه فلوریدا آتلانتیک (Florida Atlantic University) انجام شد، مشخص گردید که ۹۵ درصد از مچ‌بندهای بررسی‌شده به باکتری‌های خطرناکی همچون کلی‌فرم‌های مدفوعی، استافیلوکوک (Staphylococcus) و سودوموناس آلوده هستند. انتقال این میکروارگانیسم‌ها به پوست، صورت یا مواد غذایی می‌تواند پیامدهای جدی برای سلامتی به دنبال داشته باشد. بر اساس گزارش‌های مراکز پزشکی معتبر مانند مدیکال نورت‌وسترن (Northwestern Medicine) و کلینیک کلیولند (Cleveland Clinic)، آلودگی مچ‌بندها می‌تواند باعث بروز مشکلات پوستی نظیر خارش، تحریک، التهاب فولیکول‌های مو و در صورت انتقال به دهان، مشکلات گوارشی شود. همچنین این باکتری‌ها برای افراد دارای سیستم ایمنی ضعیف خطرات جدی‌تری مانند عفونت‌های ادراری یا ذات‌الریه به همراه دارند. تعیین بازه زمانی دقیق برای تمیز کردن فیت‌بیت (Fitbit) به سبک زندگی و میزان استفاده فرد بستگی دارد. به گفته کارشناسان بهداشت، افرادی که سبک زندگی فعالی دارند و مرتب ورزش می‌کنند، بهتر است مچ‌بند خود را حداقل هفته‌ای یک‌بار تمیز کنند. جنس بند ساعت نیز در این زمینه نقش کلیدی دارد؛ بندهای پارچه‌ای، لاستیکی و پلاستیکی بیشترین میزان تجمع باکتری را دارند، در حالی که بندهای فلزی طلا و نقره آلودگی کمتری جذب می‌کنند. شرکت گوگل (Google) توصیه می‌کند که بند ساعت‌های فیت‌بیت (Fitbit) به‌ویژه پس از تمرینات ورزشی شدید یا تماس با لوسیون‌ها، ضدعفونی شوند. برای پاکسازی صحیح، ابتدا باید بند را از بدنه دستگاه جدا کرد تا به قطعات الکترونیکی آسیبی نرسد. برای بندهای سیلیکونی و پلاستیکی می‌توان از آب سرد و صابون‌های ضدحساسیت یا محلول‌های الکلی استفاده کرد. بندهای چرمی و فلزی نیازمند مراقبت‌های متفاوتی هستند و نباید به‌طور مستقیم در معرض آب فراوان قرار گیرند تا از زنگ‌زدگی یا خرابی جلوگیری شود. تمیز کردن سنسورها و پین‌های شارژ پشت دستگاه با پارچه‌های بدون پرز و الکل نیز از گام‌های ضروری برای حفظ سلامت کاربر و عملکرد بهینه دستگاه است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
-      "status": "sent",
-      "title": "Why it's important to regularly clean your Fitbit",
-      "summary": "Your fitness tracker can pick up a ton of bacteria.",
-      "display_title": "چرا تمیز کردن منظم ساعت هوشمند فیت‌بیت (Fitbit) اهمیت بالایی دارد؟",
-      "display_summary": "پژوهش‌ها نشان می‌دهند که مچ‌بندهای ردیاب سلامت و ساعت‌های هوشمند می‌توانند به انواع باکتری‌های خطرناک آلوده شوند. رعایت نکات بهداشتی و تمیز کردن منظم این گجت‌ها برای پیشگیری از مشکلات پوستی و عفونی امری ضروری است."
-    },
-    {
-      "key": "url:b3ec849ea60b66db5588fd655d8fdcbf46400a1d49149da6a4264df35b8f9f36",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "message": "<b>📰 شرکت سوپرایومن (Superhuman)، مالک گرامرلی (Grammarly)، بر سر قابلیت هوش مصنوعی جنجالی توافق کرد</b>\n\nشرکت سوپرایومن (Superhuman)، شرکت مادر گرامرلی (Grammarly)، پذیرفته است که برای حل‌وفصل یک پرونده حقوقی مبلغی بین ۳ تا ۳.۵ میلیون دلار پرداخت کند. این شکایت به استفاده غیرمجاز از نام خبرنگاران و کارشناسان در قابلیت هوش مصنوعی «بررسی تخصصی» (Expert Review) مربوط می‌شود. شرکت سازنده همچنین متعهد شده است که سیاست‌های سخت‌گیرانه‌تری را برای حفاظت از حقوق صاحبان اثر اجرا کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت سوپرایومن (Superhuman)، شرکت مادر پلتفرم محبوب گرامرلی (Grammarly)، موافقت کرد تا برای حل‌وفصل یک دعوای حقوقی دسته جمعی، مبلغی بین ۳ تا ۳.۵ میلیون دلار غرامت بپردازد. این پرونده حقوقی پس از آن تشکیل شد که مشخص گردید قابلیت هوش مصنوعی «بررسی تخصصی» (Expert Review) در این پلتفرم، بدون کسب اجازه از نام و شهرت اعضای تیم رسانه‌ای ورج (The Verge) و سایر کارشناسان برجسته استفاده کرده است. این پرونده توسط جولیا انگوین (Julia Angwin)، روزنامه‌نگار مطرح، در اوایل سال جاری میلادی به جریان افتاد. شاکیان ادعا کردند که شرکت سوپرایومن (Superhuman) قوانین مربوط به حریم خصوصی و حقوق عمومی را در ایالت‌های نیویورک (New York) و کالیفرنیا (California) نقض کرده است. پس از افشای این موضوع و گزارش‌های رسانه‌ای، شرکت گرامرلی (Grammarly) در ماه مارس پیش‌رو اقدام به غیرفعال کردن قابلیت «بررسی تخصصی» (Expert Review) نمود. شییشیر مهروترا (Shishir Mehrotra)، مدیرعامل شرکت سوپرایومن (Superhuman)، در بیانیه‌ای ضمن تأیید این توافق گفت: «ما پذیرفتیم که پرونده را با توافق حل‌وفصل کنیم و از کارشناسانی که نگرانی‌های خود را درباره قابلیت بررسی تخصصی مطرح کردند، سپاسگزاریم.» او افزود که این قابلیت پیش از طرح شکایت برای بازنگری متوقف شده بود و توافق جدید تعهدات شرکت را برای اعطای کنترل معنادار به کارشناسان رسمیت می‌بخشد. طبق توافق‌نامه، اگر شرکت در آینده قابلیت مشابهی ارائه دهد، کارشناسان باید رضایت قبلی خود را اعلام کرده و درباره میزان دستمزد توافق شود. پیتر رومر-فریدمن (Peter Romer-Friedman)، وکیل مدافع جولیا انگوین (Julia Angwin) و سایر شاکیان، در شبکه اجتماعی لینکدین (LinkedIn) اعلام کرد که مبلغ این توافق بیش از ۴.۵ برابر درآمدی است که سوپرایومن (Superhuman) از زمان عرضه این قابلیت به دست آورده بود. مدیرعامل شرکت پیش‌تر اذعان کرده بود که این ویژگی یک «قابلیت ناموفق» بوده که با استقبال بسیار کمی روبه‌رو شده است. علاوه بر پرداخت مالی، این توافق‌نامه سوپرایومن (Superhuman) را ملزم می‌کند تا سیاست‌های برنامه‌ریزی‌شده جدیدی را برای حداقل سه سال آینده اجرا کند. این سیاست‌ها شامل الزام به کسب اجازه رسمی، پرداخت دستمزد توافق‌شده، ایجاد یک پنل مشورتی از کارشناسان و راه‌اندازی سیستمی برای رسیدگی به تخلفات احتمالی در استفاده از نام و نشان افراد است.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all",
-      "status": "sent",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
-      "display_title": "شرکت سوپرایومن (Superhuman)، مالک گرامرلی (Grammarly)، بر سر قابلیت هوش مصنوعی جنجالی توافق کرد",
-      "display_summary": "شرکت سوپرایومن (Superhuman)، شرکت مادر گرامرلی (Grammarly)، پذیرفته است که برای حل‌وفصل یک پرونده حقوقی مبلغی بین ۳ تا ۳.۵ میلیون دلار پرداخت کند. این شکایت به استفاده غیرمجاز از نام خبرنگاران و کارشناسان در قابلیت هوش مصنوعی «بررسی تخصصی» (Expert Review) مربوط می‌شود. شرکت سازنده همچنین متعهد شده است که سیاست‌های سخت‌گیرانه‌تری را برای حفاظت از حقوق صاحبان اثر اجرا کند."
-    },
     {
       "key": "url:49736c2e384e4d65c6ba7f3b1a7e4952f025905dd0294435bda442297457ee13",
       "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
@@ -9604,48 +9571,40 @@
       "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in [&#8230;]",
       "display_title": "چگونه خودروهای برقی چین به یک تهدید مرگبار برای ایالات متحده تبدیل شدند؟",
       "display_summary": "مایکل دان (Michael Dunne)، کارشناس ارشد صنعت خودرو، در مصاحبه‌ای تازه توضیح می‌دهد که چگونه ظهور خودروهای برقی در چین و حمایت‌های دولتی، این صنعت را به چالشی جدی برای خودروسازان سنتی آمریکا و اروپا تبدیل کرده است. به گفته او، شرکت‌های چینی با تکیه بر نوآوری، سرعت در تجاری‌سازی و صادرات گسترده، اکنون بازار جهانی را هدف گرفته‌اند."
+    },
+    {
+      "key": "url:a6f48ce5fdf6230a60b53494678b14d2e0f3480b14f59ad88c3c67e7f4319842",
+      "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+      "title": "The purpose of the four colored dots button on your Samsung remote",
+      "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+      "display_title": "هدف از دکمه چهار نقطه رنگی روی کنترل تلویزیون سامسونگ چیست؟",
+      "display_summary": "کنترل‌های تلویزیون سامسونگ (Samsung) دارای دکمه‌ای با چهار نقطه رنگی هستند که برای بسیاری از کاربران ناشناخته مانده است. این دکمه که به عنوان میانبری متنی عمل می‌کند، بسته به برنامه در حال اجرا کاربردهای متفاوتی دارد و ریشه‌های تاریخی آن به فناوری‌های قدیمی تلویزیون بازمی‌گردد.",
+      "message": "<b>📰 هدف از دکمه چهار نقطه رنگی روی کنترل تلویزیون سامسونگ چیست؟</b>\n\nکنترل‌های تلویزیون سامسونگ (Samsung) دارای دکمه‌ای با چهار نقطه رنگی هستند که برای بسیاری از کاربران ناشناخته مانده است. این دکمه که به عنوان میانبری متنی عمل می‌کند، بسته به برنامه در حال اجرا کاربردهای متفاوتی دارد و ریشه‌های تاریخی آن به فناوری‌های قدیمی تلویزیون بازمی‌گردد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کنترل‌های تلویزیون در دهه‌های گذشته پر از دکمه‌های مختلف و گیج‌کننده بودند، اما امروزه شرکت‌های سازنده به سمت طراحی‌های مینیمال و ساده‌تر حرکت کرده‌اند. با این حال، هنوز هم برخی دکمه‌ها روی کنترل‌ها وجود دارند که کارکرد آن‌ها برای کاربران کاملاً شفاف نیست. یکی از این موارد، دکمه‌ای با چهار نقطه رنگی (قرمز، سبز، زرد و آبی) روی کنترل‌های شرکت سامسونگ (Samsung) است که اخیراً توجه بسیاری از کاربران را در فضای مجازی به خود جلب کرده است. بر اساس گزارش‌ها، اگر یک کنترل جدید تلویزیون سامسونگ (Samsung) در اختیار داشته باشید، احتمالاً دکمه‌ای حاوی اعداد یک، دو و سه، آیکون تنظیمات و چهار نقطه رنگی را دیده‌اید. با فشردن این دکمه، منوی سریعی ظاهر می‌شود که شامل یک صفحه کلید عددی و پنجره‌ای با دکمه‌های رنگی است. عملکرد دقیق این دکمه کاملاً به برنامه‌ای (App) که در حال استفاده از آن هستید بستگی دارد. در حالی که راهنمای توسعه‌دهندگان سامسونگ (Samsung) به کنترل‌های پایه‌ای مانند صدا و برنامه‌ها اشاره می‌کند، اما این دکمه رنگی ممکن است قابلیت‌هایی نظیر دسترسی به تنظیمات صدا یا زیرنویس را فعال کند. ریشه استفاده از این نقاط رنگی بسیار قدیمی‌تر از آن است که تصور می‌شود. این مفهوم دهه‌ها پیش و در دوران خدمات متنی تلویزیونی مانند تلی‌تکست (Teletext) شکل گرفت. تلی‌تکست در دهه ۱۹۷۰ میلادی در بریتانیا (UK) راه‌اندازی شد و به کاربران اجازه می‌داد اطلاعاتی مانند وضعیت آب‌وهوا، اخبار و راهنمای برنامه‌ها را روی صفحه تلویزیون مشاهده کنند. اگرچه امروزه تلویزیون‌های هوشمند و پلتفرم‌های استریم جایگزین آن روش‌ها شده‌اند، اما سامسونگ (Samsung) همچنان این میراث را به شکل میانبرهای متنی در کنترل‌های خود حفظ کرده است. در نهایت، اگر شما نیز جزو کسانی هستید که تا کنون کاربرد این دکمه مرموز را نمی‌دانستید، بهترین راه این است که هنگام کار با اپلیکیشن‌های مختلف، آن را امتحان کنید تا از عملکردهای متغیر آن مطلع شوید.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:a88ebac41a55844e8f7e380180fed5d933dd0ac09e1cbb674f40b41eedd626af",
+      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+      "display_title": "برخی از قابلیت‌های رابط کاربری وان‌یوآی ۹ در گوشی گلکسی اس ۲۴ اولترا غایب هستند",
+      "display_summary": "با وجود قابلیت‌های سخت‌افزاری مناسب، شرکت سامسونگ برخی از ویژگی‌های جدید به‌روزرسانی وان‌یوآی ۹ را برای گوشی پرچمدار گلکسی اس ۲۴ اولترا عرضه نکرده است. این موضوع نگرانی‌هایی را درباره پشتیبانی نرم‌افزاری از این دستگاه در سال‌های آینده ایجاد کرده است.",
+      "message": "<b>📰 برخی از قابلیت‌های رابط کاربری وان‌یوآی ۹ در گوشی گلکسی اس ۲۴ اولترا غایب هستند</b>\n\nبا وجود قابلیت‌های سخت‌افزاری مناسب، شرکت سامسونگ برخی از ویژگی‌های جدید به‌روزرسانی وان‌یوآی ۹ را برای گوشی پرچمدار گلکسی اس ۲۴ اولترا عرضه نکرده است. این موضوع نگرانی‌هایی را درباره پشتیبانی نرم‌افزاری از این دستگاه در سال‌های آینده ایجاد کرده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت سامسونگ (Samsung) به‌تازگی به‌روزرسانی رابط کاربری وان‌یوآی ۹ (One UI 9) را که بر پایه سیستم‌عامل اندروید ۱۷ (Android 17) توسعه یافته است، برای کاربران گوشی گلکسی اس ۲۴ اولترا (Galaxy S24 Ultra) منتشر کرد. با این حال، با وجود اینکه این دستگاه از سخت‌افزار قدرتمندی برخوردار است و دقیقاً همان نرم‌افزار پرچمداران جدیدتر مانند گلکسی اس ۲۵ اولترا (S25 Ultra) و گلکسی اس ۲۶ اولترا (S26 Ultra) را اجرا می‌کند، به نظر می‌رسد سامسونگ برخی از قابلیت‌های جدید را از این مدل دریغ کرده است. بر اساس گزارش‌های منتشر شده، کاربران گلکسی اس ۲۴ اولترا (Galaxy S24 Ultra) پس از دریافت این به‌روزرسانی به برخی ویژگی‌های جدید دسترسی پیدا کرده‌اند، اما تعدادی از قابلیت‌های کلیدی غایب هستند. از جمله ویژگی‌های غایب می‌توان به برجسته‌سازی اعلان‌ها (Notification highlights)، قفل افقی (Horizontal lock)، چیدمان‌های به‌روز شده برای ضبط دوگانه (Dual Recording)، نرخ‌فریم‌های پیشرفته در ویدیوهای حرفه‌ای و حالت وب‌کم از طریق یو‌اس‌بی (USB webcam mode) اشاره کرد. قابلیت برجسته‌سازی اعلان‌ها شامل دو بخش خلاصه کردن اعلان‌ها و اولویت‌بندی آن‌هاست که به کاربر اجازه می‌دهد بدون باز کردن برنامه‌ها، خلاصه و اهمیت پیام‌های خود را در پنل اعلان‌ها مشاهده کند. در بخش عکاسی و فیلم‌برداری نیز ویژگی قفل افقی که در سری گلکسی اس ۲۶ (S26) برای ثابت نگه داشتن افق حتی هنگام چرخش کامل ۳۶۰ درجه گوشی استفاده می‌شود، به این مدل راه نیافته است. همچنین نرخ‌فریم‌های جدید در حالت ویدیوی حرفه‌ای و حالت عکاسی ۲۴ مگاپیکسلی در برنامه پیش‌فرض دوربین، در انحصار مدل‌های جدیدتر باقی مانده است. یکی دیگر از قابلیت‌های غایب، حالت وب‌کم یو‌اس‌بی (USB webcam mode) است که به کاربران اجازه می‌دهد گوشی سامسونگ (Samsung) خود را با اتصال کابل به رایانه شخصی به عنوان وب‌کم تبدیل کنند. شرکت گوگل (Google) نیز ویژگی مشابهی را پیش‌تر به گوشی‌های پیکسل (Pixel) اضافه کرده بود و این موضوع نشان می‌دهد که محدودیت سخت‌افزاری مانع از اجرای آن روی گلکسی اس ۲۴ اولترا (Galaxy S24 Ultra) نیست. با این حال، کاربران امیدوارند در به‌روزرسانی‌های آینده برخی از این قابلیت‌ها به این دستگاه اضافه شوند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:b3ab331ac99c50e931e4fa5ad015f23ecfd70a200b8546a05aff52acc9c5e502",
+      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "title": "The sound system setup mistakes you do not want to make",
+      "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
+      "display_title": "اشتباهات رایج در راه‌اندازی سیستم صوتی که کیفیت موسیقی را کاهش می‌دهند",
+      "display_summary": "هزینه کردن زیاد برای خرید تجهیزات صوتی تضمینی برای صدای باکیفیت نیست و نحوه چیدمان و اتصال قطعات نقش کلیدی دارد. رعایت نکاتی مانند فاصله مناسب بلندگوها از دیوار، دوری از لرزش‌ و استفاده از کابل‌های باکیفیت می‌تواند عملکرد سیستم صوتی را به شکل چشمگیری بهبود ببخشد.",
+      "message": "<b>📰 اشتباهات رایج در راه‌اندازی سیستم صوتی که کیفیت موسیقی را کاهش می‌دهند</b>\n\nهزینه کردن زیاد برای خرید تجهیزات صوتی تضمینی برای صدای باکیفیت نیست و نحوه چیدمان و اتصال قطعات نقش کلیدی دارد. رعایت نکاتی مانند فاصله مناسب بلندگوها از دیوار، دوری از لرزش‌ و استفاده از کابل‌های باکیفیت می‌تواند عملکرد سیستم صوتی را به شکل چشمگیری بهبود ببخشد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کیفیت صدای یک سیستم صوتی بیش از آنکه به قیمت تجهیزات آن بستگی داشته باشد، به نحوه چیدمان و راه‌اندازی درست آن وابسته است. فرقی نمی‌کند که یک ساندبار (Soundbar) ارزان‌قیمت داشته باشید یا یک سیستم صوتی حرفه‌ای و گران‌قیمت؛ اشتباهات رایج در نصب و تنظیم می‌تواند کیفیت موسیقی را به شدت افت دهد. در ادامه به مهم‌ترین این اشتباهات و راه حل‌های رفع آن‌ها می‌پردازیم. یکی از اشتباهات بزرگ، قرار دادن سیستم صوتی در اتاق‌های کاملاً خالی است. صدا در فضا بازتاب پیدا می‌کند و امواج صوتی با برخورد به دیوارها و کف اتاق دچار اکو می‌شوند. وجود وسایل مختلف در اتاق به جذب صدا کمک می‌کند، به شرطی که مانع مستقیمی میان بلندگوها و محل نشستن شنونده وجود نداشته باشد. محل قرارگیری شنونده و بلندگوها نیز از اهمیت بالایی برخوردار است. بر اساس «قانون ۸۳ درصد»، فاصله میان دو بلندگوی استریو باید حدود ۸۳ درصد فاصله شنونده تا هر یک از آن‌ها باشد؛ مثلاً اگر فاصله شما تا بلندگوها ۱۲۰ اینچ است، آن‌ها باید ۱۰۰ اینچ از یکدیگر فاصله داشته باشند. اشتباه رایج دیگر، چسباندن بلندگوها به دیوارها است. دیوارهای اتاق امواج صوتی را منعکس کرده و وضوح صدا را کاهش می‌دهند. این مسئله به‌ویژه درباره ساب‌ووفر (Subwoofer) صادق است؛ برای جلوگیری از بم شدن بیش از حد صدا و بروز بیس‌های ناهنجار، باید این تجهیزات را از دیوارها و گوشه‌ها دور نگه داشت. استفاده از پایه‌های مناسب بلندگو و فاصله دادن آن‌ها به اندازه یک یا دو پا (فوت) از دیوارها تأثیر چشمگیری در بهبود کیفیت صدا دارد. همچنین نباید بلندگوها یا ساب‌ووفر را نزدیک به گرامافون (Turntable) قرار داد، زیرا لرزش ناشی از بلندگوها می‌تواند باعث پرش سوزن روی صفحه وینیل (Vinyl) و آسیب به آن شود. مدیریت نادرست کابل‌ها نیز از دیگر خطاهای فنی است. انباشتن تمام کابل‌ها در فضایی تنگ و فشرده در پشت آمپلی‌فایر (Amplifier) باعث حبس گرما، افزایش دمای کابل‌ها و کاهش طول عمر قطعات الکترونیکی می‌شود. راه حل این است که کابل‌ها را مرتب کرده و فضای کافی برای گردش هوا ایجاد کنید. علاوه بر این، خرید سیستم‌های صوتی گران‌قیمت و استفاده از کابل‌های ارزان و نازک یک اشتباه کلاسیک است. کابل‌های نازک مقاومت الکتریکی را افزایش داده مانع رسیدن سیگنال کامل صوتی می‌شوند و بهتر است از کابل‌های ضخیم و باکیفیت مسی بدون اکسیژن (OFC) با روکش طلا استفاده کنید. اشتباه در سیم‌کشی بلندگوها و اتصال قطب‌های مثبت و منفی به صورت معکوس نیز سیستم را از فاز خارج کرده و کیفیت باس را تضعیف می‌کند. همچنین بروز مشکلاتی نظیر حلقه زمین (Ground Loop) و ایجاد صدای وزوز مداوم، با اتصال تمامی تجهیزات به یک محافظ برق واحد یا استفاده از ایزولاتور قابل حل است. با اجتناب از این خطاهای رایج، می‌توانید از حداکثر توان و کیفیت سیستم صوتی خود لذت ببرید.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg",
+      "status": "sent"
     }
   ],
-  "pending_news": [
-    {
-      "item_id": "a6f48ce5fdf6230a60b53494678b14d2e0f3480b14f59ad88c3c67e7f4319842",
-      "title": "The purpose of the four colored dots button on your Samsung remote",
-      "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
-      "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg",
-      "published_at": "2026-12-28T02:15:00+00:00",
-      "categories": [
-        "Technology",
-        "Accessories",
-        "Home Entertainment",
-        "Brands",
-        "Samsung"
-      ]
-    },
-    {
-      "item_id": "a88ebac41a55844e8f7e380180fed5d933dd0ac09e1cbb674f40b41eedd626af",
-      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
-      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
-      "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg",
-      "published_at": "2026-12-28T01:30:00+00:00",
-      "categories": [
-        "Samsung"
-      ]
-    },
-    {
-      "item_id": "b3ab331ac99c50e931e4fa5ad015f23ecfd70a200b8546a05aff52acc9c5e502",
-      "title": "The sound system setup mistakes you do not want to make",
-      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
-      "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg",
-      "published_at": "2026-12-28T01:00:00+00:00",
-      "categories": [
-        "Entertainment"
-      ]
-    }
-  ]
+  "pending_news": []
 }
