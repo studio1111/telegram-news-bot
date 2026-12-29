@@ -1,72 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2312189/how-to-clear-cache-xbox-series-x/",
-    "https://www.engadget.com/2312222/how-to-clear-cache-samsung-tv/",
-    "https://www.engadget.com/2312648/reasons-why-tv-soundbar-audio-delay/",
-    "https://www.engadget.com/2312688/when-dedicated-graphics-card-worth-it/",
-    "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
-    "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-    "01852ad54fb92b6470bc432fc7d507643d9fd59726e6901ea4bdff2a32ffc2b4",
-    "01f68afe8c1cc7f1df4fbbcc1017013fc45e5c438a239f652ef49c21aa9398d4",
-    "098fced31e263622b882353a608513351872a223cdab66051c4db5e21bdae276",
-    "108e94930f04077d1ea839d380f4829d658f4641d83d75234b2f1db3b268c273",
-    "154d63a5beca78d13d7e5f6991d4d4f20e4a092025c978af7e7cc5b4e3214168",
-    "17d63dc51966e849f8a8cc64dab484ff5a75254ec556dd51f72b61560af793b3",
-    "42c7b9e248dd90642a197a51bda36d9f5f8f2fa7758c6ee30b77439576abc6a2",
-    "4416c88e85141d89ae2548b186c9a13077e3734338a6ba0b0eb10f063baa55d3",
-    "b53fe23d3abffa9a5fb1c29496b36d99a2d7949aa4dfb74118eae2f1fe287cb7",
-    "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
-    "https://www.engadget.com/2312834/how-to-get-better-results-google-gemini/",
-    "https://www.engadget.com/2313042/sd-card-4-gb-file-transfer-limit-fat32-explained/",
-    "https://www.engadget.com/2313202/microsoft-automatic-super-resolution-comes-to-rog-xbox-ally-x/",
-    "https://www.engadget.com/2313576/hidden-way-check-which-services-running-on-android-phone/",
-    "https://www.engadget.com/2313636/limitations-egpu-vs-onboard-graphics-card-laptop-pc/",
-    "https://www.engadget.com/2313644/nvidia-gpu-ps5-closest-match-answer-not-simple/",
-    "https://www.engadget.com/2313652/sony-patent-playstation-controller-adds-credit-card-reader/",
-    "https://www.engadget.com/2314873/surface-laptop-ultra-review/",
-    "https://www.engadget.com/2315638/byd-wheel-assembly-error-great-tang-electric-suv/",
-    "https://www.engadget.com/2316342/meta-quest-3-disney-plus-3d-movies-hands-on/",
-    "https://www.engadget.com/2316344/how-to-use-apple-tv-4k-remote-finding-feature/",
-    "https://www.engadget.com/2342257/best-gadget-stocking-stuffers-under-25-dollars-worth-giving/",
-    "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/",
-    "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
-    "1a63c4add0ac63cd460883d74ee7d2fe71d620742a1d80986b436853be3c656f",
-    "1ab0092284292e9f255ffc2f28d1a89b8e5b4b264b45f6fecd9cd6c9a186c62c",
-    "22168b6b51ba153a3395919209c7a56833316935be361c68185727da235bc1f0",
-    "25a932116b02f9e2157d30ae7f93b9a6de3e8cf1c1fdffa98b587dffc5e74a4c",
-    "2acc9c3b145f01f19dc82c97cedda7da66b369f48c12b4d5df4d6b173f19d011",
-    "2afa533bf9b7af0eda1a528edae7f40039c545ea5fef371bcebbf49b8f0c919f",
-    "2e1dc9854670a85f81797cc8d068ce914a617ceb361d4fc35fad0460fe92af55",
-    "2f3cfae5c5bbe563f9964778f22005ed1e809f19a30ddfa5654a8ad0e9f764c5",
-    "314ff1c4cc1d2ca85680b89778e52c8ee87bf842061eb5705c6b0994c14e5a43",
-    "36d0eb186a55799b6cbba2cb07fbc4b1e1c656119c4e18f9eb48b486c14a6d2a",
-    "379cc36e301c87025198accb6a1d4fe14742aec155c429b1266d33b4a0c6789d",
-    "3b3579e703cb3e2091d6fbff406d8d88d20a5e19ffae83d0bafdfbbc0d6aeb1e",
-    "3d5c9defb69e8727793ad97e93ae374b0b3c4b2b00f8992422ba7ff2b97c0d25",
-    "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "https://www.engadget.com/2316384/google-now-lets-people-connect-gemini-to-their-bank-accounts/",
-    "https://www.engadget.com/2316792/faa-flights-resume-ground-stop-old-equipment/",
-    "https://www.engadget.com/2316848/tesla-starts-taking-cybercab-orders-for-personal-use/",
-    "https://www.engadget.com/2316881/uber-drivers-information-stolen-in-a-third-party-hack/",
-    "https://www.engadget.com/2316926/watch-spacex-attempt-to-catch-the-starship-upper-stage-for-the-first-time/",
-    "https://www.engadget.com/2319289/wireless-earbuds-type-best-for-audio-output/",
-    "https://www.engadget.com/2319295/what-can-happen-too-many-devices-on-home-network/",
-    "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/",
-    "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-    "https://www.theverge.com/entertainment/1033909/magic-the-gathering-netflix-series",
-    "1184e9d7bdc1dc84f3b4ddbe51126c2e303718fc2e1fb32c55a2ad8002ed8ce0",
-    "2234f0631060af93067c8ddd8bcbde3a4d4a4fd7e2b5411221ddc251bbb0d115",
-    "22ac705ab2f4b87fdfd9ffe97d2623255511ecfe32edc9bd0eba1254b487b461",
-    "436bece6b5cbed1eb8c288da2e19fd021588ad50b859870ef3ef900b3c07a21f",
-    "4b033734f7b75a6238ddd54ecd1dd24a73f415665f862b460a4f5aa1ab8c04ce",
-    "4bb46fc8b1bdef2f425f42cd8017caf52fbbdf168cfcf4d9b04e537b1929766c",
-    "4cd77edac5a374cecdcde81afc5496dde3159e6ad3cbaa5804200a1df23dfa60",
-    "52d3e0d5228334384a680096865b9a6ccf44bafe02bcaad1a4c52dd70ef04f9f",
-    "5af64101c6b66d896844ede5592b374a0b68be8c3b475bd1f3868a18e79d9e8a",
-    "5dfc6fdc27942444752783b922ee2efa38586e5798c102775a938c4707440487",
-    "5f3e4c4255ecacf21952d1cb1c3fe06f3267b2b0c78a06d1ef88174efe04a9b2",
-    "6268a8d76455f2e6db04a514924bc039a6a4baf13355e8dd5a2472e41fd8be0c",
     "6524c02790228611a07ea413f15c46e64dc643ea716ab4edc121265f393e259a",
     "673fcfe2143ba570424b17624cf84bddfbe22abbced1680d8eddc5298b666a4e",
     "75a81de110c9d2a75c7e5ae581b1a402fd8f8e491fbe063fb83ccc0f79e76b31",
@@ -5000,30 +4934,75 @@
     "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
     "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
     "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-    "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy"
+    "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
+    "77e2407c7bc8545db8c386094f333a65fd7ac774b176680fe457de0fcc7c44f2",
+    "b359f9f9dd93ee65b15f068f7976f6f9e5adee133cb1d595556af7f912c442c5",
+    "bc7593befa5993b424e567dff82e07e815cc83262abedc852d13f5df0ac8e479",
+    "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026/",
+    "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "5421ebd732f719e2896d0b7f08951d9828e1253ccf314c13c7d8c6c53c629902",
+    "https://www.engadget.com/2312189/how-to-clear-cache-xbox-series-x/",
+    "https://www.engadget.com/2312222/how-to-clear-cache-samsung-tv/",
+    "https://www.engadget.com/2312648/reasons-why-tv-soundbar-audio-delay/",
+    "https://www.engadget.com/2312688/when-dedicated-graphics-card-worth-it/",
+    "https://www.engadget.com/2340436/ssd-speeds-drop-big-transfers-how-to-fix/",
+    "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+    "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "01852ad54fb92b6470bc432fc7d507643d9fd59726e6901ea4bdff2a32ffc2b4",
+    "01f68afe8c1cc7f1df4fbbcc1017013fc45e5c438a239f652ef49c21aa9398d4",
+    "098fced31e263622b882353a608513351872a223cdab66051c4db5e21bdae276",
+    "108e94930f04077d1ea839d380f4829d658f4641d83d75234b2f1db3b268c273",
+    "154d63a5beca78d13d7e5f6991d4d4f20e4a092025c978af7e7cc5b4e3214168",
+    "17d63dc51966e849f8a8cc64dab484ff5a75254ec556dd51f72b61560af793b3",
+    "42c7b9e248dd90642a197a51bda36d9f5f8f2fa7758c6ee30b77439576abc6a2",
+    "4416c88e85141d89ae2548b186c9a13077e3734338a6ba0b0eb10f063baa55d3",
+    "b53fe23d3abffa9a5fb1c29496b36d99a2d7949aa4dfb74118eae2f1fe287cb7",
+    "dc5fec0a7466938366b2719cf5a6d3ff8803325ed348dd8f06e81b51cb1e429e",
+    "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+    "https://www.engadget.com/2312834/how-to-get-better-results-google-gemini/",
+    "https://www.engadget.com/2313042/sd-card-4-gb-file-transfer-limit-fat32-explained/",
+    "https://www.engadget.com/2313202/microsoft-automatic-super-resolution-comes-to-rog-xbox-ally-x/",
+    "https://www.engadget.com/2313576/hidden-way-check-which-services-running-on-android-phone/",
+    "https://www.engadget.com/2313636/limitations-egpu-vs-onboard-graphics-card-laptop-pc/",
+    "https://www.engadget.com/2313644/nvidia-gpu-ps5-closest-match-answer-not-simple/",
+    "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "1a63c4add0ac63cd460883d74ee7d2fe71d620742a1d80986b436853be3c656f",
+    "1ab0092284292e9f255ffc2f28d1a89b8e5b4b264b45f6fecd9cd6c9a186c62c",
+    "https://www.engadget.com/2313652/sony-patent-playstation-controller-adds-credit-card-reader/",
+    "https://www.engadget.com/2314873/surface-laptop-ultra-review/",
+    "https://www.engadget.com/2315638/byd-wheel-assembly-error-great-tang-electric-suv/",
+    "https://www.engadget.com/2316342/meta-quest-3-disney-plus-3d-movies-hands-on/",
+    "https://www.engadget.com/2316344/how-to-use-apple-tv-4k-remote-finding-feature/",
+    "https://www.engadget.com/2342257/best-gadget-stocking-stuffers-under-25-dollars-worth-giving/",
+    "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/",
+    "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
+    "22168b6b51ba153a3395919209c7a56833316935be361c68185727da235bc1f0",
+    "25a932116b02f9e2157d30ae7f93b9a6de3e8cf1c1fdffa98b587dffc5e74a4c",
+    "27706853d3eed353a597499604577ea5611a2a0c5b6fb62b12b1787ad6090353",
+    "2acc9c3b145f01f19dc82c97cedda7da66b369f48c12b4d5df4d6b173f19d011",
+    "2afa533bf9b7af0eda1a528edae7f40039c545ea5fef371bcebbf49b8f0c919f",
+    "2e1dc9854670a85f81797cc8d068ce914a617ceb361d4fc35fad0460fe92af55",
+    "2f3cfae5c5bbe563f9964778f22005ed1e809f19a30ddfa5654a8ad0e9f764c5",
+    "314ff1c4cc1d2ca85680b89778e52c8ee87bf842061eb5705c6b0994c14e5a43",
+    "36d0eb186a55799b6cbba2cb07fbc4b1e1c656119c4e18f9eb48b486c14a6d2a",
+    "379cc36e301c87025198accb6a1d4fe14742aec155c429b1266d33b4a0c6789d",
+    "3b3579e703cb3e2091d6fbff406d8d88d20a5e19ffae83d0bafdfbbc0d6aeb1e",
+    "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "3d5c9defb69e8727793ad97e93ae374b0b3c4b2b00f8992422ba7ff2b97c0d25",
+    "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "https://www.engadget.com/2316384/google-now-lets-people-connect-gemini-to-their-bank-accounts/",
+    "https://www.engadget.com/2316792/faa-flights-resume-ground-stop-old-equipment/",
+    "https://www.engadget.com/2316848/tesla-starts-taking-cybercab-orders-for-personal-use/",
+    "https://www.engadget.com/2316881/uber-drivers-information-stolen-in-a-third-party-hack/",
+    "https://www.engadget.com/2316926/watch-spacex-attempt-to-catch-the-starship-upper-stage-for-the-first-time/",
+    "https://www.engadget.com/2319289/wireless-earbuds-type-best-for-audio-output/",
+    "https://www.engadget.com/2319295/what-can-happen-too-many-devices-on-home-network/",
+    "https://www.engadget.com/2336820/reddit-is-expanding-age-verification-and-working-on-parental-controls/",
+    "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
+    "https://www.theverge.com/entertainment/1033909/magic-the-gathering-netflix-series"
   ],
   "published_stories": [
-    {
-      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-      "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [&#8230;]",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "display_title": "معرفی مدل هوش مصنوعی نانو بنانا ۳ (Nano Banana 3) توسط گوگل با قابلیت تطبیق سبک شخصی",
-      "display_summary": "شرکت گوگل (Google) از مدل تولید تصویر جدید خود به نام نانو بنانا ۳ (Nano Banana 3) رونمایی کرد که قابلیت‌های پیشرفته‌ای برای ویرایش تصاویر، ایجاد سبک‌های سفارشی و تغییر اجزای تکی ارائه می‌دهد. این مدل جدید هم‌اکنون در اپلیکیشن جمنای (Gemini) و سایر سرویس‌های گوگل در حال عرضه جهانی است."
-    },
-    {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "display_title": "نکته جالب تاریخی: انویدیا جایگزین انرون در شاخص اس‌اندپی ۵۰۰ شده بود",
-      "display_summary": "بررسی‌ها نشان می‌دهد شرکت انویدیا در سال ۲۰۰۱ دقیقاً جایگزین شرکت ورشکسته انرون در شاخص سهام اس‌اندپی ۵۰۰ شد. این تقارن تاریخی در حالی مطرح می‌شود که چالش‌های کنونی انویدیا در زمینه گزارش‌دهی مالی، خاطرات رسوایی بزرگ انرون را زنده کرده است."
-    },
-    {
-      "title": "Rode just launched its first-ever wireless headphones",
-      "summary": "This take on the popular NTH-50 boasts \"studio-grade\" microphones.",
-      "url": "https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/",
-      "display_title": "شرکت رود (Rode) از نخستین هدفون بی‌سیم خود با میکروفون‌های استودیویی رونمایی کرد",
-      "display_summary": "شرکت تجهیزات صوتی رود (Rode) نخستین هدفون بی‌سیم خود به نام اِن‌تی‌اچ-۵۰ وایرلس (NTH-50 Wireless) را با قیمت ۲۵۰ دلار معرفی کرد. این محصول جدید به میکروفون‌های رده‌بالا با فناوری سوناورا ممز (Sonaura MEMS) مجهز شده است تا کیفیت صدای بسیار بهتری را در مکالمات ارائه دهد."
-    },
     {
       "title": "How easy is it to build your own speakers?",
       "summary": "Speakers are, fundamentally, very simple devices. That makes it entirely possible to build your own, and it doesn't necessarily have to be hard.",
@@ -8502,42 +8481,30 @@
       "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
       "display_title": "سال ۲۰۲۶؛ آغاز روند واقعی شکست شرکت‌های رسانه‌های اجتماعی در دادگاه‌ها",
       "display_summary": "سال ۲۰۲۶ نقطه عطفی در پرونده‌های حقوقی علیه غول‌های فناوری بود؛ زیرا دادگاه‌ها شروع به صدور احکام سنگین علیه شرکت‌هایی مانند متا و یوتیوب به دلیل آسیب‌های روانی و مسائل ایمنی نوجوانان کردند. این روند حقوقی جدید که فراتر از قوانین سنتی مصونیت اینترنت عمل می‌کند، می‌تواند آینده صنعت فناوری و هوش مصنوعی را نیز تحت تأثیر قرار دهد."
+    },
+    {
+      "title": "You don't need a Kindle to read Amazon ebooks",
+      "summary": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don't absolutely need one at all to read Amazon ebooks.",
+      "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+      "display_title": "چگونه بدون خرید دستگاه کیندل (Kindle) کتاب‌های الکترونیکی آمازون (Amazon) را بخوانیم؟",
+      "display_summary": "دستگاه‌های کتاب‌خوان کیندل (Kindle) آمازون (Amazon) سهم عمده‌ای از بازار را در اختیار دارند، اما برای مطالعه کتاب‌های الکترونیکی این پلتفرم نیازی به خرید سخت‌افزار مجزا ندارید. اپلیکیشن رایگان کیندل (Kindle) روی گوشی‌های هوشمند، تبلت‌ها و رایانه‌ها قابل نصب است و امکاناتی مشابه و حتی پیشرفته‌تر را در اختیار کاربران قرار می‌دهد."
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "display_title": "سالی که هوش مصنوعی اعتماد ما را به دنیای نوشتار شکست",
+      "display_summary": "گسترش روزافزون متن‌های تولیدشده توسط هوش مصنوعی و استفاده از ابزارهای تشخیص مانند «پنگرام (Pangram)»، دنیای ادبیات و نشر را به شدت دو قطبی کرده است. این بحران، چالش‌های ژرفی پیرامون اصالت آثار، خطاهای ابزارهای تشخیص و رقابت ناعادلانه در بازار نشر پدید آورده است."
+    },
+    {
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "display_title": "مسابقه هوش مصنوعی به کجا چنین شتابان؟ نگاهی به تناقض‌ها و ابهام‌های رقابت فناوری",
+      "display_summary": "مفهوم «مسابقه هوش مصنوعی» به بهانه‌ای همه‌کاره برای هزینه‌های سرسام‌آور، کاهش استانداردهای ایمنی و شتاب‌زدگی شرکت‌ها تبدیل شده است، بدون آنکه تعریف روشنی از مقصد نهایی یا معنای «برنده شدن» وجود داشته باشد. این حوزه در واقع مجموعه‌ای از رقابت‌های هم‌پوشان و متضاد است که توسط ترس از عقب‌ماندن هدایت می‌شوند تا برنامه‌ای مشخص."
     }
   ],
   "outbox": [
-    {
-      "key": "url:4f8e98ad6d5f6d94d3346992cc7292d66dcc72abb47e51f192be9c4c42b06075",
-      "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
-      "message": "<b>📰 بزرگترین برندگان دنیای فناوری در سال ۲۰۲۶</b>\n\nسال ۲۰۲۶ میلادی سالی پر از تحولات چشمگیر در صنعت فناوری بود که در آن محصولاتی چون مک‌بوک نئو، هوش مصنوعی موز و خودروی برقی ریویان R2 خوش درخشیدند. این گزارش به بررسی مهم‌ترین روندهای فناوری، محصولات برتر و شرکت‌های موفق سال پرداخته است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سال ۲۰۲۶ میلادی برای صنعت فناوری سالی پر از تغییر، چالش و نوآوری‌های جذاب بود. در حالی که هوش مصنوعی به سرعت به تار و پود اینترنت و زندگی روزمره ما نفوذ کرده و مسائل مربوط به حریم خصوصی نیز پررنگ‌تر شده است، کارشناسان و منتقدان با بررسی محصولات و شرکت‌های مختلف، برندگان بزرگ این سال را معرفی کرده‌اند. یکی از شگفتی‌های بزرگ امسال، عرضه لپ‌تاپ «مک‌بوک نئو (MacBook Neo)» توسط شرکت «اپل (Apple)» بود. این دستگاه با قیمت پایه اقتصادی توانست بازار رایانه‌های شخصی ارزان‌قیمت را متحول کند. کیفیت ساخت عالی، صفحه‌کلید و ترک‌پد باکیفیت و صفحه نمایش روشن باعث شد تا مک‌بوک نئو به یکی از بهترین گزینه‌ها در رده قیمتی خود تبدیل شود و نشان دهد اپل همچنان فضایی برای جذب کاربران جدید در بازار محصولات مقرون‌به‌صرفه دارد. در حوزه هوش مصنوعی، شرکت «متا (Meta)» با معرفی دستیار شخصی خود به نام «موز (Muse)» توانست توجه کاربران زیادی را جلب کند. این ابزار رایگان و کاربردی که به سرعت توانست میلیون‌ها کاربر در آمریکای شمالی و سایر نقاط جهان جذب کند، به بخش کلیدی راهبرد سخت‌افزاری و نرم‌افزاری متا تبدیل شده است. مدیران متا امید زیادی دارند که این ایجنت هوش مصنوعی بتواند آینده مالی شرکت را متحول کند. روند دیگری که در سال ۲۰۲۶ توجه همگان را به خود جلب کرد، رشد گوشی‌های تاشو با طراحی پهن‌تر یا اصطلاحاً «اسکات فولدبل (Squat foldables)» بود. شرکت‌هایی مانند سامسونگ با «گلکسی زد فولد ۸ (Galaxy Z Fold 8)» و اپل با «آیفون دو (iPhone Duo)» با تغییر نسبت ابعاد نمایشگرهای تاشو، تجربه‌ای بسیار بهتر برای تماشای ویدیو و استفاده روزمره فراهم کردند که با استقبال بازار روبه‌رو شد. در بخش سرگرمی و بازی، «پلی‌استیشن (PlayStation)» شرکت «سونی (Sony)» سال بسیار قدرتمندی را پشت سر گذاشت. فروش جهانی کنسول «پلی‌استیشن ۵ (PS5)» از مرز ۱۰۰ میلیون دستگاه گذشت و انتشار عناوینی مانند «جی‌تی‌ای ۶ (GTA 6)» رونق دوچندانی به این پلتفرم داد. همچنین به‌روزرسانی‌های نرم‌افزاری «پلی‌استیشن پرتال (PlayStation Portal)» آن را به یک ابزار قدرتمند برای اجرای ابری بازی‌ها تبدیل کرد. شرکت «ریویان (Rivian)» نیز با شاسی‌بلند برقی «ریویان آر ۲ (Rivian R2)» توانست موفقیت بزرگی کسب کند. این خودروی الکتریکی با امکانات پیشرفته، طراحی مناسب برای خانواده‌ها و قیمت رقابتی، تحسین بسیاری از کارشناسان را برانگیخت و جوایز متعددی را از آن خود کرد. در نهایت، پیشرفت فناوری‌های صوتی و تایپ هوش مصنوعی مانند ویژگی «رامبلر (Rambler)» در گوشی‌های «پیکسل ۱۱ (Pixel 11)» گوگل که گفتار طبیعی انسان را به متنی ساختاریافته تبدیل می‌کند، نشان داد که تعامل صوتی با دستگاه‌ها در حال تبدیل شدن به شیوه اصلی ارتباط ما با فناوری است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/techs-biggest-winners-of-2026/l-intro-1797966272.jpg",
-      "status": "sent",
-      "title": "Tech's biggest winners of 2026",
-      "summary": "From a cheaper MacBook to weird little AI guys, here's what caught our eye this year.",
-      "display_title": "بزرگترین برندگان دنیای فناوری در سال ۲۰۲۶",
-      "display_summary": "سال ۲۰۲۶ میلادی سالی پر از تحولات چشمگیر در صنعت فناوری بود که در آن محصولاتی چون مک‌بوک نئو، هوش مصنوعی موز و خودروی برقی ریویان R2 خوش درخشیدند. این گزارش به بررسی مهم‌ترین روندهای فناوری، محصولات برتر و شرکت‌های موفق سال پرداخته است."
-    },
-    {
-      "key": "url:7caa49f7c800087908541724371890bfa6b8c97df26e676c9bb0522aedfeb755",
-      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-      "message": "<b>📰 ابهامات و ادعاهای شرکت متا (Meta) درباره قابلیت‌های حفظ حریم خصوصی عینک‌های هوشمند</b>\n\nشرکت متا (Meta) ادعا می‌کند که عینک‌های هوشمند ری‌بن متا (Ray-Ban Meta) از سال‌ها پیش مجهز به قابلیت‌های خودکار برای محو کردن چهره‌ها و حذف صدای اطرافیان بوده‌اند. با این حال، بررسی خبرنگاران و فعالان حریم خصوصی نشان می‌دهد که این ویژگی‌ها هرگز به طور شفاف اطلاع‌رسانی نشده‌اند و ابهامات زیادی درباره عملکرد واقعی آن‌ها وجود دارد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>شرکت متا (Meta) اخیراً ادعاهای عجیبی را درباره قابلیت‌های حفظ حریم خصوصی عینک‌های هوشمند خود مطرح کرده است که با سردرگمی کارشناسان و خبرنگاران حوزه فناوری مواجه شده است. ماجرا از آنجا آغاز شد که پس از معرفی قابلیت‌های شفاف حریم خصوصی توسط شرکت گوگل (Google) برای عینک‌های واقعیت توسعه‌یافته جدیدش، یکی از سخنگویان متا به نام توماس ریچاردز (Thomas Richards) ایمیلی به خبرنگار وب‌سایت ورج (The Verge)، ویکتوریا سانگ (Victoria Song)، ارسال کرد. در این ایمیل ادعا شد که متا سال‌هاست ویژگی منحصر‌به‌فردی برای حفظ حریم خصوصی روی عینک‌های هوشمند خود دارد که به طور خودکار چهره‌ها و صدای اطرافیان را پیش از ارسال به سرورهای شرکت پنهان می‌کند. این ادعا در حالی مطرح شد که بررسی آرشیوها، یادداشت‌های مصاحبه‌ها و ارتباطات پیشین شرکت نشان می‌دهد متا هرگز به طور رسمی و شفاف چنین قابلیت‌هایی را به عنوان ویژگی‌های برجسته حریم خصوصی اعلام نکرده بود. اگرچه جستجوی عمیق‌تر در بخش پرسش‌های متداول وب‌سایت متا نشان داد که اشاراتی مبهم و پنهان درباره محو کردن خودکار چهره‌ها و پلاک خودروها وجود دارد، اما زمان فعال‌سازی و نحوه دقیق عملکرد این سیستم‌ها همچنان در هاله‌ای از ابهام است. فعالان حریم خصوصی نیز در آزمایش‌های خود دریافتند که سیستم‌های هوش مصنوعی متا (Meta AI) همچنان در برخی موارد قادر به تشخیص احساسات یا شناسایی افراد مشهور از روی تصاویر هستند. علاوه بر پنهان‌سازی چهره، شرکت متا ادعا کرده است که عینک‌های این شرکت از فناوری حذف صدای جانبی یا همان رد کردن گفتگوی اطرافیان (Side-speech rejection) بهره می‌برند تا صدای افرادی غیر از کاربر اصلی پردازش نشود. این در حالی است که در تست‌های عملی، این عینک‌ها گاهی به فرامینی از سوی افراد پیرامون کاربر واکنش نشان داده‌اند و مستندات ارائه‌شده توسط متا بیشتر به فناوری‌های حذف نویز صوتی شباهت دارند تا حفاظت از حریم خصوصی افراد غریبه. این رویکرد غیرشفاف و مبهم از سوی متا در شرایطی رخ می‌دهد که محصولات پوشیدنی این شرکت به دلیل نگرانی‌های امنیتی و انتقادات عمومی درباره نقض حریم خصوصی زیر ذره‌بین قرار دارند. کارشناسان معتقدند که ابهام در سیاست‌های حریم خصوصی و عدم شفافیت در اطلاع‌رسانی، اعتماد عمومی را به شدت خدشه‌دار می‌کند و باعث می‌شود حتی تلاش‌های مثبت شرکت‌های فناوری برای رعایت حریم خصوصی نیز با بدبینی عموم مواجه شود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all",
-      "status": "sent",
-      "title": "Meta is glasslighting me on smart glasses privacy",
-      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before [&#8230;]",
-      "display_title": "ابهامات و ادعاهای شرکت متا (Meta) درباره قابلیت‌های حفظ حریم خصوصی عینک‌های هوشمند",
-      "display_summary": "شرکت متا (Meta) ادعا می‌کند که عینک‌های هوشمند ری‌بن متا (Ray-Ban Meta) از سال‌ها پیش مجهز به قابلیت‌های خودکار برای محو کردن چهره‌ها و حذف صدای اطرافیان بوده‌اند. با این حال، بررسی خبرنگاران و فعالان حریم خصوصی نشان می‌دهد که این ویژگی‌ها هرگز به طور شفاف اطلاع‌رسانی نشده‌اند و ابهامات زیادی درباره عملکرد واقعی آن‌ها وجود دارد."
-    },
-    {
-      "key": "url:e9de73f7f78de208187020d7eece2e78de0c7d407a053e482cc3114ea3356db1",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "message": "<b>📰 پیشنهاد سام آلتمن برای تأسیس یک نهاد فدرال جدید جهت نظارت بر امنیت هوش مصنوعی</b>\n\nمدیرعامل شرکت اوپن‌ای‌آی، سام آلتمن، خواستار ایجاد یک سازمان فدرال جدید در ایالات متحده شد تا از خطرات احتمالی هوش مصنوعی جلوگیری کرده و منافع عمومی را تضمین کند. او تأکید کرد که مدل‌های هوش مصنوعی در برخی ابعاد مهم از انسان‌ها پیشی گرفته‌اند و این تحول نیازمند توجه ویژه دولت است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سام آلتمن (Sam Altman)، هم‌بنیان‌گذار و مدیرعامل شرکت اوپن‌ای‌آی (OpenAI)، از دولت ایالات متحده درخواست کرده است تا یک آژانس فدرال جدید را با هدف محافظت از عموم در برابر خطرات ناشی از فناوری هوش مصنوعی و در عین حال تضمین بهره‌مندی جامعه از مزایای آن تأسیس کند. این پیشنهاد در پی تحولات اخیر و پیشرفت چشمگیر مدل‌های هوش مصنوعی مطرح شده است. آلتمن در پیامی که در شبکه اجتماعی ایکس (X) منتشر کرد، وضعیت کنونی را مقطعی بحرانی برای این صنعت توصیف کرد و نوشت که مدل‌های هوش مصنوعی در برخی جنبه‌های مهم از انسان‌ها هوشمندتر شده‌اند. به باور وی، این یک تغییر کیفی است که توجه و دخالت مستقیم دولت فدرال را ایجاب می‌کند. پیش از این نیز چهره‌های سرشناس دیگری مانند داریا امودی (Dario Amodei)، مدیرعامل شرکت آنتروپیک (Anthropic)، و ایلان ماسک (Elon Musk)، مدیرعامل شرکت اسپیس‌اکس‌ال (SpaceXAI)، درباره لزوم کُند کردن روند پیشرفت فناوری‌های پیشرو و لزوم هماهنگی بین نهادهای دولتی و آزمایشگاه‌های پیشرو هشدار داده بودند. بر اساس پیشنهاد آژانس پیشنهادی آلتمن، این نهاد باید صرفاً بر قدرتمندترین آزمایشگاه‌های هوش مصنوعی و سامانه‌هایی تمرکز کند که توانایی منطقی ایجاد آسیب‌های فاجعه‌بار را دارند. این سامانه‌ها برای ادامه توسعه خود ملزم به رعایت محدودیت‌های توانمندی مشترک و برآورده کردن الزامات ارزیابی ایمنی خواهند بود. آلتمن همچنین خاطرنشان کرد که این نهاد در نهایت باید محدودیت‌هایی را برای میزان هوشمندی هوش مصنوعی نسبت به انسان تعیین کند تا اطمینان حاصل شود کنترل آینده همچنان در دست انسان باقی می‌ماند؛ البته این محدودیت‌ها می‌توانند با افزایش توانمندی‌های بشری در طول زمان افزایش یابند. این پیشنهاد در حالی مطرح می‌شود که بحث و تبادل نظر درباره میزان و نحوه مداخله نهادهای دولتی در تنظیم‌گری هوش مصنوعی همچنان میان فعالان صنعت فناوری ادامه دارد و نظرات متفاوتی درباره تأثیر این قوانین بر رقابت بین‌المللی آزمایشگاه‌ها وجود دارد. کارشناسان پیش‌بینی می‌کنند بحث‌ها پیرامون ایجاد ساختارهای نظارتی جدید برای هوش مصنوعی در ماه‌های آینده شدت بگیرد.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-      "status": "sent",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "display_title": "پیشنهاد سام آلتمن برای تأسیس یک نهاد فدرال جدید جهت نظارت بر امنیت هوش مصنوعی",
-      "display_summary": "مدیرعامل شرکت اوپن‌ای‌آی، سام آلتمن، خواستار ایجاد یک سازمان فدرال جدید در ایالات متحده شد تا از خطرات احتمالی هوش مصنوعی جلوگیری کرده و منافع عمومی را تضمین کند. او تأکید کرد که مدل‌های هوش مصنوعی در برخی ابعاد مهم از انسان‌ها پیشی گرفته‌اند و این تحول نیازمند توجه ویژه دولت است."
-    },
     {
       "key": "url:0b064ee74d93b6c6daa4537c402394a6ef2fb2103801debb67e6b5f4ae14fd16",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -9520,162 +9487,272 @@
     {
       "key": "url:253dcd8bc639503df8431097819c52ea3b9b24da77524a9325af9a8463ea8c02",
       "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
+      "message": "<b>📰 آموزش کپی کردن متن از روی تصاویر در آیفون و اندروید</b>\n\nاستخراج متن از تصاویر و ویدیوها در گوشی‌های هوشمند به لطف ابزارهای پیشرفته بسیار ساده شده است. کاربران آیفون (iPhone) و اندروید (Android) می‌توانند بدون نیاز به نصب برنامه‌های جانبی و با استفاده از قابلیت‌های داخلی، متن دلخواه خود را کپی کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>دیگر نیازی نیست متن موجود در عکس‌ها یا ویدیوها را به صورت دستی تایپ کنید. گوشی‌های هوشمند امروزی مجهز به قابلیت‌های قدرتمندی برای استخراج مستقیم متن از تصاویر هستند. شرکت‌های بزرگ فناوری ابزارهای گوناگونی مانند ابزار هوش مصنوعی سری (Siri AI) در اپل (Apple) و گوگل لنز (Google Lens) را برای تسهیل این فرآیند توسعه داده‌اند. در سیستم‌عامل iOS، قابلیت «لایو تکست» (Live Text) به کاربران آیفون و آیپد (iPad) اجازه می‌دهد تا به راحتی متن‌ها را در عکس‌ها و ویدیوها هایلایت کرده و کپی کنند. برای فعال‌سازی این ویژگی کافی است به تنظیمات گوشی مراجعه کرده و از بخش زبان و منطقه، گزینه Live Text را فعال کنید. پس از آن، با باز کردن تصویر در اپلیکیشن فوتوز (Photos) و نگه داشتن انگشت روی کلمات، می‌توانید متن مورد نظر را کپی نمایید. همچنین دکمه مخصوص لایو تکست امکان انجام کارهایی مانند ترجمه، جستجو در فرهنگ لغت یا تماس مستقیم را فراهم می‌کند. در دستگاه‌های اندرویدی نیز فرآیند مشابهی وجود دارد. کاربران می‌توانند با استفاده از اپلیکیشن گوگل فوتوز (Google Photos) و ضربه زدن روی آیکون گوگل لنز، متن موجود در عکس را انتخاب کنند. علاوه بر این، در برخی گوشی‌های اندرویدی مدرن مانند محصولات سامسونگ (Samsung)، گوگل پیکسل (Google Pixel) و موترولا (Motorola)، قابلیت «سرکل تو سرچ» (Circle to Search) تعبیه شده است که به کاربران اجازه می‌دهد تنها با دایره کشیدن دور متن، آن را کپی کرده و جستجو نمایند. این امکانات کاربردی، نیاز به نصب برنامه‌های شخص ثالث را به حداقل رسانده و تجربه کاربری را به شکل قابل توجهی بهبود بخشیده‌اند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/how-to-copy-text-from-photos-on-your-iphone-or-android/l-intro-1797306319.jpg",
+      "status": "sent",
       "title": "How to copy text from photos on your iPhone or Android",
       "summary": "We've come a long way from having to type out text you see in a photo or video. Here's how to grab the text directly, whether you're on Android or iOS.",
       "display_title": "آموزش کپی کردن متن از روی تصاویر در آیفون و اندروید",
-      "display_summary": "استخراج متن از تصاویر و ویدیوها در گوشی‌های هوشمند به لطف ابزارهای پیشرفته بسیار ساده شده است. کاربران آیفون (iPhone) و اندروید (Android) می‌توانند بدون نیاز به نصب برنامه‌های جانبی و با استفاده از قابلیت‌های داخلی، متن دلخواه خود را کپی کنند.",
-      "message": "<b>📰 آموزش کپی کردن متن از روی تصاویر در آیفون و اندروید</b>\n\nاستخراج متن از تصاویر و ویدیوها در گوشی‌های هوشمند به لطف ابزارهای پیشرفته بسیار ساده شده است. کاربران آیفون (iPhone) و اندروید (Android) می‌توانند بدون نیاز به نصب برنامه‌های جانبی و با استفاده از قابلیت‌های داخلی، متن دلخواه خود را کپی کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>دیگر نیازی نیست متن موجود در عکس‌ها یا ویدیوها را به صورت دستی تایپ کنید. گوشی‌های هوشمند امروزی مجهز به قابلیت‌های قدرتمندی برای استخراج مستقیم متن از تصاویر هستند. شرکت‌های بزرگ فناوری ابزارهای گوناگونی مانند ابزار هوش مصنوعی سری (Siri AI) در اپل (Apple) و گوگل لنز (Google Lens) را برای تسهیل این فرآیند توسعه داده‌اند. در سیستم‌عامل iOS، قابلیت «لایو تکست» (Live Text) به کاربران آیفون و آیپد (iPad) اجازه می‌دهد تا به راحتی متن‌ها را در عکس‌ها و ویدیوها هایلایت کرده و کپی کنند. برای فعال‌سازی این ویژگی کافی است به تنظیمات گوشی مراجعه کرده و از بخش زبان و منطقه، گزینه Live Text را فعال کنید. پس از آن، با باز کردن تصویر در اپلیکیشن فوتوز (Photos) و نگه داشتن انگشت روی کلمات، می‌توانید متن مورد نظر را کپی نمایید. همچنین دکمه مخصوص لایو تکست امکان انجام کارهایی مانند ترجمه، جستجو در فرهنگ لغت یا تماس مستقیم را فراهم می‌کند. در دستگاه‌های اندرویدی نیز فرآیند مشابهی وجود دارد. کاربران می‌توانند با استفاده از اپلیکیشن گوگل فوتوز (Google Photos) و ضربه زدن روی آیکون گوگل لنز، متن موجود در عکس را انتخاب کنند. علاوه بر این، در برخی گوشی‌های اندرویدی مدرن مانند محصولات سامسونگ (Samsung)، گوگل پیکسل (Google Pixel) و موترولا (Motorola)، قابلیت «سرکل تو سرچ» (Circle to Search) تعبیه شده است که به کاربران اجازه می‌دهد تنها با دایره کشیدن دور متن، آن را کپی کرده و جستجو نمایند. این امکانات کاربردی، نیاز به نصب برنامه‌های شخص ثالث را به حداقل رسانده و تجربه کاربری را به شکل قابل توجهی بهبود بخشیده‌اند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/how-to-copy-text-from-photos-on-your-iphone-or-android/l-intro-1797306319.jpg",
-      "status": "sent"
+      "display_summary": "استخراج متن از تصاویر و ویدیوها در گوشی‌های هوشمند به لطف ابزارهای پیشرفته بسیار ساده شده است. کاربران آیفون (iPhone) و اندروید (Android) می‌توانند بدون نیاز به نصب برنامه‌های جانبی و با استفاده از قابلیت‌های داخلی، متن دلخواه خود را کپی کنند."
     },
     {
       "key": "url:1d6c8185a3652417b6482974c5d46fc58b5b72685c6395a53abdcd0bab3bb9cc",
       "url": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
+      "message": "<b>📰 مزایا و معایب فعال‌سازی فناوری‌های اکس‌ام‌پی (XMP) یا اکسپو (EXPO) بر روی رم (RAM) کامپیوتر</b>\n\nفعال‌سازی پروفایل‌های حافظه اکس‌ام‌پی (XMP) اینتل (Intel) و اکسپو (EXPO) ای‌ام‌دی (AMD) روشی ساده و کارآمد برای افزایش سرعت رم (RAM) کامپیوتر بدون نیاز به خرید قطعات جدید است. با این حال، کاربران باید از مزایا، نحوه تنظیم در محیط بایوس (BIOS) و خطرات احتمالی ناپایداری سیستم آگاه باشند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با توجه به افزایش قیمت قطعات حافظه در بازار سخت‌افزار، بسیاری از کاربران رایانه‌های شخصی (PC) ناچارند برای مدت طولانی‌تری از قطعات موجود خود استفاده کنند. یکی از بهترین روش‌ها برای استخراج عملکرد اضافی از ماژول‌های رم (RAM)، استفاده از فناوری‌های اکس‌ام‌پی (XMP) شرکت اینتل (Intel) یا اکسپو (EXPO) شرکت ای‌ام‌دی (AMD) است. این فناوری‌ها حدس و گمان را در تنظیم حافظه برای اجرای بهینه سرعت حذف می‌کنند و علاوه بر افزایش نرخ فریم در بازی‌ها، می‌توانند لگ و تاخیر را در پردازش‌های سنگین کاهش دهند. تکنولوژی اکس‌ام‌پی (XMP) که مخفف عبارت پروفایل‌های حافظه اکستریم (Extreme Memory Profiles) است، توسط شرکت اینتل (Intel) توسعه یافته و فناوری اکسپو (EXPO) مخفف پروفایل‌های توسعه‌یافته برای اورکلاک (Extended Profiles for Overclocking) از سوی شرکت ای‌ام‌دی (AMD) ارائه شده است. هدف اصلی این ابزارها اجازه دادن به رم (RAM) برای کار با سرعت‌های تبلیغ‌شده توسط سازنده است، چرا که به‌طور پیش‌فرض مادربردها رم را روی سرعت‌های پایین‌تر و ایمن تعیین‌شده توسط سازمان جی‌دسک (JEDEC) اجرا می‌کنند. برای فعال‌سازی این قابلیت‌ها، کاربران باید هنگام راه‌اندازی مجدد سیستم وارد محیط بایوس (BIOS) مادربرد شوند. پس از ورود به منوی بایوس، با یافتن گزینه مربوط به اکس‌ام‌پی (XMP)، دی‌اوسی‌پی (DOCP) یا اکسپو (EXPO)، می‌توان پروفایل‌های از پیش‌تعیین‌شده را فعال کرد. معمولاً پروفایل یک (Profile 1) بهترین تعادل میان پایداری و عملکرد را ارائه می‌دهد، در حالی که پروفایل دو (Profile 2) ممکن است اورکلاک بالاتری را با ریسک کمتر پایداری عرضه کند. پس از ذخیره تنظیمات، سیستم راه‌اندازی مجدد شده و کاربران می‌توانند سرعت جدید رم را از طریق بخش تسک منیجر (Task Manager) سیستم‌عامل ویندوز (Windows) بررسی کنند. مزایای استفاده از این فناوری‌ها شامل دسترسی آسان و بدون نیاز به دانش تخصصی برای دستکاری ولتاژ و فرکانس‌های کلاک است. همچنین در سناریوهای وابسته به پردازنده مرکزی (CPU) مانند بازی‌های جهان‌باز، سرعت بالاتر رم به بهبود حداقل فریم (1% low FPS) کمک شایانی می‌کند. با این وجود، اورکلاک رم خطراتی نیز به همراه دارد و ممکن است در برخی موارد به ناپایداری سیستم منجر شود. در نتیجه، فعال‌سازی این پروفایل‌ها راهکاری مقرون‌به‌صرفه برای ارتقای عملکرد سیستم بدون نیاز به خرید رم جدید به شمار می‌رود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-enabling-xmp-or-expo-on-your-ram/l-intro-1797281883.jpg",
+      "status": "sent",
       "title": "The pros and cons of enabling XMP or EXPO on your RAM",
       "summary": "Speed up your RAM without having to shell out for an upgrade",
       "display_title": "مزایا و معایب فعال‌سازی فناوری‌های اکس‌ام‌پی (XMP) یا اکسپو (EXPO) بر روی رم (RAM) کامپیوتر",
-      "display_summary": "فعال‌سازی پروفایل‌های حافظه اکس‌ام‌پی (XMP) اینتل (Intel) و اکسپو (EXPO) ای‌ام‌دی (AMD) روشی ساده و کارآمد برای افزایش سرعت رم (RAM) کامپیوتر بدون نیاز به خرید قطعات جدید است. با این حال، کاربران باید از مزایا، نحوه تنظیم در محیط بایوس (BIOS) و خطرات احتمالی ناپایداری سیستم آگاه باشند.",
-      "message": "<b>📰 مزایا و معایب فعال‌سازی فناوری‌های اکس‌ام‌پی (XMP) یا اکسپو (EXPO) بر روی رم (RAM) کامپیوتر</b>\n\nفعال‌سازی پروفایل‌های حافظه اکس‌ام‌پی (XMP) اینتل (Intel) و اکسپو (EXPO) ای‌ام‌دی (AMD) روشی ساده و کارآمد برای افزایش سرعت رم (RAM) کامپیوتر بدون نیاز به خرید قطعات جدید است. با این حال، کاربران باید از مزایا، نحوه تنظیم در محیط بایوس (BIOS) و خطرات احتمالی ناپایداری سیستم آگاه باشند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با توجه به افزایش قیمت قطعات حافظه در بازار سخت‌افزار، بسیاری از کاربران رایانه‌های شخصی (PC) ناچارند برای مدت طولانی‌تری از قطعات موجود خود استفاده کنند. یکی از بهترین روش‌ها برای استخراج عملکرد اضافی از ماژول‌های رم (RAM)، استفاده از فناوری‌های اکس‌ام‌پی (XMP) شرکت اینتل (Intel) یا اکسپو (EXPO) شرکت ای‌ام‌دی (AMD) است. این فناوری‌ها حدس و گمان را در تنظیم حافظه برای اجرای بهینه سرعت حذف می‌کنند و علاوه بر افزایش نرخ فریم در بازی‌ها، می‌توانند لگ و تاخیر را در پردازش‌های سنگین کاهش دهند. تکنولوژی اکس‌ام‌پی (XMP) که مخفف عبارت پروفایل‌های حافظه اکستریم (Extreme Memory Profiles) است، توسط شرکت اینتل (Intel) توسعه یافته و فناوری اکسپو (EXPO) مخفف پروفایل‌های توسعه‌یافته برای اورکلاک (Extended Profiles for Overclocking) از سوی شرکت ای‌ام‌دی (AMD) ارائه شده است. هدف اصلی این ابزارها اجازه دادن به رم (RAM) برای کار با سرعت‌های تبلیغ‌شده توسط سازنده است، چرا که به‌طور پیش‌فرض مادربردها رم را روی سرعت‌های پایین‌تر و ایمن تعیین‌شده توسط سازمان جی‌دسک (JEDEC) اجرا می‌کنند. برای فعال‌سازی این قابلیت‌ها، کاربران باید هنگام راه‌اندازی مجدد سیستم وارد محیط بایوس (BIOS) مادربرد شوند. پس از ورود به منوی بایوس، با یافتن گزینه مربوط به اکس‌ام‌پی (XMP)، دی‌اوسی‌پی (DOCP) یا اکسپو (EXPO)، می‌توان پروفایل‌های از پیش‌تعیین‌شده را فعال کرد. معمولاً پروفایل یک (Profile 1) بهترین تعادل میان پایداری و عملکرد را ارائه می‌دهد، در حالی که پروفایل دو (Profile 2) ممکن است اورکلاک بالاتری را با ریسک کمتر پایداری عرضه کند. پس از ذخیره تنظیمات، سیستم راه‌اندازی مجدد شده و کاربران می‌توانند سرعت جدید رم را از طریق بخش تسک منیجر (Task Manager) سیستم‌عامل ویندوز (Windows) بررسی کنند. مزایای استفاده از این فناوری‌ها شامل دسترسی آسان و بدون نیاز به دانش تخصصی برای دستکاری ولتاژ و فرکانس‌های کلاک است. همچنین در سناریوهای وابسته به پردازنده مرکزی (CPU) مانند بازی‌های جهان‌باز، سرعت بالاتر رم به بهبود حداقل فریم (1% low FPS) کمک شایانی می‌کند. با این وجود، اورکلاک رم خطراتی نیز به همراه دارد و ممکن است در برخی موارد به ناپایداری سیستم منجر شود. در نتیجه، فعال‌سازی این پروفایل‌ها راهکاری مقرون‌به‌صرفه برای ارتقای عملکرد سیستم بدون نیاز به خرید رم جدید به شمار می‌رود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-enabling-xmp-or-expo-on-your-ram/l-intro-1797281883.jpg",
-      "status": "sent"
+      "display_summary": "فعال‌سازی پروفایل‌های حافظه اکس‌ام‌پی (XMP) اینتل (Intel) و اکسپو (EXPO) ای‌ام‌دی (AMD) روشی ساده و کارآمد برای افزایش سرعت رم (RAM) کامپیوتر بدون نیاز به خرید قطعات جدید است. با این حال، کاربران باید از مزایا، نحوه تنظیم در محیط بایوس (BIOS) و خطرات احتمالی ناپایداری سیستم آگاه باشند."
     },
     {
       "key": "url:fc33dae58bf3bcd87d4ebcfd5a84520656ad3eb68a779a668e4152304f3d3ff3",
       "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+      "message": "<b>📰 بررسی قابلیت‌ها و امکانات آیفون در حالت قفل‌شده؛ چه کارهایی بدون باز کردن قفل گوشی امکان‌پذیر است؟</b>\n\nگوشی‌های آیفون (iPhone) حتی زمانی که قفل هستند، امکان دسترسی به برخی قابلیت‌ها مانند دوربین، چراغ قوه، ابزارک‌ها و تماس‌های اضطراری را فراهم می‌کنند. آگاهی از این ویژگی‌ها به کاربران کمک می‌کند تا با سفارشی‌سازی تنظیمات، امنیت حریم خصوصی خود را افزایش دهند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اگرچه سیستم تشخیص چهره فیس‌دید (Face ID) در مدل‌های مدرن آیفون (iPhone) بسیار سریع عمل می‌کند، اما سیستم‌عامل این گوشی‌ها امکانات متنوعی را حتی پیش از باز کردن قفل صفحه در اختیار کاربران و اطرافیان قرار می‌دهد. برخی از این قابلیت‌ها بسیار کاربردی و نجات‌بخش هستند، در حالی که برخی دیگر ممکن است از نظر امنیتی چالش‌برانگیز باشند. یکی از شناخته‌شده‌ترین قابلیت‌ها، دسترسی سریع به دوربین و چراغ‌قیشه از طریق آیکون‌های پایین صفحه قفل است. کاربران می‌توانند با نگه‌داشتن آیکون دوربین یا کشیدن انگشت به سمت چپ، به تمام قابلیت‌های اپلیکیشن دوربین (Camera) دسترسی پیدا کنند. با این حال، عکس‌های گرفته‌شده در این حالت تنها پس از احراز هویت قابل ویرراک یا اشتراک‌گذاری خواهند بود. همچنین امکان سفارشی‌سازی این میانبرها در نسخه‌های جدید آی‌اواس (iOS) فراهم شده است. بخش دیگری که بدون باز کردن قفل در دسترس قرار دارد، نمای امروز (Today View) یا همان ابزارک‌ها (Widgets) است. با کشیدن انگشت از چپ به راست روی صفحه قفل، این بخش نمایان می‌شود. اگرچه مشاهده ابزارک‌ها آزاد است، اما باز کردن برنامه‌های مربوطه معمولاً به تأیید هویت با اثر انگشت، چهره یا رمز عبور نیاز دارد. در شرایط اضطراری، هر فردی می‌تواند حتی بدون دانستن رمز عبور، با فشردن گزینه «Emergency» در پایین صفحه، با اورژانس تماس بگیرد و اطلاعات پزشکی (Medical ID) مالک گوشی شامل گروه‌های خونی، آلرژی‌ها و داروهای مصرفی را مشاهده کند. فعال‌سازی این قابلیت از طریق اپلیکیشن سلامت (Health) امکان‌پذیر است. کنترل سنتر (Control Center) نیز به طور پیش‌فرض از روی صفحه قفل قابل دسترس است، اما کارشناسان امنیتی توصیه می‌کنند برای جلوگیری از مواردی مانند فعال‌سازی حالت هواپیما توسط افراد ناشناس و قطع ارتباط گوشی با سرویس پیدا کردن من (Find My)، این دسترسی را از طریق تنظیمات فیس‌دید و رمز عبور (Face ID &amp; Passcode) غیرفعال کنید. قابلیت‌هایی نظیر فعالیت‌های زنده (Live Activities) برای پیگیری سفارش‌ها و پروازها، حالت استندبای (StandBy) برای تبدیل گوشی به ساعت رومیزی هنگام شارژ افقی، و استفاده از کارت‌های حمل‌ونقل سریع (Express Transit) بدون نیاز به احراز هویت فوری، از دیگر امکانات جذاب آیفون (iPhone) در حالت قفل هستند که شناخت آن‌ها به مدیریت بهتر حریم خصوصی کمک می‌کند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/7-things-you-can-do-with-your-iphone-while-its-locked/l-intro-1797027090.jpg",
+      "status": "sent",
       "title": "7 things you can do with your iPhone while it's locked",
       "summary": "There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much.",
       "display_title": "بررسی قابلیت‌ها و امکانات آیفون در حالت قفل‌شده؛ چه کارهایی بدون باز کردن قفل گوشی امکان‌پذیر است؟",
-      "display_summary": "گوشی‌های آیفون (iPhone) حتی زمانی که قفل هستند، امکان دسترسی به برخی قابلیت‌ها مانند دوربین، چراغ قوه، ابزارک‌ها و تماس‌های اضطراری را فراهم می‌کنند. آگاهی از این ویژگی‌ها به کاربران کمک می‌کند تا با سفارشی‌سازی تنظیمات، امنیت حریم خصوصی خود را افزایش دهند.",
-      "message": "<b>📰 بررسی قابلیت‌ها و امکانات آیفون در حالت قفل‌شده؛ چه کارهایی بدون باز کردن قفل گوشی امکان‌پذیر است؟</b>\n\nگوشی‌های آیفون (iPhone) حتی زمانی که قفل هستند، امکان دسترسی به برخی قابلیت‌ها مانند دوربین، چراغ قوه، ابزارک‌ها و تماس‌های اضطراری را فراهم می‌کنند. آگاهی از این ویژگی‌ها به کاربران کمک می‌کند تا با سفارشی‌سازی تنظیمات، امنیت حریم خصوصی خود را افزایش دهند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اگرچه سیستم تشخیص چهره فیس‌دید (Face ID) در مدل‌های مدرن آیفون (iPhone) بسیار سریع عمل می‌کند، اما سیستم‌عامل این گوشی‌ها امکانات متنوعی را حتی پیش از باز کردن قفل صفحه در اختیار کاربران و اطرافیان قرار می‌دهد. برخی از این قابلیت‌ها بسیار کاربردی و نجات‌بخش هستند، در حالی که برخی دیگر ممکن است از نظر امنیتی چالش‌برانگیز باشند. یکی از شناخته‌شده‌ترین قابلیت‌ها، دسترسی سریع به دوربین و چراغ‌قیشه از طریق آیکون‌های پایین صفحه قفل است. کاربران می‌توانند با نگه‌داشتن آیکون دوربین یا کشیدن انگشت به سمت چپ، به تمام قابلیت‌های اپلیکیشن دوربین (Camera) دسترسی پیدا کنند. با این حال، عکس‌های گرفته‌شده در این حالت تنها پس از احراز هویت قابل ویرراک یا اشتراک‌گذاری خواهند بود. همچنین امکان سفارشی‌سازی این میانبرها در نسخه‌های جدید آی‌اواس (iOS) فراهم شده است. بخش دیگری که بدون باز کردن قفل در دسترس قرار دارد، نمای امروز (Today View) یا همان ابزارک‌ها (Widgets) است. با کشیدن انگشت از چپ به راست روی صفحه قفل، این بخش نمایان می‌شود. اگرچه مشاهده ابزارک‌ها آزاد است، اما باز کردن برنامه‌های مربوطه معمولاً به تأیید هویت با اثر انگشت، چهره یا رمز عبور نیاز دارد. در شرایط اضطراری، هر فردی می‌تواند حتی بدون دانستن رمز عبور، با فشردن گزینه «Emergency» در پایین صفحه، با اورژانس تماس بگیرد و اطلاعات پزشکی (Medical ID) مالک گوشی شامل گروه‌های خونی، آلرژی‌ها و داروهای مصرفی را مشاهده کند. فعال‌سازی این قابلیت از طریق اپلیکیشن سلامت (Health) امکان‌پذیر است. کنترل سنتر (Control Center) نیز به طور پیش‌فرض از روی صفحه قفل قابل دسترس است، اما کارشناسان امنیتی توصیه می‌کنند برای جلوگیری از مواردی مانند فعال‌سازی حالت هواپیما توسط افراد ناشناس و قطع ارتباط گوشی با سرویس پیدا کردن من (Find My)، این دسترسی را از طریق تنظیمات فیس‌دید و رمز عبور (Face ID &amp; Passcode) غیرفعال کنید. قابلیت‌هایی نظیر فعالیت‌های زنده (Live Activities) برای پیگیری سفارش‌ها و پروازها، حالت استندبای (StandBy) برای تبدیل گوشی به ساعت رومیزی هنگام شارژ افقی، و استفاده از کارت‌های حمل‌ونقل سریع (Express Transit) بدون نیاز به احراز هویت فوری، از دیگر امکانات جذاب آیفون (iPhone) در حالت قفل هستند که شناخت آن‌ها به مدیریت بهتر حریم خصوصی کمک می‌کند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/7-things-you-can-do-with-your-iphone-while-its-locked/l-intro-1797027090.jpg",
-      "status": "sent"
+      "display_summary": "گوشی‌های آیفون (iPhone) حتی زمانی که قفل هستند، امکان دسترسی به برخی قابلیت‌ها مانند دوربین، چراغ قوه، ابزارک‌ها و تماس‌های اضطراری را فراهم می‌کنند. آگاهی از این ویژگی‌ها به کاربران کمک می‌کند تا با سفارشی‌سازی تنظیمات، امنیت حریم خصوصی خود را افزایش دهند."
     },
     {
       "key": "url:bc7fd5c75a239bf7d3c2903b3f7910f738a63a5d49b45ccb8330fef1cfd094b1",
       "url": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
+      "message": "<b>📰 مشکلات رایج در سرویس فیس‌تایم (FaceTime) و روش‌های رفع آن‌ها</b>\n\nسرویس فیس‌تایم (FaceTime) شرکت اپل (Apple) با وجود سادگی و محبوبیت، گاهی با مشکلاتی مانند افت کیفیت، تاخیر یا قطعی مواجه می‌شود. این گزارش به بررسی رایج‌ترین ایرادات این سرویس ارتباطی و راهکارهای ساده برای رفع آن‌ها می‌پردازد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سرویس فیس‌تایم (FaceTime) شرکت اپل (Apple) به عنوان یکی از ابزارهای محبوب ارتباط تصویری و صوتی شناخته می‌شود که بر روی اکثر دستگاه‌های این شرکت در دسترس است. با این حال، کاربران گاهی با مشکلاتی نظیر تاخیر در تماس‌ها، افت کیفیت ویدیو، پیام‌های خطای عجیب یا تماس‌های ناشناس روبرو می‌شوند. خوشبختانه بیشتر این مشکلات با چند ترفند ساده قابل حل هستند. پیش از هر اقدامی، توصیه می‌شود سیستم‌عامل دستگاه خود را از طریق بخش تنظیمات (Settings) به‌روزرسانی کنید. همچنین بررسی صفحه وضعیت سیستم اپل (Apple System Status) کمک می‌کند تا مطمئن شوید مشکل از سوی سرورهای شرکت نیست. اگر در یک شبکه اداری یا کاری حضور دارید، ممکن است دسترسی به این سرویس مسدود شده باشد. برای حل مشکلات پایه، سه اصل ساده وجود دارد: الف) حساب کاربری (Account): اطمینان حاصل کنید که با حساب اپل (Apple Account) صحیح خود وارد شده‌اید. همچنین بررسی کنید که تنظیمات حساب در بخش فیس‌تایم (FaceTime) با حساب اصلی دستگاه هماهنگ باشد. ب) پهنای باند (Bandwidth): تصاویر تار یا فریز شده معمولاً ناشی از ضعف اتصال وای‌فای (Wi-Fi) یا اینترنت همراه است. جابجایی به سمت روتر، راه‌اندازی مجدد مودم یا استفاده کوتاه از حالت پرواز (Airplane Mode) می‌تواند به بازیابی اتصال کمک کند. ج) پاکسازی حافظه و منابع (Clearing the decks): غیرفعال‌سازی حالت مصرف بهینه انرژی (Low Power Mode)، بستن برنامه‌های پس‌زمینه و راه‌اندازی مجدد دستگاه از دیگر راهکارهای موثر است. همچنین مطمئن شوید که دسترسی به دوربین و میکروفون برای فیس‌تایم (FaceTime) مجاز باشد. اگر با انجام این موارد مشکل برطرف نشد، در بخش تنظیمات بررسی کنید که شماره تلفن و آدرس ایمیل شما برای دریافت تماس‌ها فعال باشد. محدودیت‌های زمان استفاده از دستگاه (Screen Time) نیز ممکن است دسترسی را مسدود کرده باشد. در صورت مواجهه با تماس‌های مزاحم، می‌توانید قابلیت مسدودسازی تماس‌های ناشناس را در تنظیمات فعال کنید. در نهایت، گیر کردن روی صفحه فعال‌سازی (Waiting for Activation) معمولاً با تنظیم خودکار تاریخ و ساعت یا بازنشانی تنظیمات شبکه (Reset Network Settings) برطرف می‌شود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
+      "status": "sent",
       "title": "Common problems with FaceTime and how to fix them",
       "summary": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
       "display_title": "مشکلات رایج در سرویس فیس‌تایم (FaceTime) و روش‌های رفع آن‌ها",
-      "display_summary": "سرویس فیس‌تایم (FaceTime) شرکت اپل (Apple) با وجود سادگی و محبوبیت، گاهی با مشکلاتی مانند افت کیفیت، تاخیر یا قطعی مواجه می‌شود. این گزارش به بررسی رایج‌ترین ایرادات این سرویس ارتباطی و راهکارهای ساده برای رفع آن‌ها می‌پردازد.",
-      "message": "<b>📰 مشکلات رایج در سرویس فیس‌تایم (FaceTime) و روش‌های رفع آن‌ها</b>\n\nسرویس فیس‌تایم (FaceTime) شرکت اپل (Apple) با وجود سادگی و محبوبیت، گاهی با مشکلاتی مانند افت کیفیت، تاخیر یا قطعی مواجه می‌شود. این گزارش به بررسی رایج‌ترین ایرادات این سرویس ارتباطی و راهکارهای ساده برای رفع آن‌ها می‌پردازد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سرویس فیس‌تایم (FaceTime) شرکت اپل (Apple) به عنوان یکی از ابزارهای محبوب ارتباط تصویری و صوتی شناخته می‌شود که بر روی اکثر دستگاه‌های این شرکت در دسترس است. با این حال، کاربران گاهی با مشکلاتی نظیر تاخیر در تماس‌ها، افت کیفیت ویدیو، پیام‌های خطای عجیب یا تماس‌های ناشناس روبرو می‌شوند. خوشبختانه بیشتر این مشکلات با چند ترفند ساده قابل حل هستند. پیش از هر اقدامی، توصیه می‌شود سیستم‌عامل دستگاه خود را از طریق بخش تنظیمات (Settings) به‌روزرسانی کنید. همچنین بررسی صفحه وضعیت سیستم اپل (Apple System Status) کمک می‌کند تا مطمئن شوید مشکل از سوی سرورهای شرکت نیست. اگر در یک شبکه اداری یا کاری حضور دارید، ممکن است دسترسی به این سرویس مسدود شده باشد. برای حل مشکلات پایه، سه اصل ساده وجود دارد: الف) حساب کاربری (Account): اطمینان حاصل کنید که با حساب اپل (Apple Account) صحیح خود وارد شده‌اید. همچنین بررسی کنید که تنظیمات حساب در بخش فیس‌تایم (FaceTime) با حساب اصلی دستگاه هماهنگ باشد. ب) پهنای باند (Bandwidth): تصاویر تار یا فریز شده معمولاً ناشی از ضعف اتصال وای‌فای (Wi-Fi) یا اینترنت همراه است. جابجایی به سمت روتر، راه‌اندازی مجدد مودم یا استفاده کوتاه از حالت پرواز (Airplane Mode) می‌تواند به بازیابی اتصال کمک کند. ج) پاکسازی حافظه و منابع (Clearing the decks): غیرفعال‌سازی حالت مصرف بهینه انرژی (Low Power Mode)، بستن برنامه‌های پس‌زمینه و راه‌اندازی مجدد دستگاه از دیگر راهکارهای موثر است. همچنین مطمئن شوید که دسترسی به دوربین و میکروفون برای فیس‌تایم (FaceTime) مجاز باشد. اگر با انجام این موارد مشکل برطرف نشد، در بخش تنظیمات بررسی کنید که شماره تلفن و آدرس ایمیل شما برای دریافت تماس‌ها فعال باشد. محدودیت‌های زمان استفاده از دستگاه (Screen Time) نیز ممکن است دسترسی را مسدود کرده باشد. در صورت مواجهه با تماس‌های مزاحم، می‌توانید قابلیت مسدودسازی تماس‌های ناشناس را در تنظیمات فعال کنید. در نهایت، گیر کردن روی صفحه فعال‌سازی (Waiting for Activation) معمولاً با تنظیم خودکار تاریخ و ساعت یا بازنشانی تنظیمات شبکه (Reset Network Settings) برطرف می‌شود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
-      "status": "sent"
+      "display_summary": "سرویس فیس‌تایم (FaceTime) شرکت اپل (Apple) با وجود سادگی و محبوبیت، گاهی با مشکلاتی مانند افت کیفیت، تاخیر یا قطعی مواجه می‌شود. این گزارش به بررسی رایج‌ترین ایرادات این سرویس ارتباطی و راهکارهای ساده برای رفع آن‌ها می‌پردازد."
     },
     {
       "key": "url:fbb16b555618382a742c8618daeeeaee494ca0145a36ec80faf4fa37b7d6b145",
       "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "message": "<b>📰 سال طلایی ذخیره انرژی؛ فناوری‌های نوین فراتر از باتری‌های لیتیوم-یونی می‌روند</b>\n\nسال ۲۰۲۶ برای صنعت ذخیره انرژی یک دوره رشد چشمگیر بود و پیش‌بینی می‌شود این روند در سال‌های آینده با ورود فناوری‌های نوینی مانند باتری‌های سدیم-یونی و آهن-هوا شتاب بیشتری بگیرد. این فناوری‌های جایگزین برای پوشش نیازهای طولانی‌مدت شبکه برق طراحی شده‌اند و بازار را فراتر از محدودیت‌های باتری‌های سنتی توسعه می‌دهند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>حوزه ذخیره‌سازی انرژی سال ۲۰۲۶ را با یک جهش بزرگ پشت سر گذاشت و چشم‌انداز سال‌های آینده حتی درخشان‌تر به نظر می‌رسد. بر اساس آمارهای شرکت «بنشمارک مینرالز (Benchmark Minerals)»، جهان در مسیر نصب نزدیک به ۵۰۰ گیگابات-ساعت ظرفیت ذخیره انرژی در سال جاری قرار دارد و این رقم ممکن است طبق پیش‌بینی «بلومبرگ‌ان‌ئی‌اف (BloombergNEF)» در سال آینده به حدود ۶۴۰ گیگابات-ساعت برسد. بیش از ۹۰ درصد این ظرفیت تاکنون در قالب باتری‌های لیتیوم-یونی تامین شده است، اما طیفی از فناوری‌های جدید آماده‌اند تا معادلات بازار را تغییر داده و سهم خود را افزایش دهند. اگرچه این فناوری‌های نوظهور در سال آینده چالش بزرگی برای پادشاهی باتری‌های لیتیوم-یونی ایجاد نخواهند کرد، اما زمینه را برای عرضه‌های گسترده‌تر در اواخر دهه جاری فراهم می‌سازند. بسیاری از این فناوری‌های جدید تلاش می‌کنند تا انرژی را طی ده‌ها ساعت تامین کنند؛ نقطه ضعفی که شیمی‌های فعلی لیتیوم-یونی دارند زیرا معمولاً حداکثر تا هشت ساعت دوام می‌آورند. در میان گزینه‌های جایگزین، دو فناوری سدیم-یونی و آهن-هوا پیشتاز هستند، در حالی که روش‌های دیگری نیز پشت سر آن‌ها در حال حرکتند. فناوری سدیم-یونی نزدیک‌ترین گزینه به لیتیوم-یونی است. سدیم در جدول تناوبی درست یک ران پایین‌تر از لیتیوم قرار دارد و بسیاری از ویژگی‌های آن را به اشتراک می‌گذارد. هزینه پایین مواد اولیه و طراحی ساده بسته‌ها، از مزایای این فناوری است که نیاز به سیستم‌های مدیریت حرارتی فعال را از بین می‌برد. شرکت‌هایی مانند «مون‌وات (Moonwatt)» و «پیک انرژی (Peak Energy)» پروژه‌های تجاری و شراکت‌های مهمی را با خودروسازانی نظیر «جی‌ام (GM)» آغاز کرده‌اند تا تولید این نوع باتری‌ها را توسعه دهند. فناوری دیگری که بر پایه مواد ارزان‌قیمت توسعه یافته، باتری آهن-هوا است. شرکت‌هایی مانند «اور انرژی (Ore Energy)» و «فرم انرژی (Form Energy)» قراردادهای کلانی با شرکت‌های بزرگ فناوری و توسعه‌دهندگان مراکز داده از جمله «گوگل (Google)» و «کروزرو (Crusoe)» به امضا رسانده‌اند تا بزرگ‌ترین پروژه‌های ذخیره‌سازی باتری جهان را پیاده‌سازی کنند. علاوه بر باتری‌های سنتی، فناوری‌های دیگری مانند باتری‌های جریانی (Flow Batteries) و سامانه‌های ذخیره‌سازی حرارتی توسط شرکت‌هایی نظیر «اکس‌ال باتریز (XL Batteries)»، «نون انرژی (Noon Energy)» و «فورث پاور (Fourth Power)» توسعه یافته‌اند که انرژی را در بلوک‌های گرافیتی یا ترکیبات آلی ذخیره می‌کنند. با گسترش نیاز مراکز داده، خودروهای برقی و واحدهای صنعتی به انرژی، تقاضا برای ذخیره‌سازی افزایش یافته و راه را برای این فناوری‌های طولانی‌مدت هموار می‌کند.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200%2C675",
+      "status": "sent",
       "title": "Energy storage had a big 2026. Its future looks even brighter.",
       "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
       "display_title": "سال طلایی ذخیره انرژی؛ فناوری‌های نوین فراتر از باتری‌های لیتیوم-یونی می‌روند",
-      "display_summary": "سال ۲۰۲۶ برای صنعت ذخیره انرژی یک دوره رشد چشمگیر بود و پیش‌بینی می‌شود این روند در سال‌های آینده با ورود فناوری‌های نوینی مانند باتری‌های سدیم-یونی و آهن-هوا شتاب بیشتری بگیرد. این فناوری‌های جایگزین برای پوشش نیازهای طولانی‌مدت شبکه برق طراحی شده‌اند و بازار را فراتر از محدودیت‌های باتری‌های سنتی توسعه می‌دهند.",
-      "message": "<b>📰 سال طلایی ذخیره انرژی؛ فناوری‌های نوین فراتر از باتری‌های لیتیوم-یونی می‌روند</b>\n\nسال ۲۰۲۶ برای صنعت ذخیره انرژی یک دوره رشد چشمگیر بود و پیش‌بینی می‌شود این روند در سال‌های آینده با ورود فناوری‌های نوینی مانند باتری‌های سدیم-یونی و آهن-هوا شتاب بیشتری بگیرد. این فناوری‌های جایگزین برای پوشش نیازهای طولانی‌مدت شبکه برق طراحی شده‌اند و بازار را فراتر از محدودیت‌های باتری‌های سنتی توسعه می‌دهند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>حوزه ذخیره‌سازی انرژی سال ۲۰۲۶ را با یک جهش بزرگ پشت سر گذاشت و چشم‌انداز سال‌های آینده حتی درخشان‌تر به نظر می‌رسد. بر اساس آمارهای شرکت «بنشمارک مینرالز (Benchmark Minerals)»، جهان در مسیر نصب نزدیک به ۵۰۰ گیگابات-ساعت ظرفیت ذخیره انرژی در سال جاری قرار دارد و این رقم ممکن است طبق پیش‌بینی «بلومبرگ‌ان‌ئی‌اف (BloombergNEF)» در سال آینده به حدود ۶۴۰ گیگابات-ساعت برسد. بیش از ۹۰ درصد این ظرفیت تاکنون در قالب باتری‌های لیتیوم-یونی تامین شده است، اما طیفی از فناوری‌های جدید آماده‌اند تا معادلات بازار را تغییر داده و سهم خود را افزایش دهند. اگرچه این فناوری‌های نوظهور در سال آینده چالش بزرگی برای پادشاهی باتری‌های لیتیوم-یونی ایجاد نخواهند کرد، اما زمینه را برای عرضه‌های گسترده‌تر در اواخر دهه جاری فراهم می‌سازند. بسیاری از این فناوری‌های جدید تلاش می‌کنند تا انرژی را طی ده‌ها ساعت تامین کنند؛ نقطه ضعفی که شیمی‌های فعلی لیتیوم-یونی دارند زیرا معمولاً حداکثر تا هشت ساعت دوام می‌آورند. در میان گزینه‌های جایگزین، دو فناوری سدیم-یونی و آهن-هوا پیشتاز هستند، در حالی که روش‌های دیگری نیز پشت سر آن‌ها در حال حرکتند. فناوری سدیم-یونی نزدیک‌ترین گزینه به لیتیوم-یونی است. سدیم در جدول تناوبی درست یک ران پایین‌تر از لیتیوم قرار دارد و بسیاری از ویژگی‌های آن را به اشتراک می‌گذارد. هزینه پایین مواد اولیه و طراحی ساده بسته‌ها، از مزایای این فناوری است که نیاز به سیستم‌های مدیریت حرارتی فعال را از بین می‌برد. شرکت‌هایی مانند «مون‌وات (Moonwatt)» و «پیک انرژی (Peak Energy)» پروژه‌های تجاری و شراکت‌های مهمی را با خودروسازانی نظیر «جی‌ام (GM)» آغاز کرده‌اند تا تولید این نوع باتری‌ها را توسعه دهند. فناوری دیگری که بر پایه مواد ارزان‌قیمت توسعه یافته، باتری آهن-هوا است. شرکت‌هایی مانند «اور انرژی (Ore Energy)» و «فرم انرژی (Form Energy)» قراردادهای کلانی با شرکت‌های بزرگ فناوری و توسعه‌دهندگان مراکز داده از جمله «گوگل (Google)» و «کروزرو (Crusoe)» به امضا رسانده‌اند تا بزرگ‌ترین پروژه‌های ذخیره‌سازی باتری جهان را پیاده‌سازی کنند. علاوه بر باتری‌های سنتی، فناوری‌های دیگری مانند باتری‌های جریانی (Flow Batteries) و سامانه‌های ذخیره‌سازی حرارتی توسط شرکت‌هایی نظیر «اکس‌ال باتریز (XL Batteries)»، «نون انرژی (Noon Energy)» و «فورث پاور (Fourth Power)» توسعه یافته‌اند که انرژی را در بلوک‌های گرافیتی یا ترکیبات آلی ذخیره می‌کنند. با گسترش نیاز مراکز داده، خودروهای برقی و واحدهای صنعتی به انرژی، تقاضا برای ذخیره‌سازی افزایش یافته و راه را برای این فناوری‌های طولانی‌مدت هموار می‌کند.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200%2C675",
-      "status": "sent"
+      "display_summary": "سال ۲۰۲۶ برای صنعت ذخیره انرژی یک دوره رشد چشمگیر بود و پیش‌بینی می‌شود این روند در سال‌های آینده با ورود فناوری‌های نوینی مانند باتری‌های سدیم-یونی و آهن-هوا شتاب بیشتری بگیرد. این فناوری‌های جایگزین برای پوشش نیازهای طولانی‌مدت شبکه برق طراحی شده‌اند و بازار را فراتر از محدودیت‌های باتری‌های سنتی توسعه می‌دهند."
     },
     {
       "key": "url:c2f69823ea61dfd8f3fa301da9addfe55ac8ce4f3e7cc275b540584fc2c7cb22",
       "url": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
+      "message": "<b>📰 دلایلی برای نگهداری و استفاده مجدد از گوشی‌های قدیمی سامسونگ گلکسی (Samsung Galaxy)</b>\n\nبسیاری از کاربران با عرضه مدل‌های جدید، گوشی‌های قدیمی خود را دور می‌اندازند؛ اما گوشی‌های سامسونگ گلکسی (Samsung Galaxy) به دلیل کیفیت ساخت بالا و به‌روزرسانی‌های طولانی‌مدت همچنان کاربردی هستند. این دستگاه‌ها را می‌توان به عنوان نمایشگر آشپزخانه، مرکز کنترل خانه هوشمند یا ابزارهای کمکی مورداستفاده قرار داد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با عرضه مدل‌های جدید و تازه‌نفس گوشی‌های هوشمند توسط شرکت‌هایی مانند اپل (Apple) و سامسونگ (Samsung)، بسیاری از افراد ترجیح می‌دهند دستگاه‌های قدیمی خود را کنار بگذارند. محصولات شرکت سامسونگ (Samsung) هر سال با ویژگی‌های پیشرفته به‌روز می‌شوند، اما این موضوع به معنای از کار افتادن و بی‌رونق شدن مدل‌های قدیمی‌تر نیست. دلایل متعددی وجود دارد که نشان می‌دهد نگهداری از گوشی‌های نسبتاً قدیمی سامسونگ گلکسی (Samsung Galaxy) کماکان منطقی و مقرون‌به‌صرفه است. یکی از مهم‌ترین مزیت‌های گوشی‌های پرچمدار سامسونگ (Samsung)، ارزش خرید بالا و بازار دست‌دوم قوی آن‌هاست. این دستگاه‌ها به دلیل تقاضای مداوم و تعهد شرکت سازنده به پشتیبانی نرم‌افزاری طولانی‌مدت، قیمت خود را بهتر حفظ می‌کنند. به عنوان مثال، پشتیبانی امنیتی سامسونگ (Samsung) برای برخی مدل‌ها تا هفت سال ادامه دارد که این امر امنیت دستگاه را برای استفاده‌های روزمره تضمین می‌کند. گوشی‌های قدیمی‌تر سامسونگ گلکسی (Samsung Galaxy) دارای ویژگی‌های سخت‌افزاری خاصی هستند که در مدل‌های جدید به دلیل تلاش برای باریک‌تر و سبک‌تر شدن بدنه حذف شده‌اند. مواردی مانند جک ۳.۵ میلی‌متری صدا، درگاه کارت حافظه جانبی میکرو اس‌دی (microSD) و فرستنده اینفرارد (IR Blaster) از جمله امکاناتی هستند که در بسیاری از دستگاه‌های مدرن دیده نمی‌شوند. وجود درگاه کارت حافظه به کاربران اجازه می‌دهد بدون صرف هزینه‌های گزاف، فضای ذخیره‌سازی خود را افزایش دهند. این گوشی‌های قدیمی کاربردهای خلاقانه فراوانی در خانه دارند. برای نمونه، می‌توان آن‌ها را روی دیوار یا پایه‌ای در آشپزخانه نصب کرد تا به عنوان نمایشگر دستور پخت غذا، پخش‌کننده پادکست و موسیقی یا ابزاری برای تنظیم زمان پخت مورداستفاده قرار گیرند؛ به گونه‌ای که گوشی اصلی کاربر از آسیب‌های احتمالی در محیط آشپزخانه در امان بماند. همچنین استفاده از آن‌ها به عنوان مرکز کنترل خانه هوشمند، دوربین مداربسته خانگی یا مانیتور کودک از دیگر کاربردهای عملی این دستگاه‌ها به شمار می‌رود. با توجه به اینکه به‌روزرسانی‌های امنیتی به‌صورت خودکار برای طیف وسیعی از این گوشی‌ها ارسال می‌شود، کاربران نیازی به نگرانی درباره خطرات سایبری نخواهند داشت. بنابراین، پیش از دور انداختن یا فروش ارزان‌قیمت گوشی قدیمی خود، بهتر است به کاربردهای جایگزین و مفید آن در زندگی روزمره فکر کنید.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/the-features-that-will-make-you-want-to-keep-your-older-samsung-galaxy-phones/l-intro-1797342440.jpg",
+      "status": "sent",
       "title": "The features that will make you want to keep your older Samsung Galaxy phones",
       "summary": "Don't trash your old Samsung Galaxy phone. Discover clever ways to reuse legacy handsets as smart home controllers, kitchen displays, or gaming devices.",
       "display_title": "دلایلی برای نگهداری و استفاده مجدد از گوشی‌های قدیمی سامسونگ گلکسی (Samsung Galaxy)",
-      "display_summary": "بسیاری از کاربران با عرضه مدل‌های جدید، گوشی‌های قدیمی خود را دور می‌اندازند؛ اما گوشی‌های سامسونگ گلکسی (Samsung Galaxy) به دلیل کیفیت ساخت بالا و به‌روزرسانی‌های طولانی‌مدت همچنان کاربردی هستند. این دستگاه‌ها را می‌توان به عنوان نمایشگر آشپزخانه، مرکز کنترل خانه هوشمند یا ابزارهای کمکی مورداستفاده قرار داد.",
-      "message": "<b>📰 دلایلی برای نگهداری و استفاده مجدد از گوشی‌های قدیمی سامسونگ گلکسی (Samsung Galaxy)</b>\n\nبسیاری از کاربران با عرضه مدل‌های جدید، گوشی‌های قدیمی خود را دور می‌اندازند؛ اما گوشی‌های سامسونگ گلکسی (Samsung Galaxy) به دلیل کیفیت ساخت بالا و به‌روزرسانی‌های طولانی‌مدت همچنان کاربردی هستند. این دستگاه‌ها را می‌توان به عنوان نمایشگر آشپزخانه، مرکز کنترل خانه هوشمند یا ابزارهای کمکی مورداستفاده قرار داد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با عرضه مدل‌های جدید و تازه‌نفس گوشی‌های هوشمند توسط شرکت‌هایی مانند اپل (Apple) و سامسونگ (Samsung)، بسیاری از افراد ترجیح می‌دهند دستگاه‌های قدیمی خود را کنار بگذارند. محصولات شرکت سامسونگ (Samsung) هر سال با ویژگی‌های پیشرفته به‌روز می‌شوند، اما این موضوع به معنای از کار افتادن و بی‌رونق شدن مدل‌های قدیمی‌تر نیست. دلایل متعددی وجود دارد که نشان می‌دهد نگهداری از گوشی‌های نسبتاً قدیمی سامسونگ گلکسی (Samsung Galaxy) کماکان منطقی و مقرون‌به‌صرفه است. یکی از مهم‌ترین مزیت‌های گوشی‌های پرچمدار سامسونگ (Samsung)، ارزش خرید بالا و بازار دست‌دوم قوی آن‌هاست. این دستگاه‌ها به دلیل تقاضای مداوم و تعهد شرکت سازنده به پشتیبانی نرم‌افزاری طولانی‌مدت، قیمت خود را بهتر حفظ می‌کنند. به عنوان مثال، پشتیبانی امنیتی سامسونگ (Samsung) برای برخی مدل‌ها تا هفت سال ادامه دارد که این امر امنیت دستگاه را برای استفاده‌های روزمره تضمین می‌کند. گوشی‌های قدیمی‌تر سامسونگ گلکسی (Samsung Galaxy) دارای ویژگی‌های سخت‌افزاری خاصی هستند که در مدل‌های جدید به دلیل تلاش برای باریک‌تر و سبک‌تر شدن بدنه حذف شده‌اند. مواردی مانند جک ۳.۵ میلی‌متری صدا، درگاه کارت حافظه جانبی میکرو اس‌دی (microSD) و فرستنده اینفرارد (IR Blaster) از جمله امکاناتی هستند که در بسیاری از دستگاه‌های مدرن دیده نمی‌شوند. وجود درگاه کارت حافظه به کاربران اجازه می‌دهد بدون صرف هزینه‌های گزاف، فضای ذخیره‌سازی خود را افزایش دهند. این گوشی‌های قدیمی کاربردهای خلاقانه فراوانی در خانه دارند. برای نمونه، می‌توان آن‌ها را روی دیوار یا پایه‌ای در آشپزخانه نصب کرد تا به عنوان نمایشگر دستور پخت غذا، پخش‌کننده پادکست و موسیقی یا ابزاری برای تنظیم زمان پخت مورداستفاده قرار گیرند؛ به گونه‌ای که گوشی اصلی کاربر از آسیب‌های احتمالی در محیط آشپزخانه در امان بماند. همچنین استفاده از آن‌ها به عنوان مرکز کنترل خانه هوشمند، دوربین مداربسته خانگی یا مانیتور کودک از دیگر کاربردهای عملی این دستگاه‌ها به شمار می‌رود. با توجه به اینکه به‌روزرسانی‌های امنیتی به‌صورت خودکار برای طیف وسیعی از این گوشی‌ها ارسال می‌شود، کاربران نیازی به نگرانی درباره خطرات سایبری نخواهند داشت. بنابراین، پیش از دور انداختن یا فروش ارزان‌قیمت گوشی قدیمی خود، بهتر است به کاربردهای جایگزین و مفید آن در زندگی روزمره فکر کنید.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/the-features-that-will-make-you-want-to-keep-your-older-samsung-galaxy-phones/l-intro-1797342440.jpg",
-      "status": "sent"
+      "display_summary": "بسیاری از کاربران با عرضه مدل‌های جدید، گوشی‌های قدیمی خود را دور می‌اندازند؛ اما گوشی‌های سامسونگ گلکسی (Samsung Galaxy) به دلیل کیفیت ساخت بالا و به‌روزرسانی‌های طولانی‌مدت همچنان کاربردی هستند. این دستگاه‌ها را می‌توان به عنوان نمایشگر آشپزخانه، مرکز کنترل خانه هوشمند یا ابزارهای کمکی مورداستفاده قرار داد."
     },
     {
       "key": "url:5a5a3ce35c17703f7934de00cec9dfb7ac4c32f286b8643790e0566a3ef76ccf",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "message": "<b>📰 آماده‌ام صندوق ورودی ایمیل خود را به هوش مصنوعی بسپارم</b>\n\nمدیریت صندوق ورودی ایمیل به وظیفه‌ای طاقت‌فرسا و وقت‌گیر تبدیل شده است که کاربران را خسته می‌کند. با ظهور ابزارهای جدید و قابلیت‌های هوش مصنوعی، این احتمال وجود دارد که مدیریت ایمیل‌ها به طور کامل به ربات‌ها و دستیارهای هوشمند واگذار شود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>مدیریت صندوق ورودی ایمیل مدت‌هاست که به یکی از وظایف آزاردهنده و طاقت‌فرسای روزمره تبدیل شده است؛ چرخه‌ای بی‌پایان از پاک کردن پیام‌ها، لغو اشتراک‌ها و دریافت مجدد ایمیل‌های ناخواسته که به ندرت ارزش وقت گذاشتن را دارد. بررسی‌های جدید نشان می‌دهد که با پیشرفت سریع فناوری‌های هوش مصنوعی (AI)، اکنون زمان آن فرا رسیده است که تعامل مستقیم با پلتفرم‌های ایمیل را کنار بگذاریم و این وظیفه را به ربات‌ها واپاریم. در ماه‌های اخیر، ابزارها و دستیارهای هوشمندی مانند قابلیت «اینباکس هوش مصنوعی» (AI Inbox) در جیمیل (Gmail) و دستیار نقطه‌ای «اوپن‌ای‌آی» (OpenAI Dot) نشان داده‌اند که چگونه می‌توانند صندوق‌های ورودی شلوغ را به فهرست‌های کاری ساده و خلوت تبدیل کنند. این ابزارها با فیلتر کردن هرزنامه‌ها و پیام‌های نامهم، فقط نکات کلیدی و پیوندهای مهم را به کاربر نشان می‌دهند و حتی توانایی نگارش پیش‌نویس پاسخ‌ها را دارند. اگرچه برخی کاربران به دلیل حفظ سبک نگارشی خود ترجیح می‌دهند کنترل نهایی را حفظ کنند، اما برای کارهای اداری و روزمره، واگذاری این فرآیند به هوش مصنوعی بسیار وسوسه‌کننده است. بسیاری از ارتباطات کاری و شخصی انسان‌ها امروزه به پیام‌رسان‌ها منتقل شده است و ایمیل عملاً به فضای نامطلوبی برای پیام‌های خودکار و تجاری تبدیل شده است. واگذاری کامل صندوق ورودی به عوامل هوش مصنوعی می‌تواند بهانه‌ای باشد تا ارتباطات انسانی و پیام‌های متنی در پلتفرم‌های دیگر دست‌نخورده باقی بمانند، در حالی که ربات‌ها در پشت صحنه ایمیل‌ها را مدیریت می‌کنند. همان‌طور که نویسنده وب‌سایت «د ورج» (The Verge)، «آلیسون جانسون» (Allison Johnson) اشاره می‌کند، شاید ایمیل مدت‌هاست که راه خود را گم کرده و بهترین راه‌حل این است که مدیریت آن را یک‌جا به هوش مصنوعی بسپاریم.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all",
+      "status": "sent",
       "title": "I’m ready to hand my inbox over to AI",
       "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
       "display_title": "آماده‌ام صندوق ورودی ایمیل خود را به هوش مصنوعی بسپارم",
-      "display_summary": "مدیریت صندوق ورودی ایمیل به وظیفه‌ای طاقت‌فرسا و وقت‌گیر تبدیل شده است که کاربران را خسته می‌کند. با ظهور ابزارهای جدید و قابلیت‌های هوش مصنوعی، این احتمال وجود دارد که مدیریت ایمیل‌ها به طور کامل به ربات‌ها و دستیارهای هوشمند واگذار شود.",
-      "message": "<b>📰 آماده‌ام صندوق ورودی ایمیل خود را به هوش مصنوعی بسپارم</b>\n\nمدیریت صندوق ورودی ایمیل به وظیفه‌ای طاقت‌فرسا و وقت‌گیر تبدیل شده است که کاربران را خسته می‌کند. با ظهور ابزارهای جدید و قابلیت‌های هوش مصنوعی، این احتمال وجود دارد که مدیریت ایمیل‌ها به طور کامل به ربات‌ها و دستیارهای هوشمند واگذار شود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>مدیریت صندوق ورودی ایمیل مدت‌هاست که به یکی از وظایف آزاردهنده و طاقت‌فرسای روزمره تبدیل شده است؛ چرخه‌ای بی‌پایان از پاک کردن پیام‌ها، لغو اشتراک‌ها و دریافت مجدد ایمیل‌های ناخواسته که به ندرت ارزش وقت گذاشتن را دارد. بررسی‌های جدید نشان می‌دهد که با پیشرفت سریع فناوری‌های هوش مصنوعی (AI)، اکنون زمان آن فرا رسیده است که تعامل مستقیم با پلتفرم‌های ایمیل را کنار بگذاریم و این وظیفه را به ربات‌ها واپاریم. در ماه‌های اخیر، ابزارها و دستیارهای هوشمندی مانند قابلیت «اینباکس هوش مصنوعی» (AI Inbox) در جیمیل (Gmail) و دستیار نقطه‌ای «اوپن‌ای‌آی» (OpenAI Dot) نشان داده‌اند که چگونه می‌توانند صندوق‌های ورودی شلوغ را به فهرست‌های کاری ساده و خلوت تبدیل کنند. این ابزارها با فیلتر کردن هرزنامه‌ها و پیام‌های نامهم، فقط نکات کلیدی و پیوندهای مهم را به کاربر نشان می‌دهند و حتی توانایی نگارش پیش‌نویس پاسخ‌ها را دارند. اگرچه برخی کاربران به دلیل حفظ سبک نگارشی خود ترجیح می‌دهند کنترل نهایی را حفظ کنند، اما برای کارهای اداری و روزمره، واگذاری این فرآیند به هوش مصنوعی بسیار وسوسه‌کننده است. بسیاری از ارتباطات کاری و شخصی انسان‌ها امروزه به پیام‌رسان‌ها منتقل شده است و ایمیل عملاً به فضای نامطلوبی برای پیام‌های خودکار و تجاری تبدیل شده است. واگذاری کامل صندوق ورودی به عوامل هوش مصنوعی می‌تواند بهانه‌ای باشد تا ارتباطات انسانی و پیام‌های متنی در پلتفرم‌های دیگر دست‌نخورده باقی بمانند، در حالی که ربات‌ها در پشت صحنه ایمیل‌ها را مدیریت می‌کنند. همان‌طور که نویسنده وب‌سایت «د ورج» (The Verge)، «آلیسون جانسون» (Allison Johnson) اشاره می‌کند، شاید ایمیل مدت‌هاست که راه خود را گم کرده و بهترین راه‌حل این است که مدیریت آن را یک‌جا به هوش مصنوعی بسپاریم.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all",
-      "status": "sent"
+      "display_summary": "مدیریت صندوق ورودی ایمیل به وظیفه‌ای طاقت‌فرسا و وقت‌گیر تبدیل شده است که کاربران را خسته می‌کند. با ظهور ابزارهای جدید و قابلیت‌های هوش مصنوعی، این احتمال وجود دارد که مدیریت ایمیل‌ها به طور کامل به ربات‌ها و دستیارهای هوشمند واگذار شود."
     },
     {
       "key": "url:3c6af0b0b2177301de08d05cdf09ea9b76f50bbb5b791b04cf1787321b6416cc",
       "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
+      "message": "<b>📰 سال ۲۰۲۶؛ آغاز روند واقعی شکست شرکت‌های رسانه‌های اجتماعی در دادگاه‌ها</b>\n\nسال ۲۰۲۶ نقطه عطفی در پرونده‌های حقوقی علیه غول‌های فناوری بود؛ زیرا دادگاه‌ها شروع به صدور احکام سنگین علیه شرکت‌هایی مانند متا و یوتیوب به دلیل آسیب‌های روانی و مسائل ایمنی نوجوانان کردند. این روند حقوقی جدید که فراتر از قوانین سنتی مصونیت اینترنت عمل می‌کند، می‌تواند آینده صنعت فناوری و هوش مصنوعی را نیز تحت تأثیر قرار دهد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سال ۲۰۲۶ میلادی برای شرکت‌های بزرگ رسانه‌های اجتماعی به نقطه عطفی دشوار در دادگاه‌ها تبدیل شد. این پلتفرم‌ها طی سال‌های گذشته همواره با اتهسامات مربوط به ایمنی نوجوانان و آسیب‌های روانی کاربران جوان روبه‌رو بودند، اما جریان سیل‌آسای پرونده‌های حقوقی جدید علیه شرکت‌هایی نظیر متا (Meta)، یوتیوب (YouTube)، تیک‌تاک (TikTok) و اسنپ (Snap) روند امور را به‌کلی تغییر داد. پس از سال‌ها اتکا به ماده ۲۳۰ قانون نزاکت ارتباطات (Section 230 of the Communications Decency Act) که پلتفرم‌های آنلاین را به طور گسترده‌ای از مسئولیت‌پذیری در قبال اقدامات کاربران مصون می‌دارد، وکلای دادگستری نظریه‌های حقوقی تازه‌ای را به آزمایش گذاشته‌اند. مقام‌های ایالتی از قوانین حمایت از مصرف‌کننده برای هدف قرار دادن این غول‌های فناوری به دلیل گمراه کردن کاربران درباره ایمنی پلتفرم‌ها استفاده کرده‌اند. همچنین دعاوی مربوط به صدمات شخصی به عنوان یک استراتژی کارآمد ظاهر شده است که ناظران آن را با پرونده‌های تاریخی علیه شرکت‌های دخانیات در نسل‌های گذشته مقایسه می‌کنند. این استراتژی‌ها تاکنون نتایج ملموسی داشته‌اند. در ابتدای سال جاری میلادی، هیئت منصفه‌ای در لس‌آنجلس شرکت‌های متا و یوتیوب را محکوم کرد که به دلیل ویژگی‌های اعتیادآور پلتفرم‌هایشان، ۶ میلیون دلار به زنی که می‌گوید در دوران کودکی آسیب دیده است، غرامت پرداخت کنند. یک روز پس از آن، دادگاهی در نیومکزیکو شرکت متا را به پرداخت جریمه‌ای ۳۷۵ میلیون دلاری محکوم کرد؛ چرا که هیئت منصفه تشخیص داد این شرکت قوانین حمایت از مصرف‌کننده ایالت در زمینه ایمنی کودکان را نقض کرده است. قاضی پرونده همچنین متا را ملزم به اعمال حفاظت‌های حریم خصوصی جدید برای نوجوانان کرد. افشای هزاران ایمیل داخلی و اسناد شرکتی در جریان تحقیقات قضایی، بینش تازه‌ای به منتقدان داده است. برای نمونه، به کارکنان متا گفته شده بود که دسترسی مدیران ارشد به داده‌های ایمنی نوجوانان را «محدود» کنند و کارکنان اسنپ نیز نگرانی‌هایی را درباره نقش ادعایی فیلتر سرعت اسنپ‌چت پیش از وقوع تصادفات مرگبار مطرح کرده بودند. جاش گولین (Josh Golin)، مدیر اجرایی سازمان غیرانتفاعی فیرپلی (Fairplay)، معتقد است این افشاگری‌ها در ارتقای درک عمومی نسبت به ماهیت این پلتفرم‌ها بسیار مؤثر بوده است. با وجود صدور احکام سنگین، بسیاری از این شرکت‌ها ترجیح داده‌اند به جای برگزاری محاکمات علنی طولانی، به توافق و سازش تن دهند؛ هرچند برخی احکام مانند پرونده نیومکزیکو و دادگاه لس‌آنجلس همچنان در مرحله تجدیدنظرخواهی هستند. جسیکا نال (Jessica Nall)، وکیل حوزه فناوری، معتقد است شرکت‌های بزرگ فناوری امیدوارند در نهایت دادگاه‌های عالی نظریه‌های مسئولیت محصول را در حوزه آزادی بیان محدود کنند. کارشناسان بر این باورند که این روند حقوقی تنها به رسانه‌های اجتماعی محدود نخواهد شد و تجربیات به دست آمده در پرونده‌های علیه شرکت‌های فناوری، مسیر را برای نظارت و پیگرد قانونی شرکت‌های حوزه هوش مصنوعی (AI) نیز هموار خواهد کرد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/in-2026-social-media-companies-really-started-losing-in-court/l-intro-1798052121.jpg",
+      "status": "sent",
       "title": "In 2026 social media companies really started losing in court",
       "summary": "\"The floodgates are absolutely open.\"",
       "display_title": "سال ۲۰۲۶؛ آغاز روند واقعی شکست شرکت‌های رسانه‌های اجتماعی در دادگاه‌ها",
-      "display_summary": "سال ۲۰۲۶ نقطه عطفی در پرونده‌های حقوقی علیه غول‌های فناوری بود؛ زیرا دادگاه‌ها شروع به صدور احکام سنگین علیه شرکت‌هایی مانند متا و یوتیوب به دلیل آسیب‌های روانی و مسائل ایمنی نوجوانان کردند. این روند حقوقی جدید که فراتر از قوانین سنتی مصونیت اینترنت عمل می‌کند، می‌تواند آینده صنعت فناوری و هوش مصنوعی را نیز تحت تأثیر قرار دهد.",
-      "message": "<b>📰 سال ۲۰۲۶؛ آغاز روند واقعی شکست شرکت‌های رسانه‌های اجتماعی در دادگاه‌ها</b>\n\nسال ۲۰۲۶ نقطه عطفی در پرونده‌های حقوقی علیه غول‌های فناوری بود؛ زیرا دادگاه‌ها شروع به صدور احکام سنگین علیه شرکت‌هایی مانند متا و یوتیوب به دلیل آسیب‌های روانی و مسائل ایمنی نوجوانان کردند. این روند حقوقی جدید که فراتر از قوانین سنتی مصونیت اینترنت عمل می‌کند، می‌تواند آینده صنعت فناوری و هوش مصنوعی را نیز تحت تأثیر قرار دهد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>سال ۲۰۲۶ میلادی برای شرکت‌های بزرگ رسانه‌های اجتماعی به نقطه عطفی دشوار در دادگاه‌ها تبدیل شد. این پلتفرم‌ها طی سال‌های گذشته همواره با اتهسامات مربوط به ایمنی نوجوانان و آسیب‌های روانی کاربران جوان روبه‌رو بودند، اما جریان سیل‌آسای پرونده‌های حقوقی جدید علیه شرکت‌هایی نظیر متا (Meta)، یوتیوب (YouTube)، تیک‌تاک (TikTok) و اسنپ (Snap) روند امور را به‌کلی تغییر داد. پس از سال‌ها اتکا به ماده ۲۳۰ قانون نزاکت ارتباطات (Section 230 of the Communications Decency Act) که پلتفرم‌های آنلاین را به طور گسترده‌ای از مسئولیت‌پذیری در قبال اقدامات کاربران مصون می‌دارد، وکلای دادگستری نظریه‌های حقوقی تازه‌ای را به آزمایش گذاشته‌اند. مقام‌های ایالتی از قوانین حمایت از مصرف‌کننده برای هدف قرار دادن این غول‌های فناوری به دلیل گمراه کردن کاربران درباره ایمنی پلتفرم‌ها استفاده کرده‌اند. همچنین دعاوی مربوط به صدمات شخصی به عنوان یک استراتژی کارآمد ظاهر شده است که ناظران آن را با پرونده‌های تاریخی علیه شرکت‌های دخانیات در نسل‌های گذشته مقایسه می‌کنند. این استراتژی‌ها تاکنون نتایج ملموسی داشته‌اند. در ابتدای سال جاری میلادی، هیئت منصفه‌ای در لس‌آنجلس شرکت‌های متا و یوتیوب را محکوم کرد که به دلیل ویژگی‌های اعتیادآور پلتفرم‌هایشان، ۶ میلیون دلار به زنی که می‌گوید در دوران کودکی آسیب دیده است، غرامت پرداخت کنند. یک روز پس از آن، دادگاهی در نیومکزیکو شرکت متا را به پرداخت جریمه‌ای ۳۷۵ میلیون دلاری محکوم کرد؛ چرا که هیئت منصفه تشخیص داد این شرکت قوانین حمایت از مصرف‌کننده ایالت در زمینه ایمنی کودکان را نقض کرده است. قاضی پرونده همچنین متا را ملزم به اعمال حفاظت‌های حریم خصوصی جدید برای نوجوانان کرد. افشای هزاران ایمیل داخلی و اسناد شرکتی در جریان تحقیقات قضایی، بینش تازه‌ای به منتقدان داده است. برای نمونه، به کارکنان متا گفته شده بود که دسترسی مدیران ارشد به داده‌های ایمنی نوجوانان را «محدود» کنند و کارکنان اسنپ نیز نگرانی‌هایی را درباره نقش ادعایی فیلتر سرعت اسنپ‌چت پیش از وقوع تصادفات مرگبار مطرح کرده بودند. جاش گولین (Josh Golin)، مدیر اجرایی سازمان غیرانتفاعی فیرپلی (Fairplay)، معتقد است این افشاگری‌ها در ارتقای درک عمومی نسبت به ماهیت این پلتفرم‌ها بسیار مؤثر بوده است. با وجود صدور احکام سنگین، بسیاری از این شرکت‌ها ترجیح داده‌اند به جای برگزاری محاکمات علنی طولانی، به توافق و سازش تن دهند؛ هرچند برخی احکام مانند پرونده نیومکزیکو و دادگاه لس‌آنجلس همچنان در مرحله تجدیدنظرخواهی هستند. جسیکا نال (Jessica Nall)، وکیل حوزه فناوری، معتقد است شرکت‌های بزرگ فناوری امیدوارند در نهایت دادگاه‌های عالی نظریه‌های مسئولیت محصول را در حوزه آزادی بیان محدود کنند. کارشناسان بر این باورند که این روند حقوقی تنها به رسانه‌های اجتماعی محدود نخواهد شد و تجربیات به دست آمده در پرونده‌های علیه شرکت‌های فناوری، مسیر را برای نظارت و پیگرد قانونی شرکت‌های حوزه هوش مصنوعی (AI) نیز هموار خواهد کرد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/in-2026-social-media-companies-really-started-losing-in-court/l-intro-1798052121.jpg",
+      "display_summary": "سال ۲۰۲۶ نقطه عطفی در پرونده‌های حقوقی علیه غول‌های فناوری بود؛ زیرا دادگاه‌ها شروع به صدور احکام سنگین علیه شرکت‌هایی مانند متا و یوتیوب به دلیل آسیب‌های روانی و مسائل ایمنی نوجوانان کردند. این روند حقوقی جدید که فراتر از قوانین سنتی مصونیت اینترنت عمل می‌کند، می‌تواند آینده صنعت فناوری و هوش مصنوعی را نیز تحت تأثیر قرار دهد."
+    },
+    {
+      "key": "url:5421ebd732f719e2896d0b7f08951d9828e1253ccf314c13c7d8c6c53c629902",
+      "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+      "title": "You don't need a Kindle to read Amazon ebooks",
+      "summary": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don't absolutely need one at all to read Amazon ebooks.",
+      "display_title": "چگونه بدون خرید دستگاه کیندل (Kindle) کتاب‌های الکترونیکی آمازون (Amazon) را بخوانیم؟",
+      "display_summary": "دستگاه‌های کتاب‌خوان کیندل (Kindle) آمازون (Amazon) سهم عمده‌ای از بازار را در اختیار دارند، اما برای مطالعه کتاب‌های الکترونیکی این پلتفرم نیازی به خرید سخت‌افزار مجزا ندارید. اپلیکیشن رایگان کیندل (Kindle) روی گوشی‌های هوشمند، تبلت‌ها و رایانه‌ها قابل نصب است و امکاناتی مشابه و حتی پیشرفته‌تر را در اختیار کاربران قرار می‌دهد.",
+      "message": "<b>📰 چگونه بدون خرید دستگاه کیندل (Kindle) کتاب‌های الکترونیکی آمازون (Amazon) را بخوانیم؟</b>\n\nدستگاه‌های کتاب‌خوان کیندل (Kindle) آمازون (Amazon) سهم عمده‌ای از بازار را در اختیار دارند، اما برای مطالعه کتاب‌های الکترونیکی این پلتفرم نیازی به خرید سخت‌افزار مجزا ندارید. اپلیکیشن رایگان کیندل (Kindle) روی گوشی‌های هوشمند، تبلت‌ها و رایانه‌ها قابل نصب است و امکاناتی مشابه و حتی پیشرفته‌تر را در اختیار کاربران قرار می‌دهد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>دستگاه‌های کتاب‌خوان کیندل (Kindle) شرکت آمازون (Amazon) و مدل‌های مختلف آن، به عنوان قدرت مسلط در بازار کتاب‌های دیجیتال شناخته می‌شوند. بر اساس آمارهای مؤسسه پژوهشی بیزینس ریسرچ اینسایتس (Business Research Insights)، این برند حدود ۷۲ درصد از سهم بازار جهانی کتاب‌خوان‌ها را به خود اختصاص داده است و پیش‌بینی می‌شود این سهم همچنان افزایش یابد. با این حال، اگر به مطالعه کتاب‌های الکترونیکی علاقه دارید، لزوماً مجبور به خرید یک دستگاه سخت‌افزاری کیندل (Kindle) نیستید. بسیاری از کاربران ممکن است به دلایل مختلفی نظیر محدودیت فضا یا ترجیح دادن قابلیت تغییر اندازه متن، نخواهند هزینه زیادی برای خرید یک دستگاه اختصاصی پرداخت کنند. آمازون (Amazon) راهکار ساده‌ای برای این دسته از مخاطبان در نظر گرفته است. شما می‌توانید با دانلود اپلیکیشن رایگان کیندل (Kindle) روی دستگاه‌هایی که هم‌اکنون در اختیار دارید، از دنیای کتاب‌های الکترونیکی لذت ببرید. این اپلیکیشن کاملاً رایگان است و بسیاری از ویژگی‌های یک دستگاه واقعی کیندل (Kindle) و حتی قابلیت‌های بیشتری را ارائه می‌دهد. استفاده از این اپلیکیشن به شما کمک می‌کند تا از حمل دستگاه‌های اضافی در کیف خود جلوگیری کنید. اپلیکیشن کیندل (Kindle) از طریق اپ استور اپل (Apple App Store) و گوگل پلی (Google Play) برای گوشی‌های هوشمند قابل دانلود است. همچنین نسخه‌های مخصوص رایانه‌های شخصی و مک (Mac) و حتی نسخه وب آن نیز در دسترس کاربران قرار دارد. این نرم‌افزار امکاناتی فراتر از برخی مدل‌های قدیمی‌تر کیندل (Kindle) ارائه می‌دهد؛ از جمله ابزار ایکس-ری (X-Ray)، دیکشنری و جستجوی ویکی‌پدیا (Wikipedia) که به شما اجازه می‌دهد اطلاعات مربوط به افراد، واژگان ناآشنا یا مکان‌ها را به راحتی بررسی کنید. علاوه بر این، کاربران می‌توانند از ترجمه فوری کلمات به زبان‌های دیگر، تنظیم اندازه متن، تغییر رنگ پس‌زمینه، فونت و حاشیه‌ها بهره‌مند شوند. امکان هایلایت کردن متن‌ها، یادداشت‌برداری و استفاده از نشانک‌ها (Bookmarks) نیز از دیگر قابلیت‌های این نرم‌افزار است. همچنین اگر دستگاه مجهز به دستیار صوتی الکسا (Alexa) دارید، می‌توانید از آن بخواهید کتاب صوتی شما را پخش کند. دلایل متعددی وجود دارد که چرا استفاده از اپلیکیشن کیندل (Kindle) روی دستگاه‌های موجود ممکن است جذاب‌تر از خرید یک کتاب‌خوان اختصاصی باشد. قیمت دستگاه‌های کیندل (Kindle) از حدود ۱۵۰ دلار شروع شده و در مدل‌های پیشرفته‌تر مانند کیندل اسکریب کالرسافت (Kindle Scribe Colorsoft) به بیش از ۶۰۰ دلار می‌رسد. صرف‌نظر از هزینه‌های مالی، حمل‌ونقل دستگاه‌های متعدد نظیر تلفن همراه، تبلت و کتاب‌خوان در سفرهای روزمره برای بسیاری از افراد خوشایند نیست. اگرچه صفحه نمایش‌های جوهر الکترونیک یا همان ای-اینک (E Ink) در کتاب‌خوان‌ها برای چشم راحت‌تر هستند، اما امکانات شخصی‌سازی متون در اپلیکیشن می‌تواند تجربه کاربری مطلوبی را فراهم کند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/you-dont-need-a-kindle-to-read-amazon-ebooks/l-intro-1797263089.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:9cddf240f6998b29f6b7a19daad0415ffda7892188244370af06c00f8117cdd6",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "title": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "display_title": "سالی که هوش مصنوعی اعتماد ما را به دنیای نوشتار شکست",
+      "display_summary": "گسترش روزافزون متن‌های تولیدشده توسط هوش مصنوعی و استفاده از ابزارهای تشخیص مانند «پنگرام (Pangram)»، دنیای ادبیات و نشر را به شدت دو قطبی کرده است. این بحران، چالش‌های ژرفی پیرامون اصالت آثار، خطاهای ابزارهای تشخیص و رقابت ناعادلانه در بازار نشر پدید آورده است.",
+      "message": "<b>📰 سالی که هوش مصنوعی اعتماد ما را به دنیای نوشتار شکست</b>\n\nگسترش روزافزون متن‌های تولیدشده توسط هوش مصنوعی و استفاده از ابزارهای تشخیص مانند «پنگرام (Pangram)»، دنیای ادبیات و نشر را به شدت دو قطبی کرده است. این بحران، چالش‌های ژرفی پیرامون اصالت آثار، خطاهای ابزارهای تشخیص و رقابت ناعادلانه در بازار نشر پدید آورده است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>رشد انفجاری ابزارهای هوش مصنوعی مولد در سال‌های اخیر، موجی از نگرانی، بی‌اعتمادی و جنجال را در دنیای ادبیات و روزنامه‌نگاری ایجاد کرده است. متون تولیدشده با هوش مصنوعی اکنون در همه‌جا حضور دارند؛ از وب‌سایت‌های داستان‌نویسی هواداران (Fanfiction) و ستون‌های نظرات روزنامه‌های بزرگ گرفته تا نشریات ادبی کوچک و مجلات معتبر. این پدیده باعث شده ناشران کتاب‌هایی را که نویسندگانشان به استفاده از هوش مصنوعی متهم شده‌اند از بازار جمع‌آوری کنند و جوایز معتبر ادبی به داستان‌هایی اهدا شود که شائبه تولید یا کمک‌گرفتن از مدل‌های زبانی بزرگ (Large Language Models) در آن‌ها وجود دارد. در کانون این جنجال‌ها، استارتاپ تشخیص هوش مصنوعی «پنگرام (Pangram)» قرار دارد که در سال ۲۰۲۳ (2023) تأسیس شد. مأموریت اعلام‌شده این شرکت «بازسازی اعتماد در میان افزایش محتوای تولیدشده توسط هوش مصنوعی» است. اما برخلاف این هدف، «پنگرام (Pangram)» خود به نمادی از شکاف‌های عمیق در چشم‌انداز رسانه‌ای تبدیل شده و جامعه ادبی را به دو اردوگاه متخاصم تقسیم کرده است. از یک‌سو، حامیان «پنگرام (Pangram)» آن را ابزاری حیاتی در ناربرد بی‌پایان علیه محتوای بی‌کیفیت هوش مصنوعی می‌دانند و از سوی دیگر، منتقدان، این ابزار را عامل راه انداختن جادوگرکشی‌ها (Witch hunts) با فناوری مشکوکی توصیف می‌کنند که کارایی آن زیر سوال است. بحران اتهامات مرتبط با هوش مصنوعی در سال ۲۰۲۶ (2026) به اوج خود رسید. نمونه بارز این تنش‌ها، افشاگری «لورن بارباتو (Lauren Barbato)»، نویسنده‌ای با یک اثر در دست انتشار در مجله «دی رمپوس (The Rumpus)»، بود. او با ارسال ایمیلی به سردبیران این مجله مدعی شد که یکی از داستان‌های تازه منتشرشده در این نشریه توسط هوش مصنوعی نوشته شده است. این ادعا واکنش تند «روکسان گی (Roxane Gay)»، مالک و یکی از سردبیران «دی رمپوس (The Rumpus)»، را در شبکه‌های اجتماعی به همراه داشت. او تأکید کرد که با وجود تنفر از هوش مصنوعی، از رفتارهای پلیس‌مآبانه و اتهام‌زنی‌های شتاب‌زده بیزار است. این درگیری‌ها ابعاد پیچیده‌تری نیز پیدا کرد، از جمله اتهامات نژادی و حاشیه‌هایی پیرامون نویسندگان اقلیت. بررسی‌های انجام‌شده با استفاده از «پنگرام (Pangram)» روی صدها اثر منتشرشده در نشریات مختلف نشان داد که درصدی از مطالب مهمان در روزنامه‌ها و داستان‌های برنده جوایز معتبر، مانند جایزه نویسندگی آفریقایی «کین (Caine Prize)» یا جایزه داستان کوتاه کشورهای همسود (Commonwealth Short Story Prize)، با ظن استفاده از هوش مصنوعی مواجه شده‌اند. اگرچه نهادهای برگزارکننده پس از بررسی، نویسندگان را تبرئه کردند، اما بروز این حاشیه‌ها آسیب‌های جبران‌ناپذیری به اعتبار برخی چهره‌های ادبی، از جمله «میا بالارد (Mia Ballard)» و رمانش «دختر خجالتی (Shy Girl)» که توسط انتشارات «اشتت (Hachette)» لغو چاپ شد، وارد کرد. منتقدان «پنگرام (Pangram)» به مواردی چون خطاهای مثبت کاذب (False positives)، ریشه‌های مالی مشکوک این شرکت از سوی شرکت سرمایه‌گذاری خطرپذیر «اندرسن هوروویتز (Andreessen Horowitz)» و ابهامات فنی در نحوه کارکرد این ابزار اشاره می‌کنند. از طرف دیگر، تست‌های فنی انجام‌شده توسط رسانه‌ها نشان می‌دهد که دور زدن این ابزارها با تغییرات جزئی در لحن یا پرامپت‌نویسی دقیق کار چندان دشواری نیست. در نهایت، مناقشه پیرامون «پنگرام (Pangram)» فراتر از بحث‌های فنی، نمایانگر شکنندگی ساختاری صنعت نشر و رسانه است. نویسندگان و پدیدآورندگان در بازاری اشباع‌شده با سیل متون تولیدشده با یک کلیک، برای کسب درآمد، توجه مخاطبان و جایگاهی محدود در نشریات با یکدیگر رقابت می‌کنند. هجوم محتوای خودکار، بحران اقتصاد نشر را عمیق‌تر کرده و آینده خلق آثار اصیل ادبی را در هاله‌ای از ابهام فرو برده است.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all",
+      "status": "sent"
+    },
+    {
+      "key": "url:7998aa4757501d6d13b41d5933bd38ab47d227ec5cdcfbc415cd23fd89f9f89c",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "display_title": "مسابقه هوش مصنوعی به کجا چنین شتابان؟ نگاهی به تناقض‌ها و ابهام‌های رقابت فناوری",
+      "display_summary": "مفهوم «مسابقه هوش مصنوعی» به بهانه‌ای همه‌کاره برای هزینه‌های سرسام‌آور، کاهش استانداردهای ایمنی و شتاب‌زدگی شرکت‌ها تبدیل شده است، بدون آنکه تعریف روشنی از مقصد نهایی یا معنای «برنده شدن» وجود داشته باشد. این حوزه در واقع مجموعه‌ای از رقابت‌های هم‌پوشان و متضاد است که توسط ترس از عقب‌ماندن هدایت می‌شوند تا برنامه‌ای مشخص.",
+      "message": "<b>📰 مسابقه هوش مصنوعی به کجا چنین شتابان؟ نگاهی به تناقض‌ها و ابهام‌های رقابت فناوری</b>\n\nمفهوم «مسابقه هوش مصنوعی» به بهانه‌ای همه‌کاره برای هزینه‌های سرسام‌آور، کاهش استانداردهای ایمنی و شتاب‌زدگی شرکت‌ها تبدیل شده است، بدون آنکه تعریف روشنی از مقصد نهایی یا معنای «برنده شدن» وجود داشته باشد. این حوزه در واقع مجموعه‌ای از رقابت‌های هم‌پوشان و متضاد است که توسط ترس از عقب‌ماندن هدایت می‌شوند تا برنامه‌ای مشخص.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>مفهوم موسوم به «مسابقه هوش مصنوعی» امروزه به چنان توجیه همه‌کاره‌ای تبدیل شده که از هزینه‌های نجومی برای توان پردازشی گرفته تا چشم‌پوشی از استانداردهای ایمنی را توجیه می‌کند. شرکت‌های پیشرو، سرمایه‌گذاران و سیاستمداران همگی بر این نکته تأکید دارند که این روند بسیار فوری و حیاتی است؛ اما پرسش اصلی اینجاست که دقیقاً به سمت چه هدفی در حرکت هستیم؟ جالب اینکه این مفهوم مبهم، خود تعریف درستی ندارد و مشخص نیست «برنده شدن» در این رقابت عملاً به چه معناست. با بررسی تحولات اخیر، آشکار شده است که چیزی به نام یک «مسابقه واحد» در حوزه هوش مصنوعی وجود خارجی ندارد؛ بلکه با مجموعه‌ای از رقابت‌های درهم‌تنیده و گاه متناقض روبه‌رو هستیم که بازیگران، اهداف و تعاریف متفاوتی از پیروزی دارند. برجسته‌ترینِ این رقابت‌ها، تلاش برای ساخت مدل‌های توانمندتر است. شرکت‌هایی نظیر آنتروپیک (Anthropic) و اوپن‌ای‌آی (OpenAI) نسل‌های جدیدی از مدل‌های خود را عرضه کرده‌اند، شرکت گوگل (Google) به توسعه سیستم‌های خود ادامه می‌دهد و تلاش‌های متا (Meta) با مدل‌های موسوم به میز (Muse) به بار نشسته است. با این حال، از آنجا که بسیاری از مشتریان هنوز کاربرد مشخصی برای مدل‌های ضعیف‌تر پیدا نکرده‌اند، هدف این بخش فراتر از تقاضای موجود بازار و ظاهراً رسیدن به هوش مصنوعی عمومی یا همان ای‌جی‌آی (AGI) است. تعریف ای‌جی‌آی (AGI) همچنان در هاله‌ای از ابهام قرار دارد؛ با این وجود، چهره‌های سرشناس صنعت نظیر جنسن هوانگ (Jensen Huang)، مدیرعامل انویدیا (Nvidia)، مدعی شده‌اند که شرکتشان به این نقطه رسیده است، در حالی که گرگ برکمن (Greg Brockman)، هم‌بنیان‌گذار اوپن‌ای‌آی (OpenAI)، مدل جی‌پی‌تی-۶ آسترا (GPT-6 Astra) را نقطه عطف تولد ای‌جی‌آی می‌داند. در مقابل، سم آلتمن (Sam Altman)، مدیرعامل اوپن‌ای‌آی، نظرات متفاوتی ابراز داشته است. این تناقض‌ها در شرایطی مطرح می‌شود که بسیاری از همین رهبران صنعت هشدار می‌دهند که دستیابی به هوش مصنوعی عمومی ممکن است به از دست رفتن کنترل انسانی منجر شود. یکی از انگیزه‌های اصلی برای ساخت سیستم‌های هوشمندتر، خودکارسازی فرآیند پژوهش و توسعه است که به مفهوم «بهبود خودکار بازگشتی» یا همان آر‌اس‌آی (RSI) منتهی می‌شود. ترس از وقوع قریب‌الوقوع آر‌اس‌آی، واکنش‌های متقابلی را نظیر اعتراضات عمومی و تلاش‌های قانونی برای کند کردن روند توسعه برانگیخته است. با این حال، تناقض بزرگ اینجاست که شرکت‌هایی مانند آنتروپیک (Anthropic)، نگرانی‌های امنیتی خود را بهانه‌ای برای توسعه سریع‌تر محصولاتشان قرار داده و از آن به عنوان «مسابقه به سوی قله» یاد می‌کنند. در سطح ژئوپلیتیک نیز، ترس از عقب‌ماندن در برابر چین به عنوان رقیب اصلی ایالات متحده، به این شتاب دامن زده است. اما برخلاف تمرکز آمریکا بر تسخیر مرزهای فناوری پیشرفته، چین بیشتر بر انتشار مدل‌های متن‌باز (Open-weight) و ادغام رباتیک در اقتصاد تمرکز کرده و اتفاقاً در این زمینه دستاوردهای چشمگیری داشته است. در نهایت، بخش عمده‌ای از این تب‌وتاب جهانی نه بر پایه یک استراتژی روشن، بلکه بر اساس ترس جمعی از عقب‌ماندن شکل گرفته است، بدون آنکه مشخص باشد آیا اصلاً پیروزی در این بازی به نفع بشریت خواهد بود یا خیر.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all",
       "status": "sent"
     }
   ],
   "pending_news": [
     {
-      "item_id": "bc7593befa5993b424e567dff82e07e815cc83262abedc852d13f5df0ac8e479",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all",
-      "published_at": "2026-12-28T15:13:10+00:00",
-      "categories": [
-        "AI",
-        "News",
-        "Policy",
-        "Politics"
-      ]
-    },
-    {
-      "item_id": "77e2407c7bc8545db8c386094f333a65fd7ac774b176680fe457de0fcc7c44f2",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "source": "TechCrunch",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200%2C600",
-      "published_at": "2026-12-28T15:00:00+00:00",
-      "categories": [
-        "Startups",
-        "Startup Battlefield 200"
-      ]
-    },
-    {
-      "item_id": "5421ebd732f719e2896d0b7f08951d9828e1253ccf314c13c7d8c6c53c629902",
-      "title": "You don't need a Kindle to read Amazon ebooks",
-      "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
-      "summary": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don't absolutely need one at all to read Amazon ebooks.",
+      "item_id": "33ce7a291b3a6714a49e507ab89ef47c5a0f79e79f40187758fd084892c57d4c",
+      "title": "What actually happens when an EV runs out of battery power while you're driving?",
+      "url": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+      "summary": "Running out of juice in an EV is a very different can of worms than doing so in a gas car. Here's what actually happens when that battery reaches 0 percent.",
       "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/you-dont-need-a-kindle-to-read-amazon-ebooks/l-intro-1797263089.jpg",
-      "published_at": "2026-12-28T13:45:00+00:00",
+      "image_url": "https://www.engadget.com/img/gallery/what-actually-happens-when-an-ev-runs-out-of-battery-power-while-youre-driving/l-intro-1797013897.jpg",
+      "published_at": "2026-12-29T00:30:00+00:00",
       "categories": [
-        "Entertainment",
+        "EVs and Transportation"
+      ]
+    },
+    {
+      "item_id": "6cb96ea952cb2889cbcb43b875e155a52845e03e2c19ef637c8c3b2066afcded",
+      "title": "What causes your phone to get hot while charging and when should you be worried?",
+      "url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+      "summary": "Smartphone batteries do some surprising physics once plugged in. Find out why warmth builds, which red flags matter, plus ways of cooling things off.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/what-causes-your-phone-to-get-hot-while-charging-and-when-should-you-be-worried/l-intro-1797000077.jpg",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "categories": [
+        "Smartphones"
+      ]
+    },
+    {
+      "item_id": "65e0a61be51f90b4b47657a15a32ff35564304a765c62695fe4f6a49ecb3b969",
+      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+      "url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+      "summary": "Keep your screen dim when you toss and turn.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/what-is-sleep-mode-on-your-fitbit-and-when-should-you-use-it/l-intro-1797015375.jpg",
+      "published_at": "2026-12-28T23:30:00+00:00",
+      "categories": [
+        "Google",
+        "Wearables"
+      ]
+    },
+    {
+      "item_id": "0b7cd2b561152cc76ebbe3bfddeb60162fedc1716312255280c3dac861730c5d",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "categories": [
+        "AI"
+      ]
+    },
+    {
+      "item_id": "d39e041573b6d3faf8ab07dee301bc8eaab8335c5273beef49e72bdea47103d9",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-28T21:24:37+00:00",
+      "categories": [
+        "Hardware",
+        "In Brief",
+        "Megaspeed",
+        "nvidia"
+      ]
+    },
+    {
+      "item_id": "e96a8a2244c7c6e6d9398aa6532a68c269c1f307169dd67b43119c9790ef8574",
+      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+      "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+      "summary": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-fitbit-heres-what-still-works-after-the-google-health-switch/l-intro-1796919501.jpg",
+      "published_at": "2026-12-28T21:00:00+00:00",
+      "categories": [
+        "News",
+        "Mobile",
+        "Big Tech",
+        "Google"
+      ]
+    },
+    {
+      "item_id": "91958a597ca8f8429e2fe622a5dd02c3a99efbc8ad897156952da3e389aeac20",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "categories": [
+        "AI",
+        "Startups",
+        "OpenAI",
+        "TechCrunch Disrupt"
+      ]
+    },
+    {
+      "item_id": "e0ca2cdfd444041598bfb70806007a28e7153e1e4e322bc022e35c88cde57a18",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-28T19:41:10+00:00",
+      "categories": [
+        "Gadgets",
+        "Dictation",
+        "hardware"
+      ]
+    },
+    {
+      "item_id": "95e165042eb238377f552a4c4c1b34cb0da464ba1e8b4bd2859f826a3eae4768",
+      "title": "There's a good reason why USBs have decimal point formats",
+      "url": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
+      "summary": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg",
+      "published_at": "2026-12-28T19:30:00+00:00",
+      "categories": [
+        "Computers"
+      ]
+    },
+    {
+      "item_id": "1132660942dd7604912b8e4419ef0fad6ad0acf495ccc111d13f6000a199d70a",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2026-12-28T19:08:14+00:00",
+      "categories": [
         "Apps",
-        "Smartphones",
-        "Amazon"
+        "dating",
+        "Hinge",
+        "Match Group"
       ]
     },
     {
-      "item_id": "dc5fec0a7466938366b2719cf5a6d3ff8803325ed348dd8f06e81b51cb1e429e",
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all",
-      "published_at": "2026-12-28T12:30:00+00:00",
+      "item_id": "948b046c7331b98e97a02429a21de31e04727a7fc9763478eca2dd2863a7a577",
+      "title": "The simple way to stop videos from automatically playing in any browser",
+      "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
+      "summary": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/the-simple-way-to-stop-videos-from-automatically-playing-in-any-browser/l-intro-1796834392.jpg",
+      "published_at": "2026-12-28T19:00:00+00:00",
       "categories": [
-        "AI",
-        "Analysis",
-        "Report",
-        "Tech"
-      ]
-    },
-    {
-      "item_id": "27706853d3eed353a597499604577ea5611a2a0c5b6fb62b12b1787ad6090353",
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all",
-      "published_at": "2026-12-28T12:00:00+00:00",
-      "categories": [
-        "AI",
-        "Tech"
+        "Computing",
+        "Mobile"
       ]
     }
   ]
