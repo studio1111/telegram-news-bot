@@ -1,16 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2320023/kalshi-ordered-to-stop-letting-people-bet-on-trump-speeches/",
-    "https://www.engadget.com/2320041/oregon-is-the-latest-state-to-sue-openai-over-child-safety/",
-    "https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop/",
-    "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
-    "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/",
-    "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
-    "0dcada2f1d1f3818737c1a7fd5a5f12b8c356d4c05d5b931708351ad7f18fc9b",
-    "0e267ce8e318972a6019f5f173aa97326440b7dedcc3b8fe51db1a459975add1",
-    "0fb89db91a9e9d8a1f3b0679a281cf60b7670d03cc1db5a29345c15912097ea5",
-    "136af07889a9b4c1447249ed0b7bff13e2f6839c41f6c74db75abe1a625c0913",
     "1bbedfb3ca2f721e30f3af087717b98018c68fab4fcaa2df51735f57ccf659fa",
     "1c37e4a07e9c5bf0332f004edbc5e813e0eb4791fec35ea6be786a9b62e13aa4",
     "1dc89970f9ef3c00af47444d94101fe5d10307cd175d4851ccca4d12ba3b62d4",
@@ -5000,16 +4990,19 @@
     "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
     "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
     "https://www.engadget.com/2313717/vibe-coding-changing-how-musicians-customize-gear/",
-    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/"
+    "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+    "9ee5d2d8fab2ac09cafe10002ba980cf736cf05cd36b55eec0f01b45e6ce19de",
+    "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+    "7746cbedf4dccb5a3ab4b0a718784464383d4b19ef923d552e8c46480bef13ab",
+    "https://www.engadget.com/2320023/kalshi-ordered-to-stop-letting-people-bet-on-trump-speeches/",
+    "https://www.engadget.com/2320041/oregon-is-the-latest-state-to-sue-openai-over-child-safety/",
+    "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+    "https://www.engadget.com/2335438/handy-gadgets-to-carry-with-laptop/",
+    "https://www.engadget.com/2335465/studio-drivers-vs-game-ready-drivers-for-pc-differences/",
+    "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/",
+    "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/"
   ],
   "published_stories": [
-    {
-      "title": "Life360&#8217;s new Apple Watch app tracks kids who don’t have a smartphone",
-      "summary": "Life360 is launching an Apple Watch app in the US, allowing parents to track their kids if they don't have a smartphone. With the new app, users can view the location of the Apple Watch on the Life360 Map, in addition to the other people or pets in their Circle. The new app works on [&#8230;]",
-      "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",
-      "display_title": "اپلیکیشن جدید لایف ۳۶۰ (Life360) برای اپل واچ (Apple Watch) امکان ردیابی کودکان فاقد گوشی هوشمند را فراهم کرد",
-      "display_summary": "شرکت لایف ۳۶۰ (Life360) نسخه جدیدی از اپلیکیشن خود را برای اپل واچ (Apple Watch) عرضه کرده است که به والدین اجازه می‌دهد موقعیت مکانی کودکانی را که گوشی هوشمند ندارند، ردیابی کنند. این برنامه روی مدل‌های سلولار اپل واچ و از طریق قابلیت تنظیم خانواده اپل (Apple Family Setup) کار می‌کند و امکاناتی مانند ارسال پیام‌های ایموجی و هشدار اضطراری را نیز در اختیار کاربران قرار می‌دهد."
-    },
     {
       "title": "UK to implement under-16 social media ban in May 2027",
       "summary": "Companies could face fines of £18 million for violations.",
@@ -8502,20 +8495,16 @@
       "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
       "display_title": "آموزش جامع؛ چگونه پخش خودکار ویدیوها را در مرورگرهای مختلف متوقف کنیم؟",
       "display_summary": "پخش خودکار ویدیوها در وب‌گردی علاوه بر مصرف اینترنت و باتری، اغلب باعث شرمساری در محیط‌های عمومی می‌شود. این گزارش به بررسی روش‌های غیرفعال‌سازی یا مسدود کردن این ویژگی آزاردهنده در مرورگرهای محبوب می‌پردازد."
+    },
+    {
+      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+      "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "display_title": "پنتاگون شرکت چینی چانگ‌سین مموری تکنالوجیز (CXMT) را از فهرست سیاه خود خارج کرد",
+      "display_summary": "وزارت دفاع ایالات متحده آمریکا (US Department of Defense) شرکت سازنده تراشه حافظه چانگ‌سین مموری تکنالوجیز (CXMT) را از فهرست شرکت‌های مرتبط با ارتش چین موسوم به فهرست 1260H خارج کرد. این تصمیم پس از آن اتخاذ شد که این شرکت چینی علیه دولت آمریکا شکایت کرد و گزارش‌هایی درباره احتمال استفاده شرکت اپل (Apple) از تراشه‌های آن منتشر شد."
     }
   ],
   "outbox": [
-    {
-      "key": "url:82d3a79dd2bc06d71683d8724f006a26728d55138a30d75899a0f735e5db492d",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "message": "<b>📰 کارمندان متا از پیش از خطر هوش مصنوعی برای کاهش ترافیک ناشران آگاه بودند</b>\n\nاسناد منتشرشده در پرونده حقوقی مجله انترپرایز (Entrepreneur) علیه شرکت متا (Meta) نشان می‌دهد که کارکنان این شرکت از خطرات مدل‌های هوش مصنوعی برای کاهش بازدید وب‌سایت‌های ناشران مطلع بوده‌اند. این اسناد حاکی از اذعان کارکنان به بهره‌برداری از محتوای دیگران بدون اشتراک‌گذاری منافع مالی است.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>بر اساس اسناد بدون سانسور و ویرایشی که در جریان پرونده حقوقی مربوط به کپی‌رایت میان مجله انترپرایز (Entrepreneur) و شرکت متا (Meta) منتشر شده است، کارکنان متا پیش‌تر درباره خطرات مدل‌های هوش مصنوعی (AI) متوجه وب‌سایت‌هایی که محتوایشان برای آموزش این مدل‌ها استفاده می‌شده، بحث و تبادل نظر کرده بودند. این اسناد که توسط «جیسون کینت» (Jason Kint) تحلیل شده، حاوی اظهارات صریح کارکنان متاست که اعتراف کرده‌اند این شرکت در حال بهره‌مندی از محتوای ناشران بدون بازگرداندن مزایا و منافع مالی به آن‌هاست. یکی از کارکنان متا در این اسناد اعتراف می‌کند که این شرکت در حال حذف نقش واسطه‌ای وب‌سایت‌هاست و فرد دیگری هشدار می‌دهد که ابزارهای هوش مصنوعی ترافیک ورودی به لینک‌های ناشران را هدایت معکوس کرده و کاهش می‌دهند. همچنین یکی دیگر از کارمندان با صراحت تمام بیان کرده که ارزش‌آفرینی برای کاربران در تضاد مستقیم با ارزش‌آفرینی برای ناشران قرار دارد. مجله انترپرایز (Entrepreneur) در این دعوای حقوقی مدعی است که متا علاوه بر کتاب‌های چاپ‌شده، از ۷۱۵ هزار صفحه از وب‌سایت‌های این مجله برای آموزش مدل هوش مصنوعی لاما ۴ (Llama 4) استفاده کرده است. این نشریه استدلال می‌کند که متا ابزارهای پاسخ‌دهی هوش مصنوعی خود را به گونه‌ای تعمداً طراحی کرده است که کاربران را از کلیک کردن بر روی وب‌سایت ناشران بازدارد؛ به‌طوری‌که در یک آزمایش داخلی مشخص شد تنها ۰.۲۴ درصد از پاسخ‌های ارائه شده توسط هوش مصنوعی متا (Meta AI) شامل ارجاعات یا استنادات خارجی بوده است. پیامدهای منفی این روند به وضوح در آمار فروش انترپرایز (Entrepreneur) نیز مشاهده شده است. پس از آنکه متا مدل لاما ۳ (Llama 3) خود را در سال ۲۰۲۴ منتشر کرد، میزان فروش کتاب‌هایی که محتوای آن‌ها شباهت زیادی به پاسخ‌های ارائه شده توسط مدل لاما داشت، در مقایسه با کتاب‌های دیگر تا ۶۰ درصد افت کرد. علاوه بر این، در این پرونده ذکر شده است که متا در حین بارگیری تورنت ۲۳۶ ترابایت از کتابخانه‌های کتاب‌های سرقتی، قابلیت آپلود را نیز فعال نگه داشته و در نتیجه نزدیک به ۸۳ ترابایت داده را به سایر کاربران بارگذاری کرده است. این پرونده بار دیگر بحث‌های گسترده‌ای را درباره چگونگی استفاده شرکت‌های بزرگ فناوری از محتوای تولیدکنندگان مستقل و ناشران بدون پرداخت حقوق قانونی و تأثیر مخرب آن بر مدل‌های کسب‌وکار سنتی رسانه‌ها به راه انداخته است.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all",
-      "status": "sent",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
-      "display_title": "کارمندان متا از پیش از خطر هوش مصنوعی برای کاهش ترافیک ناشران آگاه بودند",
-      "display_summary": "اسناد منتشرشده در پرونده حقوقی مجله انترپرایز (Entrepreneur) علیه شرکت متا (Meta) نشان می‌دهد که کارکنان این شرکت از خطرات مدل‌های هوش مصنوعی برای کاهش بازدید وب‌سایت‌های ناشران مطلع بوده‌اند. این اسناد حاکی از اذعان کارکنان به بهره‌برداری از محتوای دیگران بدون اشتراک‌گذاری منافع مالی است."
-    },
     {
       "key": "url:d383a6a8bfda4516bdbe03a501b697819e755fc1f39c6868b657292144e06a03",
       "url": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
@@ -9604,20 +9593,18 @@
       "summary": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
       "display_title": "آموزش جامع؛ چگونه پخش خودکار ویدیوها را در مرورگرهای مختلف متوقف کنیم؟",
       "display_summary": "پخش خودکار ویدیوها در وب‌گردی علاوه بر مصرف اینترنت و باتری، اغلب باعث شرمساری در محیط‌های عمومی می‌شود. این گزارش به بررسی روش‌های غیرفعال‌سازی یا مسدود کردن این ویژگی آزاردهنده در مرورگرهای محبوب می‌پردازد."
+    },
+    {
+      "key": "url:7746cbedf4dccb5a3ab4b0a718784464383d4b19ef923d552e8c46480bef13ab",
+      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
+      "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
+      "display_title": "پنتاگون شرکت چینی چانگ‌سین مموری تکنالوجیز (CXMT) را از فهرست سیاه خود خارج کرد",
+      "display_summary": "وزارت دفاع ایالات متحده آمریکا (US Department of Defense) شرکت سازنده تراشه حافظه چانگ‌سین مموری تکنالوجیز (CXMT) را از فهرست شرکت‌های مرتبط با ارتش چین موسوم به فهرست 1260H خارج کرد. این تصمیم پس از آن اتخاذ شد که این شرکت چینی علیه دولت آمریکا شکایت کرد و گزارش‌هایی درباره احتمال استفاده شرکت اپل (Apple) از تراشه‌های آن منتشر شد.",
+      "message": "<b>📰 پنتاگون شرکت چینی چانگ‌سین مموری تکنالوجیز (CXMT) را از فهرست سیاه خود خارج کرد</b>\n\nوزارت دفاع ایالات متحده آمریکا (US Department of Defense) شرکت سازنده تراشه حافظه چانگ‌سین مموری تکنالوجیز (CXMT) را از فهرست شرکت‌های مرتبط با ارتش چین موسوم به فهرست 1260H خارج کرد. این تصمیم پس از آن اتخاذ شد که این شرکت چینی علیه دولت آمریکا شکایت کرد و گزارش‌هایی درباره احتمال استفاده شرکت اپل (Apple) از تراشه‌های آن منتشر شد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>وزارت دفاع ایالات متحده آمریکا (US Department of Defense) در اقدامی تازه، شرکت چانگ‌سین مموری تکنالوجیز (CXMT) را از فهرست موسوم به 1260H خود خارج کرد. این فهرست شامل شرکت‌های چینی فعال در ایالات متحده است که دولت آمریکا آن‌ها را به داشتن ارتباط با ارتش چین متهم می‌کند. پنتاگون در اواسط سال ۲۰۲۶ این شرکت را به همراه غول تجارت الکترونیک علی‌بابا (Alibaba) و ارائه‌دهنده خدمات اینترنتی بایدو (Baidu) به این فهرست سیاه اضافه کرده بود. پیش‌تر گزارش‌هایی منتشر شده بود مبنی بر اینکه شرکت اپل (Apple) در حال بررسی امکان استفاده از تراشه‌های حافظه ساخت این شرکت چینی، حداقل برای دستگاه‌های عرضه‌شده در بازار چین، است. نشریه فایننشال تایمز (Financial Times) در ماه ژوئیه گزارش داده بود که اپل در حال آزمایش تراشه‌های حافظه دینامیک با دسترسی تصادفی یا همان DRAM ساخت شرکت چانگ‌سین مموری تکنالوجیز (CXMT) روی دستگاه‌های خود است، هرچند که در آن زمان برای کسب مجوز استفاده از محصولات این شرکت تحریم‌شده با نهادهای دولتی ایالات متحده گفتگو می‌کرد. از نظر فنی، همکاری شرکت‌ها با مجموعه‌های حاضر در این فهرست ممنوعیت مطلق ندارد، اما این محدودیت‌ها می‌توانند چالش‌برانگیز باشند؛ زیرا ارتش ایالات متحده نیز حق ندارد با شرکت‌هایی وارد معامله شود که از محصولات یا خدمات نهادهای موجود در فهرست 1260H استفاده می‌کنند. شرکت اپل (Apple) پیش‌تر تلاش کرده بود با رایزنی‌های مختلف مجوز لازم را از وزارت بازرگانی ایالات متحده (US Department of Commerce) دریافت کند. اکنون با خروج این شرکت از فهرست سیاه، این مانع قانونی برداشته شده و اپل می‌تواند از محصولات این سازنده چینی برای غلبه بر بحران کمبود تراشه حافظه در صنعت فناوری استفاده کند. طبق گزارش خبرگزاری بلومبرگ (Bloomberg)، شرکت‌های تحریم‌شده می‌توانند برای خروج از فهرست سیاه اقدام قانونی کنند. پیش از این نیز دولت ایالات متحده در سال ۲۰۲۱ پس از اقامه دعوی از سوی شرکت شیائومی (Xiaomi)، این شرکت را از فهرست خارج کرده بود. شرکت چانگ‌سین مموری تکنالوجیز (CXMT) نیز در ماه اوت شکایت مشابهی را ثبت کرد و پنتاگون با استناد به یک حکم دادگاه در همان ماه، تصمیم به حذف این شرکت گرفت. در آن حکم اشاره شده بود که وزارت دفاع حقوق شرکت هسای تکنولوژی (Hesai Technology) را به دلیل عدم فراهم کردن فرصت دفاع در برابر اتهامات نقض کرده است. شرکت چانگ‌سین مموری تکنالوجیز (CXMT) پیش از ایجاد بحران کمبود تراشه و تمایل شرکت‌های بزرگ به یافتن منابع جدید، با ضرر مالی مواجه بود، اما اکنون به بزرگ‌ترین سازنده تراشه‌های DRAM در چین و چهارمین تولیدکننده بزرگ در جهان پس از سامسونگ (Samsung)، اس‌کی هاینیکس (SK Hynix) و مایکرون (Micron) تبدیل شده است. بر اساس آمارهای مؤسسه پژوهشی کانترپوینت (Counterpoint Research)، این شرکت در سه ماهه دوم سال ۲۰۲۶ سهمی ۱۰ درصدی از بازار را به خود اختصاص داده است که بیش از دو برابر سهم چهار درصدی آن در مدت مشابه سال قبل محسوب می‌شود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg",
+      "status": "sent"
     }
   ],
-  "pending_news": [
-    {
-      "item_id": "7746cbedf4dccb5a3ab4b0a718784464383d4b19ef923d552e8c46480bef13ab",
-      "title": "Pentagon removes Chinese RAM manufacturer CXMT from its blacklist",
-      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
-      "summary": "The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg",
-      "published_at": "2026-12-29T02:51:38+00:00",
-      "categories": [
-        "News"
-      ]
-    }
-  ]
+  "pending_news": []
 }
