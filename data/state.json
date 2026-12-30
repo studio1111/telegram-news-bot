@@ -1,32 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "e748a305eec696555373339cced624de617f6dd64dd0db8e82d98ae83ce49173",
-    "https://www.engadget.com/2284434/norway-fined-a-microsoft-subsidiary-96-million-for-allegedly-misusing-grindr-user-data/",
-    "https://www.engadget.com/2284478/meta-says-its-caught-up-to-the-frontier-with-its-latest-wonder-ai-models/",
-    "https://www.engadget.com/2284680/epic-reportedly-delays-its-disney-video-game-so-it-can-be-made-using-more-ai/",
-    "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-    "https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/",
-    "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
-    "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-    "cc16d4e49130a64c5afc8cd603fccaf489056f247a89128c8bda4b3495915e52",
-    "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-    "6d446cda140afe0d60994a77680c524a139938636b036af99eeabcde74930c6e",
-    "9ecaeb056efc1cd93b7cd2008fea8623c18b81c771164d3363f127f472786ecb",
-    "a026b07d8a346109fb9e3adc86e6e8e7958c72f8cc4058d18f51a77362995ac0",
-    "a0667fe529e5ab541ed863a076a1b1216958a2f2f10b8ba99de9c3aaf498ee6c",
-    "a2627e5d3aa74c9544ffa39009cbdd8a65be0762ca7547507048587947c909fb",
-    "ae43174d409b70c39b0b8cd3e456262b661c80aeaf4121adbdda74f7b6a8cc8e",
-    "be0c1689826e1e29acc76646d3b31847ef8abeedf15f2fa146f1d75697138361",
-    "c91e0e81c1fb6613edda14e33263658bcabfe99a7b17f8deee83b15b55e1d9b2",
-    "ca32373da7229da2bd6008d9dd888121acf83c361b546b2afb8f46c4954246f0",
-    "cf1470a4ab2f5990cce32e2d5777214a40becee0d477e25868844223e5862652",
-    "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-    "https://www.engadget.com/2353765/slate-no-frills-ev-pickup-in-production-us/",
-    "https://www.engadget.com/2353777/xbox-outage-december-2026/",
-    "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
     "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
     "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
     "07d122b41fd913505790b5ad65e612463057d3be81a80ac90d4ee5b9bed44510",
@@ -5000,30 +4974,35 @@
     "7619687221f79d5d2ccebce9f8d381e12b5a35c3d01737f05491e86db3c26991",
     "d41985e0850acb14c1ff07e27d6a41850a2061cff003b03835c27326b89de2e4",
     "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
-    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "065b4e8199deecad2b75a2607576084564154676c34c8512bcfca5115e32d3b7",
+    "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+    "e748a305eec696555373339cced624de617f6dd64dd0db8e82d98ae83ce49173",
+    "https://www.engadget.com/2284434/norway-fined-a-microsoft-subsidiary-96-million-for-allegedly-misusing-grindr-user-data/",
+    "c362e08ff2a3f3e70eacd1d5096013dca592ce14c428813f261c46ee48090d7f",
+    "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "https://www.engadget.com/2284478/meta-says-its-caught-up-to-the-frontier-with-its-latest-wonder-ai-models/",
+    "https://www.engadget.com/2284680/epic-reportedly-delays-its-disney-video-game-so-it-can-be-made-using-more-ai/",
+    "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
+    "https://www.engadget.com/2342217/one-component-follow-you-from-one-pc-to-next/",
+    "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+    "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+    "6d446cda140afe0d60994a77680c524a139938636b036af99eeabcde74930c6e",
+    "9ecaeb056efc1cd93b7cd2008fea8623c18b81c771164d3363f127f472786ecb",
+    "cc16d4e49130a64c5afc8cd603fccaf489056f247a89128c8bda4b3495915e52",
+    "fc4bad9b87b9f20f8ede96983808d8e5fb921c84328bed6b7a0ce7e7da08ec7b",
+    "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+    "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+    "80758e6e8a9bfbe70f82c6925eb2eebd678488a50c79c9ee9114a30a527a4f27",
+    "a026b07d8a346109fb9e3adc86e6e8e7958c72f8cc4058d18f51a77362995ac0",
+    "a0667fe529e5ab541ed863a076a1b1216958a2f2f10b8ba99de9c3aaf498ee6c",
+    "a2627e5d3aa74c9544ffa39009cbdd8a65be0762ca7547507048587947c909fb",
+    "ae43174d409b70c39b0b8cd3e456262b661c80aeaf4121adbdda74f7b6a8cc8e",
+    "be0c1689826e1e29acc76646d3b31847ef8abeedf15f2fa146f1d75697138361",
+    "c91e0e81c1fb6613edda14e33263658bcabfe99a7b17f8deee83b15b55e1d9b2",
+    "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/"
   ],
   "published_stories": [
-    {
-      "title": "Vevo is shutting down in 2027",
-      "summary": "Artists’ music videos will continue to be accessible through their official YouTube channels.",
-      "url": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-      "display_title": "پلتفرم ویدیوهای موسیقی ویوو (Vevo) تا سال ۲۰۲۷ به کار خود پایان می‌دهد",
-      "display_summary": "شرکت ویوو (Vevo)، پلتفرم مطرح توزیع ویدیوهای موسیقی، اعلام کرد که تا سال ۲۰۲۷ به فعالیت خود پایان خواهد داد. با وجود این تعطیلی، موزیک‌ویدیوهای هنرمندان همچنان از طریق کانال‌های رسمی یوتیوب (YouTube) قابل دسترسی خواهند بود."
-    },
-    {
-      "title": "The Ghost of Tsushima anime's first trailer delivers brief brutality",
-      "summary": "The series is coming to Crunchyroll in 2028.",
-      "url": "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/",
-      "display_title": "انتشار نخستین تریلر از انیمه «گوست آو سوشیما» (Ghost of Tsushima)",
-      "display_summary": "شرکت‌های پلی‌استیشن (PlayStation) و کرانچی‌رول (Crunchyroll) نخستین تریلر از انیمه سریالی «افسانه‌های گوست آو سوشیما» (Ghost of Tsushima Legends) را منتشر کردند. این اثر اقتباسی سه‌بعدی که خشونت و عناصر ماوراءالطبیعی بازی اصلی را به تصویر می‌کشد، قرار است در سال ۲۰۲۸ از طریق پلتفرم کرانچی‌رول (Crunchyroll) پخش شود."
-    },
-    {
-      "title": "Apple’s robot HomeView may launch next year",
-      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]",
-      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-      "display_title": "شرکت اپل ممکن است نسخه رباتیک نمایشگر هوشمند هوم‌ویو را سال آینده عرضه کند",
-      "display_summary": "گزارش‌های جدید نشان می‌دهند که شرکت اپل (Apple) قصد دارد نسخه رباتیک نمایشگر هوشمند هوم‌ویو (HomeView) را در سال ۲۰۲۷ به بازار عرضه کند. این دستگاه جدید احتمالاً به یک صفحه نمایش ۹ اینچی روی بازوی متحرک مجهز خواهد بود و به‌عنوان دستیار صوتی و هوش مصنوعی فعالیت خواهد کرد."
-    },
     {
       "title": "Making sense of Silicon Valley’s fears of broken web encryption",
       "summary": "Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.",
@@ -8502,42 +8481,30 @@
       "url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
       "display_title": "۵ تنظیم کلیدی مک‌بوک پرو (MacBook Pro) برای افزایش بهره‌وری و سرعت کار",
       "display_summary": "سیستم‌عامل مک‌اواس (macOS) دارای قابلیت‌های فراوانی برای افزایش بهره‌وری است که بسیاری از آن‌ها به طور پیش‌فرض غیرفعال هستند. با اعمال تغییراتی در بخش‌هایی چون مدیریت پنجره‌ها، حالت‌های تمرکز و تاریخچه کلیپ‌بورد می‌توان تجربه کاربری را به شکل چشمگیری بهبود داد."
+    },
+    {
+      "title": "Why some of your sent emails keep going to spam",
+      "summary": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
+      "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+      "display_title": "دلایل رفتن ایمیل‌های ارسالی به پوشه اسپم و راهآموزهای جلوگیری از آن",
+      "display_summary": "بسیاری از ایمیل‌های ارسالی ممکن است به دلیل الگوریتم‌های پیچیده فیلترینگ، مشکلات احراز هویت دامنه یا اعتبار فرستنده به پوشه اسپم (Spam) گیرندگان منتقل شوند. با رعایت نکات فنی مانند تنظیمات دی‌ان‌اس (DNS) و بهبود محتوای ایمیل می‌توان نرخ تحویل پیام‌ها را افزایش داد."
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "display_title": "آموزش حذف پنجره‌های پاپ‌آپ و قابلیت‌های هوش مصنوعی جمنای در گوگل داکس",
+      "display_summary": "بسیاری از کاربران گوگل داکس از نمایش مکرر کادرهای تبلیغاتی و پیشنهادات هوش مصنوعی جمنای ناراضی هستند. با انجام تنظیمات ساده در منوی بالای نرم‌افزار و غیرفعال‌سازی قابلیت‌های هوشمند در جیمیل، می‌توان این پنجره‌های مزاحم را پنهان کرد."
+    },
+    {
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are [&#8230;]",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "display_title": "پلتفرم اسنپ‌چت در راستای پرونده ایمنی کودکان، محدودیت زمانی ۹۰ دقیقه‌ای اعمال می‌کند",
+      "display_summary": "شبکه اجتماعی اسنپ‌چت (Snapchat) توافق کرد تا به عنوان بخشی از یک توافق‌نامه حقوقی مربوط به ایمنی کودکان با ایالت‌های مختلف آمریکا، محدودیت زمانی روزانه ۹۰ دقیقه‌ای، محدودیت‌های شبانه و کنترل‌های جدیدی بر روی فید الگوریتمی خود اعمال کند. این شرکت همچنین موافقت کرده است که مبلغی معادل ۳۵۰ میلیون دلار به ۳۹ ایالت و منطقه شرکت‌کننده در این پرونده بپردازد."
     }
   ],
   "outbox": [
-    {
-      "key": "url:96e187ceaae75e1a1f62dbc24e34be6a34075a800f5d460569cabc8d9c2adf86",
-      "url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
-      "message": "<b>📰 نگاهی به سیر تحول دستگاه‌های فیت‌بیت از سال ۲۰۰۹ تا سال ۲۰۲۶</b>\n\nدستگاه‌های فیت‌بیت (Fitbit) از زمان عرضه اولین مدل جیبی خود در سال ۲۰۰۹ تا مدل‌های پیشرفته مجهز به هوش مصنوعی در سال ۲۰۲۶، مسیر طولانی را پیموده‌اند. این گجت‌های پوشیدنی اکنون به حسگرهای پیشرفته سلامت، اتصال بی‌سیم و قابلیت‌های جامع سنجش وضعیت جسمانی مجهز شده‌اند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>برند فیت‌بیت (Fitbit) که در سال ۲۰۲۱ به تملک شرکت گوگل (Google) درآمد، طی ۱۷ سال گذشته تحولات چشمگیری را تجربه کرده است. نخستین دستگاه این شرکت که امروزه با نام ردیاب فیت‌بیت (Fitbit Tracker) شناخته می‌شود، در سال ۲۰۰۹ به بازار آمد. این گجت برخلاف محصولات امروزی روی مچ دست بسته نمی‌شد، بلکه به جیب یا کمربند کاربر متصل می‌گرفت. در آن زمان هیچ اپلیکیشن موبایلی وجود نداشت و کاربران برای همگام‌سازی داده‌ها ناچار بودند دستگاه را به رایانه شخصی خود متصل کنند تا اطلاعات به وب‌سایت فیت‌بیت (Fitbit) منتقل شود. امکانات ردیابی در مدل اولیه بسیار محدود بود و تنها به شمارش گام‌ها، محاسبه فاصله و تخمین کالری سوزانده شده محدود می‌شد. با گذشت زمان و با معرفی مدل‌های بعدی نظیر فیت‌بیت اولترا (Fitbit Ultra)، فیت‌بیت وان (Fitbit One) و سپس عرضه فیت‌بیت فلکس (Fitbit Flex) در سال ۲۰۱۳ به عنوان نخستین دستگاه طراحی شده برای استفاده دائمی روی مچ دست، فناوری این محصولات جهش بزرگی کرد. امروزه در سال ۲۰۲۶، فیت‌بیت (Fitbit) دارای طیف وسیعی از مچ‌بندهای سلامتی و ساعت‌های هوشمند است که نیازهای گوناگون کاربران عادی، افراد شاغل و ورزشکاران را پوشش می‌دهند. مدل‌هایی نظیر فیت‌بیت اینسپایر ۳ (Fitbit Inspire 3) حسگرهای پیشرفته‌تری را با قیمتی مناسب در اختیار کاربران می‌گذارند. دستگاه‌های جدید فیت‌بیت (Fitbit) در سال ۲۰۲۶ دیگر صرفاً شمارنده‌های ساده گام نیستند. این محصولات با بهره‌گیری از حسگرهای نوری ضربان قلب (PPG)، سنجش اکسیژن خون و اندازه‌گیری دما، طیف وسیعی از علائم حیاتی مانند کیفیت خواب، مراحل خواب و سطح استرس را پایش می‌کنند. حسگرهای حرکتی شامل شتاب‌سنج سه‌محوره و ژیروسکوپ نیز حرکات را با دقت بسیار بالایی تشخیص می‌دهند. یکی از مهم‌ترین پیشرفت‌ها، حذف نیاز به رایانه و اتصال کابلی است. امروزه تمامی داده‌ها به‌طور کاملاً بی‌سیم و از طریق فناوری بلوتوث (Bluetooth) با اپلیکیشن گوگل هلث (Google Health) روی تلفن هوشمند یا تبلت همگام‌سازی می‌شوند. به لطف استفاده از هوش مصنوعی (AI) در اکوسیستم نرم‌افزاری جدید گوگل (Google)، کاربران می‌توانند تصویر جامع و توصیه‌های شخصی‌سازی‌شده‌ای درباره سلامت، تناسب اندام و وضعیت کلی تندرستی خود دریافت کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg",
-      "status": "sent",
-      "title": "How Fitbits Have Changed From 2009 Vs 2026",
-      "summary": "Since launching in 2009, Fitbit devices have become increasingly more advanced, providing users with new and more effective ways to track activity and vitals.",
-      "display_title": "نگاهی به سیر تحول دستگاه‌های فیت‌بیت از سال ۲۰۰۹ تا سال ۲۰۲۶",
-      "display_summary": "دستگاه‌های فیت‌بیت (Fitbit) از زمان عرضه اولین مدل جیبی خود در سال ۲۰۰۹ تا مدل‌های پیشرفته مجهز به هوش مصنوعی در سال ۲۰۲۶، مسیر طولانی را پیموده‌اند. این گجت‌های پوشیدنی اکنون به حسگرهای پیشرفته سلامت، اتصال بی‌سیم و قابلیت‌های جامع سنجش وضعیت جسمانی مجهز شده‌اند."
-    },
-    {
-      "key": "url:131fe978206c956e6acd42d6d5f46f682ecb14afbd94a7552fe2ad372dc838f9",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "message": "<b>📰 دوران سخت اینفلوئنسرها؛ کاهش چشمگیر درآمد تولیدکنندگان محتوا</b>\n\nچشم‌انداز مالی بیشتر اینفلوئنسرها با افت شدیدی روبرو شده است و گروه بزرگی از آن‌ها که بین ۱۰۰ هزار تا ۵۰۰ هزار فالوور دارند، زیر فشار شدیدی قرار گرفته‌اند. در حالی که بودجه‌های بازاریابی افزایش یافته، بخش بیشتری از آن به پلتفرم‌های بزرگی مانند متا (Meta) و تیک‌تاک (TikTok) اختصاص می‌یابد و برندها دستمزد کمتری به اینفلوئنسرها پرداخت می‌کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>بر اساس گزارشی تازه، شرایط مالی اکثر اینفلوئنسرها و تولیدکنندگان محتوا با چالش‌های جدی مواجه شده و روندی نزولی را طی می‌کند. با وجود اینکه بودجه‌های اختصاص‌یافته به بازاریابی اینفلوئنسری در کل افزایش یافته است، اما سهم بیشتری از این بودجه‌ها مستقیماً به جیب پلتفرم‌های بزرگ و شبکه‌های اجتماعی نظیر متا (Meta) و تیک‌تاک (TikTok) سرازیر می‌شود. در این میان، در حالی که سلبریتی‌های بزرگ و اینفلوئنسرهای بسیار کوچک (میکرو اینفلوئنسرها) همچنان قراردادهای مناسبی دریافت می‌کنند، اما بزرگ‌ترین دسته از تولیدکنندگان محتوا — یعنی کسانی که بین ۱۰۰ هزار تا ۵۰۰ هزار فالوور دارند — به شدت تحت فشار مالی قرار گرفته‌اند. نیکول جونز (Nicole Jones)، مدیر استعدادها در آژانس بازاریابی اینفلوئنسری نئوریچ (NeoReach)، در این باره اشاره می‌کند که هر کسی که تا دو سال پیش وضعیت مالی بسیار خوبی داشته، احتمالاً امسال با مشکلات جدی دست‌وپنجه نرم می‌کند. این گزارش که به تجربیات دست‌اول چند اینفلوئنسر در حوزه‌های سبک زندگی، زیبایی و سفر پرداخته، نشان‌دهنده افت درآمد این افراد طی دو سال گذشته است. به عنوان مثال، یک اینفلوئنسر حوزه زیبایی به نام نایا (Naya) توضیح می‌دهد که تعداد مشارکت‌های برند او در سال ۲۰۲۶ دو برابر سال ۲۰۲۳ شده، اما درآمد کل او به نصف کاهش یافته است. همچنین یک اینفلوئنسر حوزه سفر به نام جان (John) عنوان کرد که هتل‌ها پیش‌تر علاوه بر دستمزد، تمام هزینه‌های سفر او را تقبل می‌کردند، اما اکنون تنها دو شب اقامت رایگان در ازای تولید حجم عظیمی از محتوا نظیر ویدیوهای ریزلز (Reels) و پست‌های متعدد انتظار دارند و هزینه‌های پرواز را نیز تنها در صورت تأیید ارزش محتوا بازپرداخت می‌کنند. این وضعیت نشان‌دهنده تغییر موازنه قدرت و تخصیص بودجه در فضای بازاریابی دیجیتال است که در آن پلتفرم‌ها و برندها سهم بیشتری از ارزش‌آفرینی را به خود اختصاص داده و فشار اصلی بر دوش تولیدکنندگان محتوای متوسط سنگینی می‌کند.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200%2C633",
-      "status": "sent",
-      "title": "It’s a tough time for influencers",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "display_title": "دوران سخت اینفلوئنسرها؛ کاهش چشمگیر درآمد تولیدکنندگان محتوا",
-      "display_summary": "چشم‌انداز مالی بیشتر اینفلوئنسرها با افت شدیدی روبرو شده است و گروه بزرگی از آن‌ها که بین ۱۰۰ هزار تا ۵۰۰ هزار فالوور دارند، زیر فشار شدیدی قرار گرفته‌اند. در حالی که بودجه‌های بازاریابی افزایش یافته، بخش بیشتری از آن به پلتفرم‌های بزرگی مانند متا (Meta) و تیک‌تاک (TikTok) اختصاص می‌یابد و برندها دستمزد کمتری به اینفلوئنسرها پرداخت می‌کنند."
-    },
-    {
-      "key": "url:41b149a8b536ff81e4a71eeebacb2300f54e72cfbaadcffda3c2064cfb6d4e90",
-      "url": "https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/",
-      "message": "<b>📰 قدرتمندترین کامپیوترهای دستی گیمینگ در سال ۲۰۲۶ کدامند؟</b>\n\nبازار کامپیوترهای دستی گیمینگ در سال ۲۰۲۶ شاهد معرفی دستگاه‌های فوق‌قدرتمندی مانند جی‌پی‌دی وین ۵ (GPD Win 5) و وان‌اکس‌پلیر وان‌اکس‌فلای اپکس (OneXPlayer OneXFly Apex) بوده است. با وجود مشخصات سخت‌افزاری خیره‌کننده، این دستگاه‌ها برچسب قیمتی بسیار بالایی دارند و همچنان با چالش‌های قیمتی و کارایی در مقایسه با کنسول‌های خانگی و دستگاه‌هایی چون استیم دک اولد (Steam Deck OLED) روبه‌رو هستند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>بازار بازی‌های ویدئویی در سال ۲۰۲۶ با چالش‌های اقتصادی جدیدی روبه‌رو شده است که از آن با نام بحران رم (RAMaggedon 2026) یاد می‌شود. در این دوران، هم کنسول‌های خانگی و هم کامپیوترهای دستی گیمینگ پیشرفته فشار زیادی به بودجه خریداران وارد می‌کنند و بررسی گزینه‌های موجود برای انتخاب مقرون‌به‌صرفه‌تر اهمیت ویژه‌ای یافته است. پس از عرضه بازی جی‌تی‌ای ۶ (GTA VI)، کنسول پلی‌استیشن ۵ پرو (PS5 Pro) به عنوان معیار اصلی کنسول‌های خانگی شناخته می‌شود، اما در حوزه کامپیوترهای قابل‌حمل، دستگاه‌هایی مانند جی‌پی‌دی وین ۵ (GPD Win 5) رقابت را به سطح جدیدی رسانده‌اند. بر اساس جدیدترین بررسی‌ها، عنوان قدرتمندترین کامپیوتر دستی گیمینگ به‌طور مشترک به دو دستگاه وان‌اکس‌پلیر وان‌اکس‌فلای اپکس (OneXPlayer OneXFly Apex) و جی‌پی‌دی وین ۵ (GPD Win 5) می‌رسد. این محصولات توان پردازشی بسیار بالاتری نسبت به استیم دک (Steam Deck) ارائه می‌دهند. البته این غول‌های پردازشی چندان قابل‌حمل نیستند و برای ارائه حداکثر کارایی به باتری‌های خارجی حجیم یا اتصال مداوم به برق نیاز دارند. هر دو دستگاه از پردازنده‌های پیشرفته ای‌ام‌دی رایزن ای‌آی مکس‌پلاس ۳۹۵ (AMD Ryzen AI Max+ 395) با ۱۶ هسته پردازشی و گرافیک مجتمع رادئون ۸۰۶۰ اس (Radeon 8060S) بهره می‌برند که عملکردی نزدیک به کارت گرافیک موبایل انویدیا آرتی‌ایکس ۴۰۶۰ (NVIDIA RTX 4060) ارائه می‌دهد. از نظر ابعاد و مشخصات، جی‌پی‌دی وین ۵ (GPD Win 5) با صفحه نمایش ۷ اینچی و وزن حدود ۹۴۰ گرم کمی سبک‌تر است، در حالی که وان‌اکس‌فلای اپکس (OneXFly Apex) از نمایشگر ۸ اینچی و وزن ۱۰۷۹ گرمی استفاده می‌کند. قیمت نسخه مجهز به تراشه رایزن ای‌آی مکس‌پلاس ۳۹۵ هر دو دستگاه از حدود ۱۷۰۰ دلار آغاز شده و با افزایش رم و حافظه داخلی به بیش از ۲۰۰۰ دلار می‌رسد. در مقایسه با کنسول‌هایی مانند پلی‌استیشن ۵ (PS5)، این کامپیوترهای دستی از نظر پردازنده مرکزی قدرتمندتر هستند، اما سونی با بهره‌گیری از معماری اختصاصی و فناوری‌های ارتقای تصویر مبتنی بر هوش مصنوعی مانند پلی‌استیشن اسپکترال سوپر رزولوشن ۲.۰ یا همان پی‌اس‌اس‌آر ۲.۰ (PSSR 2.0)، خروجی تصویری بسیار باکیفیتی روی نمایشگرهای ۴ کی (4K) ارائه می‌دهد. در همین حال، دستگاه‌هایی مانند ایسوس راگ ایکس‌باکس الای اکس (ASUS ROG Xbox Ally X) با قیمت ۹۹۹ دلار تعادل خوبی میان قیمت و عملکرد برقرار می‌کنند. با این حال، برای کاربرانی که به دنبال ارزش خرید کلی و کیفیت بی‌نظیر صفحه نمایش هستند، استیم دک اولد (Steam Deck OLED) شرکت ولو (Valve) همچنان انتخابی محبوب به شمار می‌رود. پنل اولد این دستگاه با سیاهی مطلق و کنتراست خیره‌کننده، تجربه بصری فوق‌العاده‌ای را حتی در اجرای بازی‌های سنگین با تنظیمات پایین فراهم می‌کند. در مجموع، انتخاب بهترین دستگاه به نیازها و بودجه کاربر بستگی دارد. اگر به دنبال قدرتمندترین سخت‌افزار قابل‌حمل با بودجه بالا هستید، محصولات جی‌پی‌دی (GPD) و وان‌نتبوک (One-Netbook) گزینه‌های نهایی هستند، در حالی که استیم دک اولد (Steam Deck OLED) همچنان بهترین تعادل را میان قیمت، قابلیت دسترسی و کیفیت تصویر ارائه می‌دهد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/what-is-the-most-powerful-handheld-pc-in-2026/l-intro-1797028562.jpg",
-      "status": "sent",
-      "title": "What is the most powerful handheld PC in 2026?",
-      "summary": "The most powerful handheld PC is here, but it comes with a hefty price tag. See how it compares to the PS5 Pro and whether the Steam Deck still wins.",
-      "display_title": "قدرتمندترین کامپیوترهای دستی گیمینگ در سال ۲۰۲۶ کدامند؟",
-      "display_summary": "بازار کامپیوترهای دستی گیمینگ در سال ۲۰۲۶ شاهد معرفی دستگاه‌های فوق‌قدرتمندی مانند جی‌پی‌دی وین ۵ (GPD Win 5) و وان‌اکس‌پلیر وان‌اکس‌فلای اپکس (OneXPlayer OneXFly Apex) بوده است. با وجود مشخصات سخت‌افزاری خیره‌کننده، این دستگاه‌ها برچسب قیمتی بسیار بالایی دارند و همچنان با چالش‌های قیمتی و کارایی در مقایسه با کنسول‌های خانگی و دستگاه‌هایی چون استیم دک اولد (Steam Deck OLED) روبه‌رو هستند."
-    },
     {
       "key": "url:a04898407a238ab114449b44a50177900918d3005f96a4dd3e10430290cd1a87",
       "url": "https://www.engadget.com/2342318/avoid-costly-mistake-when-buying-external-ssd-write-speed-metric/",
@@ -9604,7 +9571,161 @@
       "summary": "If you're a power user with a MacBook Pro, it's time to make the most of the latest version of macOS.",
       "display_title": "۵ تنظیم کلیدی مک‌بوک پرو (MacBook Pro) برای افزایش بهره‌وری و سرعت کار",
       "display_summary": "سیستم‌عامل مک‌اواس (macOS) دارای قابلیت‌های فراوانی برای افزایش بهره‌وری است که بسیاری از آن‌ها به طور پیش‌فرض غیرفعال هستند. با اعمال تغییراتی در بخش‌هایی چون مدیریت پنجره‌ها، حالت‌های تمرکز و تاریخچه کلیپ‌بورد می‌توان تجربه کاربری را به شکل چشمگیری بهبود داد."
+    },
+    {
+      "key": "url:065b4e8199deecad2b75a2607576084564154676c34c8512bcfca5115e32d3b7",
+      "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+      "title": "Why some of your sent emails keep going to spam",
+      "summary": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
+      "display_title": "دلایل رفتن ایمیل‌های ارسالی به پوشه اسپم و راهآموزهای جلوگیری از آن",
+      "display_summary": "بسیاری از ایمیل‌های ارسالی ممکن است به دلیل الگوریتم‌های پیچیده فیلترینگ، مشکلات احراز هویت دامنه یا اعتبار فرستنده به پوشه اسپم (Spam) گیرندگان منتقل شوند. با رعایت نکات فنی مانند تنظیمات دی‌ان‌اس (DNS) و بهبود محتوای ایمیل می‌توان نرخ تحویل پیام‌ها را افزایش داد.",
+      "message": "<b>📰 دلایل رفتن ایمیل‌های ارسالی به پوشه اسپم و راهآموزهای جلوگیری از آن</b>\n\nبسیاری از ایمیل‌های ارسالی ممکن است به دلیل الگوریتم‌های پیچیده فیلترینگ، مشکلات احراز هویت دامنه یا اعتبار فرستنده به پوشه اسپم (Spam) گیرندگان منتقل شوند. با رعایت نکات فنی مانند تنظیمات دی‌ان‌اس (DNS) و بهبود محتوای ایمیل می‌توان نرخ تحویل پیام‌ها را افزایش داد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اگر تا به حال ایمیل مهمی را برای یک مشتری بالقوه یا همکار ارسال کرده‌اید و مدت‌ها منتظر پاسخ مانده‌اید، این احتمال وجود دارد که پیام شما در پوشه اسپم (Spam) آن‌ها سر درآورده باشد. ایمیل‌هایی که به اشتباه هرزنامه شناخته می‌شوند، می‌توانند مشکلات جدی ایجاد کنند؛ به‌ویژه اگر در حال ارسال اسناد مهم برای درخواست وام یا ارائه پیشنهاد تجاری به یک مشتری باشید. ارائه‌دهندگان خدمات ایمیل مانند گوگل (Google) و مایکروسافت (Microsoft) از الگوریتم‌های فیلترینگ پیشرفته‌ای برای جلوگیری از انباشته شدن صندوق ورودی کاربران با کلاهبرداری‌ها و پیام‌های نامربوط استفاده می‌کنند. با این حال، این سیستم‌ها همیشه صددرصد دقیق نیستند و ایمیل‌های قانونی نیز ممکن است در این تورهای دیجیتال گرفتار شوند. این موضوع به شاخصی به نام قابلیت تحویل ایمیل (Email Deliverability) مربوط می‌شود که بر اساس چندین عامل غیرقابل کنترل محاسبه می‌گردد. اعتبار فرستنده، محتوای ایمیل، احراز هویت دامنه و فرکانس ارسال، همگی بر قابلیت تحویل تأثیر می‌گذارند. تفاوت در نحوه فیلتر کردن پیام‌ها توسط سرویس‌دهنده‌های مختلف مانند اپل (Apple)، گوگل (Google) و مایکروسافت (Microsoft) به این معناست که یک ایمیل ممکن است از فیلتر یک شرکت عبور کند اما توسط شرکت دیگری مسدود شود. همچنین تاریخچه دامنه و آدرس آی‌پی (IP Address) شما نقش تعیین‌کننده‌ای در اعتبار فرستنده دارد. برای بهبود وضعیت و جلوگیری از مسدود شدن ایمیل‌ها، رعایت چند نکته فنی و محتوایی ضروری است. در سطح فنی، عدم احراز هویت ایمیل مانع از تأیید هویت شما توسط سرورهای گیرنده می‌شود. سه رکورد کلیدی شامل چارچوب سیاست فرستنده یا همان اس‌پی‌اف (SPF)، ایمیل‌های شناسایی‌شده با کلیدهای دامنه یا دی‌کی‌آی‌ام (DKIM)، و انطباق، گزارش‌دهی و احراز هویت پیام مبتنی بر دامنه یا دی‌مارک (DMARC) هستند. بدون این تنظیمات، سرورهای گیرنده نمی‌توانند هویت شما را به درستی تأیید کنند و احتمال رفتن ایمیل به پوشه اسپم بسیار بالا می‌رود. علاوه بر مسائل فنی، محتوای ایمیل نیز زیر ذره‌بین قرار دارد. استفاده از عناوین اغراق‌آمیز، حروف بزرگ بیش از حد، علائم نگارشی زیاد، کدهای اچ‌تی‌ام‌ال (HTML) معیوب یا استفاده بیش از حد از تصاویر در متن، از نشانه‌های رایج هرزنامه‌ها هستند. همچنین تغییر ناگهانی در حجم ارسال ایمیل یا استفاده از قالب‌های جدید و غیرstandard می‌تواند به اعتبار فرستنده آسیب برساند. بررسی مداوم تنظیمات احراز هویت، رعایت استانداردهای نگارشی و حفظ یک روند منظم در ارسال پیام‌ها، راهکارهای کلیدی برای اطمینان از رسیدن ایمیل به صندوق ورودی گیرنده به شمار می‌روند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/why-some-of-your-sent-emails-keep-going-to-spam/l-intro-1797587666.jpg",
+      "status": "sent"
+    },
+    {
+      "key": "url:abdceff32b3e1f275acb1a64da352b6447e73662e92c5aa21d40d20eedf90fed",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "display_title": "آموزش حذف پنجره‌های پاپ‌آپ و قابلیت‌های هوش مصنوعی جمنای در گوگل داکس",
+      "display_summary": "بسیاری از کاربران گوگل داکس از نمایش مکرر کادرهای تبلیغاتی و پیشنهادات هوش مصنوعی جمنای ناراضی هستند. با انجام تنظیمات ساده در منوی بالای نرم‌افزار و غیرفعال‌سازی قابلیت‌های هوشمند در جیمیل، می‌توان این پنجره‌های مزاحم را پنهان کرد.",
+      "message": "<b>📰 آموزش حذف پنجره‌های پاپ‌آپ و قابلیت‌های هوش مصنوعی جمنای در گوگل داکس</b>\n\nبسیاری از کاربران گوگل داکس از نمایش مکرر کادرهای تبلیغاتی و پیشنهادات هوش مصنوعی جمنای ناراضی هستند. با انجام تنظیمات ساده در منوی بالای نرم‌افزار و غیرفعال‌سازی قابلیت‌های هوشمند در جیمیل، می‌توان این پنجره‌های مزاحم را پنهان کرد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با گسترش روزافزون ابزارهای هوش مصنوعی در سرویس‌های مختلف، شرکت‌های بزرگ فناوری تلاش می‌کنند تا این قابلیت‌ها را در تمامی ابزارهای خود ادغام کنند. با این حال، نمایش مکرر کادرهای پیشنهادی برای نوشتن با هوش مصنوعی «جمنای (Gemini)» در نرم‌افزار «گوگل داکس (Google Docs)» برای بسیاری از کاربران به یک موضوع آزاردهنده تبدیل شده است. این پنجره‌های پاپ‌آپ بدون درخواست کاربر ظاهر می‌شوند و بستن آن‌ها گاهی دشوار است. برای برداشتن نوار پایینی و کادرهای مزاحم هوش مصنوعی در «گوگل داکس (Google Docs)»، راه‌حل نسبتاً ساده‌ای وجود دارد. کاربران می‌توانند روی گزینه «جمنای (Gemini)» در نوار منوی بالای صفحه کلیک کرده و از منوی کشویی گزینه «ترجیحات نوار پایین (bottom bar preferences)» را انتخاب کنند. با غیرفعال کردن این گزینه، کادر مربوطه از پایین صفحه حذف می‌شود. علاوه بر این، برای جلوگیری از نمایش پراکنده این قابلیت‌ها در سراسر اکوسیستم «گوگل (Google)»، امکان غیرفعال‌سازی کلی «ویژگی‌های هوشمند (smart features)» از طریق «جیمیل (Gmail)» فراهم شده است. با ورود به بخش تنظیمات «جیمیل (Gmail)» و رفتن به بخش مدیریت ویژگی‌های هوشمند «گوگل ورک‌اسپیس (Google Workspace)»، می‌توان این قابلیت‌ها را غیرفعال کرد. البته باید توجه داشت که برخی از ویژگی‌های هوشمند مانند ایجاد خودکار رویدادهای تقویم از روی ایمیل‌های پرواز نیز با این کار غیرفعال خواهند شد. اگر این روش‌ها پاسخگوی نیاز کاربران نباشد، راه‌حل دیگری نیز وجود دارد و آن استفاده از افزونه‌های مرورگر است. به عنوان مثال، افزونه‌ای رایگان به نام «بای بای جمنای (Bye Bye Gemini)» برای مرورگر «گوگل کروم (Google Chrome)» عرضه شده است که با استفاده از کدهای «سی‌اس‌اس (CSS)» عناصر مربوط به هوش مصنوعی را در سرویس‌های مختلف «گوگل (Google)» از جمله جستجو، «جیمیل (Gmail)»، «یوتیوب (YouTube)» و «گوگل داکس (Google Docs)» پنهان می‌کند. در پایان، شرکت‌های فناوری مانند «گوگل (Google)» به توسعه و آزمایش قابلیت‌های جدید هوش مصنوعی ادامه می‌دهند و کاربران برای داشتن محیط کاری ساده‌تر ناچارند از تنظیمات حریم خصوصی و شخصی‌سازی ارائه‌شده استفاده کنند.</p></details>\n\n📡 منبع: TechCrunch<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200%2C800",
+      "status": "sent"
+    },
+    {
+      "key": "url:ba7e50009db05936b3591e4be6a1db62e6efe1912a707b902b7fa08be9fe0fae",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are [&#8230;]",
+      "display_title": "پلتفرم اسنپ‌چت در راستای پرونده ایمنی کودکان، محدودیت زمانی ۹۰ دقیقه‌ای اعمال می‌کند",
+      "display_summary": "شبکه اجتماعی اسنپ‌چت (Snapchat) توافق کرد تا به عنوان بخشی از یک توافق‌نامه حقوقی مربوط به ایمنی کودکان با ایالت‌های مختلف آمریکا، محدودیت زمانی روزانه ۹۰ دقیقه‌ای، محدودیت‌های شبانه و کنترل‌های جدیدی بر روی فید الگوریتمی خود اعمال کند. این شرکت همچنین موافقت کرده است که مبلغی معادل ۳۵۰ میلیون دلار به ۳۹ ایالت و منطقه شرکت‌کننده در این پرونده بپردازد.",
+      "message": "<b>📰 پلتفرم اسنپ‌چت در راستای پرونده ایمنی کودکان، محدودیت زمانی ۹۰ دقیقه‌ای اعمال می‌کند</b>\n\nشبکه اجتماعی اسنپ‌چت (Snapchat) توافق کرد تا به عنوان بخشی از یک توافق‌نامه حقوقی مربوط به ایمنی کودکان با ایالت‌های مختلف آمریکا، محدودیت زمانی روزانه ۹۰ دقیقه‌ای، محدودیت‌های شبانه و کنترل‌های جدیدی بر روی فید الگوریتمی خود اعمال کند. این شرکت همچنین موافقت کرده است که مبلغی معادل ۳۵۰ میلیون دلار به ۳۹ ایالت و منطقه شرکت‌کننده در این پرونده بپردازد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>پلتفرم محبوب اسنپ‌چت (Snapchat) موافقت کرد که در پی توافق حقوقی جامع با ایالت‌های مختلف ایالات متحده آمریکا بر سر مسئله ایمنی کودکان، مجموعه‌ای از تغییرات سخت‌گیرانه از جمله محدودیت زمانی روزانه ۹۰ دقیقه‌ای برای نوجوانان را به اجرا بگذارد. بر اساس اعلام رسمی منتشر شده، این شرکت ۳۵۰ میلیون دلار به ۳۹ ایالت و منطقه شرکت‌کننده در این دعوی حقوقی سراسری پرداخت خواهد کرد، رقمی که در صورت پیوستن ایالت‌های بیشتر ممکن است تا ۵۰0 میلیون دلار افزایش یابد. این پرونده حقوقی، شرکت اسنپ‌چت (Snapchat) و سایر غول‌های فناوری و شبکه‌های اجتماعی از جمله فیسبوک (Facebook) و اینستاگرام (Instagram) متعلق به شرکت متا (Meta)، یوتیوب (YouTube) متعلق به گوگل (Google) و همچنین تیک‌تاک (TikTok) را متهم کرده بود که پلتفرم‌های خود را به گونه‌ای طراحی کرده‌اند که برای کودکان و نوجوانان اعتیادآور باشد. پیش‌تر شرکت متا (Meta) نیز در ماه اوت با پرداخت ۱۷.۱ میلیارد دلار توافق کرده بود تا محدودیت‌های مشابهی نظیر سقف زمانی دو ساعته روزانه و گزینه‌ای برای فیدهای غیرالگوریتمی اعمال کند. بر اساس تغییرات جدید اعلام شده از سوی اسنپ‌چت (Snapchat)، محدودیت زمانی ۹۰ دقیقه‌ای برای تمامی بخش‌های این پلتفرم اعمال خواهد شد؛ البته ویدیوهای طولانی بالای ۲۲ دقیقه، بخش پیام‌رسانی، مشاهده یا اشتراک‌گذاری موقعیت مکانی در نقشه اسنپ‌مپ (Snap Map) و دسترسی به تنظیمات از این قانون مستثنی هستند. علاوه بر این، به نوجوانان این امکان داده می‌شود که فید غیرالگوریتمی را به عنوان حالت پیش‌فرض خود انتخاب کنند، فرآیند یافتن و تعامل غریبه‌ها با نوجوانان دشوارتر شود، و قابلیتی به نام «حالت سکوت» (Quiet Mode) برای بی‌صدا کردن اعلان‌ها در ساعات مدرسه فعال گردد. این پلتفرم همچنین ابزارهای نظارتی والدین را از طریق مرکز خانواده اسنپ‌چت (Snapchat Family Center) تقویت می‌کند تا والدین بتوانند نظارت دقیق‌تری بر فعالیت فرزندان خود داشته باشند، زمان‌بندی‌های دلخواه اعمال کنند و در صورت دوست شدن نوجوان با یک بزرگسال یا جستجوی مطالب نگران‌کننده، مطلع شوند. در بخش تکنولوژی‌های امنیتی، اسنپ‌چت (Snapchat) قصد دارد از ابزارهای هوش مصنوعی روی دستگاه برای تشخیص تصاویر حاوی برهنگی استفاده کند تا پیش از ارسال یا مشاهده، به کاربران هشدار دهد. این مجموعه اقدامات قرار است به مرور زمان برای تمامی کاربران زیر ۱۸ سال در مناطق شرکت‌کننده در این توافق‌نامه به اجرا درآید.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all",
+      "status": "sent"
     }
   ],
-  "pending_news": []
+  "pending_news": [
+    {
+      "item_id": "ef93160cc844251511b43ec7afae0cfb418d8b096756f7a9e83f669957e56750",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "source": "TechCrunch",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/oura-ringconn.jpg?resize=1200%2C900",
+      "published_at": "2026-12-30T15:43:18+00:00",
+      "categories": [
+        "Gadgets",
+        "Hardware",
+        "oura",
+        "ringconn"
+      ]
+    },
+    {
+      "item_id": "23b7d146631171bed0bf25da68659a5d11c4762cf0b184b4f74adef336ab77c4",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "categories": [
+        "AI",
+        "Google",
+        "News",
+        "Security",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "ae8e2b58aebc313c180ad98bbfd8ad2a5ee699604f8ed7dcd8a07d7d9ccabe92",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "categories": [
+        "Gadgets",
+        "Hands-on",
+        "Reviews",
+        "Smart Home",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "64730ccb921ad31baa54ecdca1b5133ca5f22e94ef2c8238a0168bde7cb6ca00",
+      "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
+      "url": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
+      "summary": "Ever wondered why most iPhones support logging in with Face ID, but the feature is missing on MacBooks with built-in webcams? This is why.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/will-face-id-ever-be-available-on-mac-and-why-it-isnt-already/l-intro-1798063949.jpg",
+      "published_at": "2026-12-30T13:15:00+00:00",
+      "categories": [
+        "Laptops",
+        "Cybersecurity",
+        "Apple"
+      ]
+    },
+    {
+      "item_id": "e28755aa20b3e1b4343ba0d0f90b09f229cfaacc57fc0bc84d1e658d63e01d8e",
+      "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy",
+      "url": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
+      "summary": "There's no shame in borrowing Europe's legislative roadmap.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/if-congress-wants-to-take-on-tech-it-has-plenty-of-homework-to-copy/l-intro-1798635724.jpg",
+      "published_at": "2026-12-30T13:00:53+00:00",
+      "categories": [
+        "News"
+      ]
+    },
+    {
+      "item_id": "9246625904318d29de92a535769efbb567ee33c18bd3fb424be255a84f89ec9f",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "Business",
+        "Nvidia",
+        "OpenAI",
+        "Report",
+        "Tech",
+        "xAI"
+      ]
+    },
+    {
+      "item_id": "8b288b73eeb25326ab1889af3afa2a58fdfa10287a1de1b78e1552a770bc8de8",
+      "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
+      "url": "https://www.engadget.com/2359214/grado-gw200-review/",
+      "summary": "The GW200's open-back design delivers a rare \"in the room\" feel without wires, as long as you don't mind everyone else hearing it too.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "categories": [
+        "Headphones"
+      ]
+    },
+    {
+      "item_id": "d287c7c9d187d5ffca66beddf6e10e8cec3f8c309352ba752dbf6500dbed8c84",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "categories": [
+        "AI",
+        "Analysis",
+        "Anthropic",
+        "OpenAI",
+        "Report"
+      ]
+    }
+  ]
 }
