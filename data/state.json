@@ -1,14 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
-    "https://www.engadget.com/2287388/adobe-rebuilt-photoshop-and-premiere-for-nvidia-rtx-spark/",
-    "https://www.engadget.com/2287417/citizenlab-details-new-spyware-triggered-by-online-advertising/",
-    "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
-    "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
-    "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
-    "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
-    "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
     "0d0c7cd8d2d5c0717d80c4850aeee90e2c3e60c42ddb925883c0a05435151a37",
     "0d67628a5456bcf0b754c267d89b9a6cc630edd72a95989c9ec6cd3d67ddf3b9",
     "0e4cab16f490bc2e9b388c2878903d762e79698e5a77d18c88df3f5cfc24354c",
@@ -5000,16 +4992,17 @@
     "https://www.engadget.com/2287038/nasa-explains-how-its-making-batteries-for-the-moons-extreme-temperatures/",
     "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
     "d27c88682406c85f42f53f1e970ff045e8fdfc6043263aed00d90296f0bd70fa",
-    "https://www.engadget.com/2360764/trump-signs-death-bets-act/"
+    "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+    "7435274c2953d6cafda2a4c535157146499a98e944008a7e7c894935c4f26893",
+    "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+    "2c9ae21685c82bcc5c8f4c21abd6bb405220605a376178a3579d877a22f6824e",
+    "7e918740a32dc7a1e466d88b90e7b210c3638eddb525f0cd8d63df4fe647022b",
+    "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+    "https://www.engadget.com/2287388/adobe-rebuilt-photoshop-and-premiere-for-nvidia-rtx-spark/",
+    "https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/",
+    "https://www.theverge.com/tech/1063368/art-2026-best"
   ],
   "published_stories": [
-    {
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "display_title": "استارتاپ جستجوی هوش مصنوعی اکسا (Exa) با جذب ۵۰۰ میلیون دلار سرمایه به ارزش ۷ میلیارد دلاری رسید",
-      "display_summary": "استارتاپ اکسا (Exa Labs) که موتور جستجوی مختص عامل‌های هوش مصنوعی توسعه می‌دهد، توانست در یک دور سرمایه‌گذاری جدید ۵۰۰ میلیون دلار جذب کند. ارزش این شرکت طی تنها هفت ماه گذشته سه برابر شده و به ۷ میلیارد دلار رسیده است."
-    },
     {
       "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
       "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
@@ -8502,20 +8495,16 @@
       "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
       "display_title": "آیا کالشی میدانی نابرابر برای کاربران عادی ایجاد کرده است؟",
       "display_summary": "تحقیقات جدید نشریه وال استریت ژورنال (Wall Street Journal) نشان می‌دهد که پلتفرم بازار پیش‌بینی کالشی (Kalshi) برخلاف ادعای خود، مزیت‌های ناعادلانه‌ای را در اختیار معامله‌گران بزرگ قرار می‌دهد. این گزارش در حالی منتشر می‌شود که نگرانی‌ها پیرامون خطرات قمار آنلاین و چالش‌های حقوقی این پلتفرم در ایالت‌های مختلف آمریکا افزایش یافته است."
+    },
+    {
+      "title": "Every browser has to add this privacy switch in 2027",
+      "summary": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.",
+      "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+      "display_title": "اجباری شدن کلید حریم خصوصی در تمامی مرورگرهای وب از سال ۲۰۲۷",
+      "display_summary": "بر اساس قانون جدید ایالت کالیفرنیا موسوم به قانون «مرا از من منصرف کن» یا «اس‌بی ۵۶۶» (SB 566)، تمامی مرورگرهای اینترنتی موظفند از سال ۲۰۲۷ یک تنظیمات داخلی برای ارسال سیگنال انصراف از فروش یا اشتراک‌گذاری داده‌های شخصی کاربران ارائه دهند. این قانون شرکت‌های فناوری را وادار می‌کند تا راهکاری ساده‌تر برای محافظت از حریم خصوصی کاربران در سطح مرورگر فراهم کنند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:cf64123a56f5e816be9420a441b112625c3a3702c685ef0f1bab32d4b4cfc6a7",
-      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
-      "message": "<b>📰 قابلیت پنهان و کاربردی آیفون و اندروید برای به اشتراک‌گذاری آسان رمز عبور وای‌فای</b>\n\nتلفن‌های همراه مجهز به سیستم‌عامل‌های اندروید (Android) و آی‌اواس (iOS) دارای قابلیت کاربردی و در عین حال کم‌توجهی‌شده‌ای برای تولید کد QR جهت اشتراک‌گذاری سریع و آسان شبکه وای‌فای هستند. این ویژگی به کاربران اجازه می‌دهد بدون نیاز به خواندن یا تایپ کردن رمزهای عبور طولانی، دسترسی به اینترنت خانگی یا کاری را برای دیگران فراهم کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>اشتراک‌گذاری رمز عبور شبکه وای‌فای (Wi-Fi) با دیگران همواره می‌تواند کار طاقت‌فرسایی باشد، به‌ویژه زمانی که رمزهای طولانی و پیچیده را باید بارها هجی کرد یا به خاطر سپرد. با این حال، سیستم‌عامل‌های مدرن تلفن همراه راهکارهای ساده‌ای را برای این مسئله ارائه کرده‌اند. هر دو سیستم‌عامل اندروید (Android) و آی‌اواس (iOS) ابزارهایی در اختیار کاربران قرار می‌دهند تا بدون نیاز به گفتن بلندمدت رمز عبور، آن را به دستگاه‌های دیگر منتقل کنند. گوشی‌های هوشمند قادرند یک کد QR (QR Code) حاوی اطلاعات شبکه وای‌فای تولید کنند. هنگامی که فردی این کد را با دوربین گوشی خود اسکن کند، دستگاه او به‌طور خودکار به شبکه متصل می‌شود و نیازی به باز کردن بخش تنظیمات یا تایپ دستی رمز نخواهد بود. این قابلیت نه تنها برای مهمانی‌ها و دورهمی‌ها کاربردی است، بلکه برای میزبانان خانه در پلتفرم‌هایی مانند ایربانک (Airbnb) یا کسب‌وکارهای کوچک نیز بسیار مفید ارزیابی می‌شود. در دستگاه‌های اپل (Apple) با سیستم‌عامل آی‌اواس ۱۸ (iOS 18) به بعد، اپل بخش رمزهای عبور ذخیره‌شده را از بخش تنظیمات خارج کرده و به یک اپلیکیشن مستقل به نام اپل پسوردز (Apple Passwords) منتقل کرده است. کاربران با باز کردن این برنامه و انتخاب کارت وای‌فای می‌توانند شبکه مورد نظر را پیدا کرده و با لمس گزینه نمایش کد QR (Show Network QR Code)، آن را روی صفحه نمایش دهند. همچنین امکان گرفتن اسکرین‌شات یا چاپ کردن این کد برای استفاده‌های بعدی وجود دارد. علاوه بر این، در اکوسیستم اپل، اگر دو دستگاه نزدیک به یکدیگر و در فهرست مخاطبین یکدیگر باشند، پیام مستقیمی برای اشتراک‌گذاری بی‌سیم رمز عبور روی آیفون نمایان می‌شود. کاربران سیستم‌عامل اندروید (Android) نیز از سال ۲۰۱۹ تاکنون به ویژگی مشابهی دسترسی دارند. در بیشتر گوشی‌های اندرویدی، با مراجعه به بخش تنظیمات و سپس منوی اینترنت و شبکه، می‌توان با لمس نماد چرخ‌دنده در کنار نام شبکه و انتخاب گزینه اشتراک‌گذاری (Share)، کد QR را تولید کرد. در گوشی‌های سامسونگ گلکسی (Samsung Galaxy) نیز این مسیر کمی متفاوت است و از طریق منوی اتصالات و بخش وای‌فای قابل دسترسی است. با این حال، کارشناسان امنیتی یادآور می‌شوند که این کدهای QR رمزگذاری نشده‌اند و کلمات عبور به صورت متن ساده در آن‌ها ذخیره می‌شوند؛ بنابراین نباید آن‌ها را در معرض دید عموم قرار داد. در صورت بروز مشکل، تغییر رمز عبور از طریق تنظیمات روتر (Router) تمامی کدهای چاپ‌شده قبلی را غیرفعال خواهد کرد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg",
-      "status": "sent",
-      "title": "The QR code iPhone and Android feature most people probably overlook",
-      "summary": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
-      "display_title": "قابلیت پنهان و کاربردی آیفون و اندروید برای به اشتراک‌گذاری آسان رمز عبور وای‌فای",
-      "display_summary": "تلفن‌های همراه مجهز به سیستم‌عامل‌های اندروید (Android) و آی‌اواس (iOS) دارای قابلیت کاربردی و در عین حال کم‌توجهی‌شده‌ای برای تولید کد QR جهت اشتراک‌گذاری سریع و آسان شبکه وای‌فای هستند. این ویژگی به کاربران اجازه می‌دهد بدون نیاز به خواندن یا تایپ کردن رمزهای عبور طولانی، دسترسی به اینترنت خانگی یا کاری را برای دیگران فراهم کنند."
-    },
     {
       "key": "url:72f761ea011c237f0120494a97b49b10cbc0155defce6b4c98e4d78469f4398b",
       "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
@@ -9604,7 +9593,79 @@
       "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
       "display_title": "آیا کالشی میدانی نابرابر برای کاربران عادی ایجاد کرده است؟",
       "display_summary": "تحقیقات جدید نشریه وال استریت ژورنال (Wall Street Journal) نشان می‌دهد که پلتفرم بازار پیش‌بینی کالشی (Kalshi) برخلاف ادعای خود، مزیت‌های ناعادلانه‌ای را در اختیار معامله‌گران بزرگ قرار می‌دهد. این گزارش در حالی منتشر می‌شود که نگرانی‌ها پیرامون خطرات قمار آنلاین و چالش‌های حقوقی این پلتفرم در ایالت‌های مختلف آمریکا افزایش یافته است."
+    },
+    {
+      "key": "url:7435274c2953d6cafda2a4c535157146499a98e944008a7e7c894935c4f26893",
+      "url": "https://www.engadget.com/2360471/every-web-browser-has-to-add-privacy-switch-2027/",
+      "title": "Every browser has to add this privacy switch in 2027",
+      "summary": "A new law requires that all major internet browsers in 2027 provide a privacy setting that they didn't have in the past. Here's how to turn it on.",
+      "display_title": "اجباری شدن کلید حریم خصوصی در تمامی مرورگرهای وب از سال ۲۰۲۷",
+      "display_summary": "بر اساس قانون جدید ایالت کالیفرنیا موسوم به قانون «مرا از من منصرف کن» یا «اس‌بی ۵۶۶» (SB 566)، تمامی مرورگرهای اینترنتی موظفند از سال ۲۰۲۷ یک تنظیمات داخلی برای ارسال سیگنال انصراف از فروش یا اشتراک‌گذاری داده‌های شخصی کاربران ارائه دهند. این قانون شرکت‌های فناوری را وادار می‌کند تا راهکاری ساده‌تر برای محافظت از حریم خصوصی کاربران در سطح مرورگر فراهم کنند.",
+      "message": "<b>📰 اجباری شدن کلید حریم خصوصی در تمامی مرورگرهای وب از سال ۲۰۲۷</b>\n\nبر اساس قانون جدید ایالت کالیفرنیا موسوم به قانون «مرا از من منصرف کن» یا «اس‌بی ۵۶۶» (SB 566)، تمامی مرورگرهای اینترنتی موظفند از سال ۲۰۲۷ یک تنظیمات داخلی برای ارسال سیگنال انصراف از فروش یا اشتراک‌گذاری داده‌های شخصی کاربران ارائه دهند. این قانون شرکت‌های فناوری را وادار می‌کند تا راهکاری ساده‌تر برای محافظت از حریم خصوصی کاربران در سطح مرورگر فراهم کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با آغاز سال جدید میلادی، ایالت کالیفرنیا (California) قانون منحصر‌به‌فردی را به اجرا درمی‌آورد که رسماً به عنوان قانون «مرا از من منصرف کن» (Opt Me Out Act) یا «اس‌بی ۵۶۶» (SB 566) شناخته می‌شود. این مصوبه جدید، تمامی مرورگرهای وب را ملزم می‌کند تا یک گزینه پیش‌فرض برای ارسال درخواست انصراف از ردیابی را در اختیار کاربران قرار دهند. اگرچه این قانون به طور خاص توسط نهادهای نظارتی کالیفرنیا تدوین شده است، اما از آنجا که شرکت‌های توسعه‌دهنده مرورگر بعید است نسخه‌های متفاوتی برای این ایالت و سایر نقاط جهان بسازند، تاثیر آن فراتر از مرزهای کالیفرنیا خواهد بود. پیش از این نیز کاربران حق داشتند از فروش یا اشتراک‌گذاری اطلاعات شخصی خود جلوگیری کنند، اما این ویژگی معمولاً در ابزارهای تخصصی پنهان بود یا کاربران مجبور بودند به صورت دستی در هر وب‌سایت این روند را طی کنند. اکنون آژانس حریم خصوصی کالیفرنیا (CPPA) اعلام کرده که تمامی مرورگرها باید از این قابلیت پشتیبانی کنند. البته این قانون شرکت‌ها را تنها به تعبیه این گزینه ملزم می‌کند و فعال کردن آن همچنان بر عهده خود کاربران خواهد بود. خوشبختانه بسیاری از مرورگرهای محبوب از جمله گوگل کروم (Google Chrome)، اپل سافاری (Safari)، موزیلا فایرفاکس (Mozilla Firefox) و مایکروسافت اج (Microsoft Edge) پیشاپیش این دکمه را اضافه کرده‌اند، در حالی که مرورگرهایی مانند بریو (Brave) و داک‌داک‌گو (DuckDuckGo) آن را به صورت پیش‌فرض فعال دارند. برای فعال‌سازی این قابلیت در مرورگر کروم دسکتاپ باید به بخش تنظیمات، حریم خصوصی و امنیت (Privacy and Security) و کوکی‌های شخص ثالث مراجعه کرد. در سافاری نسخه‌های جدید نیز این گزینه در بخش پیشرفته (Advanced) قابل دسترس است. با وجود این پیشرفت‌ها، کارشناسان امنیت سایبری یادآور می‌شوند که هیچ مرورگری به طور ۱۰۰ درصد خصوصی نیست. حتی پروژه تور (Tor Project) که به عنوان نماد ناشناسی در اینترنت شناخته می‌شود، اذعان می‌کند که دستیابی به امنیت مطلق عملاً غیرممکن است. پنجره‌های ناشناس در مرورگرها نیز تنها مانع ذخیره سابقه روی دستگاه می‌شوند و هویت یا نشانی آی‌پی (IP) کاربر را پنهان نمی‌کنند. از این رو، استفاده از ابزارهای کمکی مانند شبکه خصوصی مجازی یا همان وی‌پی‌ان (VPN) و افزونه‌های متن‌باز مانند پریوسی بجر (Privacy Badger) که توسط بنیاد مرزهای الکترونیکی یا همان ای‌اف‌اف (EFF) توسعه یافته، همچنان برای حفاظت بیشتر توصیه می‌شود.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/every-browser-has-to-add-this-privacy-switch-in-2027/l-intro-1798664697.jpg",
+      "status": "sent"
     }
   ],
-  "pending_news": []
+  "pending_news": [
+    {
+      "item_id": "e30e941971fca4e22165bf170ea6216ecd380b1235fd0482335e888550f295cf",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "categories": [
+        "AI",
+        "Analysis",
+        "Energy",
+        "Environment",
+        "Policy",
+        "Report",
+        "Science"
+      ]
+    },
+    {
+      "item_id": "a5a7608285ceef564a483b2dee5a4e756133719a2e4f342908c75c1e1369652b",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all",
+      "published_at": "2026-12-31T12:00:00+00:00",
+      "categories": [
+        "Cars",
+        "Electric Cars",
+        "Mercedes-Benz",
+        "Reviews",
+        "Tech",
+        "Transportation"
+      ]
+    },
+    {
+      "item_id": "216a997045e91f94d34f6f4db315ee47bb4d54256c17f56dcc4b2b4d77ce320b",
+      "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+      "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+      "summary": "A judge has denied the companies' request to block the California law, which prohibits them from offering kids features that could lead to compulsive use.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/l-intro-1798717002.jpg",
+      "published_at": "2026-12-31T11:38:47+00:00",
+      "categories": [
+        "News",
+        "Social Media"
+      ]
+    },
+    {
+      "item_id": "c9d5c6c5c915f6b85fc493e26d75ccc5b2c52f932e44ec28d8fc4e1ae713b609",
+      "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+      "url": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+      "summary": "At the start of December, the US warned about how AI threatens cybersecurity, now it's listing the most at-risk protocols.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/us-lists-which-cybersecurity-standards-are-most-at-risk-from-ai-cracking/l-intro-1798713722.jpg",
+      "published_at": "2026-12-31T10:42:58+00:00",
+      "categories": [
+        "News"
+      ]
+    }
+  ]
 }
