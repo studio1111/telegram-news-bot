@@ -1,10 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://techcrunch.com/2026/11/18/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-1b-investment-in-skydance/",
-    "https://techcrunch.com/2026/11/20/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/",
-    "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-    "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
     "https://www.engadget.com/2287154/linkedin-is-adding-new-tools-to-help-people-with-their-side-hustles/",
     "https://www.engadget.com/2287955/amazon-alexa-tablet-12-pro-review/",
     "https://www.engadget.com/2287985/riot-will-sunset-league-of-legends-classic-in-january-2027/",
@@ -5000,16 +4996,13 @@
     "0c4a640a2f99832ffcc04fb473c4cb207c2bf268128633323896e179312f294a",
     "1624bb255734a13eacf471e36386c334fc25186f89988be2e01cf92a1ba961ec",
     "162c38f843bd6d2b476f6a4ad52fcf4e44770d0a237afc84a8ac7a5bba278793",
-    "1ddeef90b52f8388a80c92d8926d984067d8547e0b1265b08ac8730eeac4c65f"
+    "1ddeef90b52f8388a80c92d8926d984067d8547e0b1265b08ac8730eeac4c65f",
+    "b94890f78a65e5da11d1b247f6b48ae7095f0ba2ad6e366102ba0ace7bdd6791",
+    "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+    "https://techcrunch.com/2026/11/18/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-1b-investment-in-skydance/",
+    "https://techcrunch.com/2026/11/20/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/"
   ],
   "published_stories": [
-    {
-      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-      "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
-      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-      "display_title": "استارتاپ فین‌تک کارتا (Karta) ۵۰ میلیون دلار سرمایه برای ارائه کارت‌های اعتباری آمریکا به ثروتمندان خارجی جذب کرد",
-      "display_summary": "استارتاپ فین‌تک کارتا (Karta) موفق شد در دور تأمین مالی سری بی (Series B) مبلغ ۵۰ میلیون دلار سرمایه جذب کند. این شرکت به اتباع خارجی ثروتمندی که دارای دارایی در ایالات متحده هستند، کمک می‌کند تا به کارت‌های اعتباری بانکی آمریکا دسترسی پیدا کنند."
-    },
     {
       "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
       "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
@@ -8502,20 +8495,16 @@
       "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
       "display_title": "آیا لپ‌تاپ‌های گوگل‌بوک (Googlebook) می‌توانند جایگزین رایانه شخصی شما شوند؟",
       "display_summary": "لپ‌تاپ‌های مبتنی بر اندروید گوگل‌بوک (Googlebook) با سخت‌افزاری جذاب به بازار عرضه شده‌اند، اما محدودیت‌های سیستم‌عامل و کمبود اپلیکیشن‌های دسکتاپ باعث شده است تا کارشناسان درباره توانایی آن‌ها در جایگزینی کامل با مک‌بوک (MacBook) یا لپ‌تاپ‌های ویندوزی تردید داشته باشند."
+    },
+    {
+      "title": "FCC grants second approval for an orbital AI data center",
+      "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "display_title": "کمیسیون ارتباطات فدرال (FCC) دومین مجوز را برای ساخت مرکز داده هوش مصنوعی فضایی صادر کرد",
+      "display_summary": "کمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود."
     }
   ],
   "outbox": [
-    {
-      "key": "url:10f0aed5d23213eb19ae05f3db9661d1d8f7e38ded4fae9d83792730648ab291",
-      "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
-      "message": "<b>📰 ۵ روش خلاقانه برای استفاده از شورت‌کات‌های آیفون جهت افزایش بهره‌وری</b>\n\nبرنامه شورت‌کاتس در آیفون ابزاری قدرتمند برای خودکارسازی کارهای روزمره است. با استفاده از این ۵ ترفند کاربردی، می‌توانید از این برنامه برای شخصی‌سازی دکمه اکشن، تصمیم‌گیری تصادفی، تبدیل فرمت فایل‌ها و مدیریت بهتر باتری بهره ببرید.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>برنامه شورت‌کاتس (Shortcuts) یکی از قدرتمندترین ابزارهای موجود در گوشی‌های آیفون (iPhone) است که بسیاری از کاربران یا هرگز آن را باز نمی‌کنند و یا به عمق قابلیت‌های آن پی نمی‌برند. هدف اصلی این برنامه، ساخت خودکارسازی‌هایی است که زندگی روزمره را آسان‌تر می‌کند؛ از کارهای ساده‌ای مانند دریافت خلاصه وضعیت صبحگاهی گرفته تا کارهای پیچیده‌تری مانند ارسال پیام اضطراری به مخاطبان همراه با موقعیت مکانی. اپلیکیشن شورت‌کاتس به صورت پیش‌فرض روی سیستم‌عامل آی‌او‌اس (iOS) نصب است و با معرفی قابلیت‌های هوش اپل (Apple Intelligence)، بیش از پیش قدرتمند شده است. برای ساخت یک میانبر جدید کافی است برنامه را باز کرده و روی دکمه به‌اضافه ضربه بزنید. اگر گوشی شما از هوش اپل پشتیبانی می‌کند، می‌توانید به سادگی به زبان ساده توصیف کنید که چه کاری از میانبر انتظار دارید. پس از آماده شدن، میانبر را می‌توانید از طریق خود برنامه، مرکز کنترل (Control Center)، صفحه اصلی (Home Screen) یا دکمه اکشن (Action Button) اجرا کنید. در ادامه ۵ روش خلاقانه برای استفاده بهینه از این برنامه آورده شده است: ۱. تبدیل دکمه اکشن به یک منوی چندکاره به صورت پیش‌فرض، دکمه اکشن در آیفون تنها یک وظیفه منفرد را انجام می‌دهد. اما با استفاده از شورت‌کاتس می‌توانید منویی بسازید که با هر بار فشردن دکمه، گزینه‌های مختلفی را نمایش دهد. برای این کار در برنامه شورت‌کاتس، عملگر انتخاب از منو (Choose from Menu) را جستجو کرده و گزینه‌های دلخواه مانند روشن کردن چراغ‌قوه، ضبط صدا یا باز کردن یک برنامه خاص را به آن اضافه کنید. سپس در بخش تنظیمات آیفون (Settings) و قسمت دکمه اکشن، میانبر ساخته‌شده را انتخاب کنید. ۲. کمک گرفتن از آیفون برای تصمیم‌گیری‌های سخت گاهی اوقات تصمیم‌گیری‌های کوچک مانند انتخاب رستوران، فیلم یا مقصد سفر دشوار می‌شود. شما می‌توانید با استفاده از عملگرهای پرسش برای ورودی (Ask for Input)، تقسیم متن (Split Text) و دریافت آیتم تصادفی از فهرست (Get Item from List)، میانبری بسازید که آیفون به طور تصادفی یکی از گزینه‌های وارد شده را انتخاب کرده و به شما نمایش دهد. ۳. تغییر اندازه و تبدیل فرمت عکس‌ها و ویدیوها برنامه شورت‌کاتس عملگرهایی برای تبدیل فرمت فایل‌ها دارد که نیاز به نصب برنامه‌های شخص ثالث را از بین می‌برد. با استفاده از عملگرهای تبدیل تصویر (Convert Image) و تغییر اندازه تصویر (Resize Image) می‌توانید عکس‌ها را به فرمت‌هایی مانند جی‌پِگ (JPEG) یا پی‌ان‌جی (PNG) تبدیل کنید. همچنین برای ویدیوها، عملگر کدگذاری رسانه (Encode Media) به کاهش رزولوشن یا استخراج صدای ویدیو کمک می‌کند. ۴. تغییر خودکار تنظیمات هنگام کاهش شارژ باتری علاوه بر حالت ذخیره انرژی پیش‌فرض، می‌توانید با استفاده از بخش خودکارسازی (Automation) در شورت‌کاتس، سناریوی پیشرفته‌تری بسازید. برای مثال، تعیین کنید که وقتی شارژ باتری به زیر ۳۰ درصد رسید، علاوه بر فعال شدن حالت صرفه‌جویی، روشنایی صفحه کاهش یابد و حالت تاریک (Dark Mode) فعال شود تا مصرف انرژی روی صفحه‌نمایش‌های اولد (OLED) به حداقل برسد. ۵. ساخت میانبر شخصی اضطراری (SOS) اگرچه آیفون به صورت پیش‌فرض حالت اضطراری دارد، اما می‌توانید میانبری بسازید که اطلاعات بیشتری مانند موقعیت مکانی دقیق، نام شبکه وای‌فای (Wi-Fi) متصل و میزان شارژ باتری را جمع‌آوری کرده و به صورت خودکار به مخاطبان مورد اعتماد شما ارسال کند. در پایان، برنامه شورت‌کاتس دنیایی از امکانات شخصی‌سازی را در اختیار کاربران آیفون قرار می‌دهد که با صرف کمی وقت می‌توانند تجربه کاربری خود را به شکل چشمگیری بهبود بخشند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg",
-      "status": "sent",
-      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
-      "summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
-      "display_title": "۵ روش خلاقانه برای استفاده از شورت‌کات‌های آیفون جهت افزایش بهره‌وری",
-      "display_summary": "برنامه شورت‌کاتس در آیفون ابزاری قدرتمند برای خودکارسازی کارهای روزمره است. با استفاده از این ۵ ترفند کاربردی، می‌توانید از این برنامه برای شخصی‌سازی دکمه اکشن، تصمیم‌گیری تصادفی، تبدیل فرمت فایل‌ها و مدیریت بهتر باتری بهره ببرید."
-    },
     {
       "key": "url:3873f3d4b604e6cee440c8b1fbea5ae0f78ebbd5427be2de6259f9220b0557a8",
       "url": "https://www.engadget.com/2352447/best-small-ereaders/",
@@ -9604,19 +9593,64 @@
       "summary": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
       "display_title": "آیا لپ‌تاپ‌های گوگل‌بوک (Googlebook) می‌توانند جایگزین رایانه شخصی شما شوند؟",
       "display_summary": "لپ‌تاپ‌های مبتنی بر اندروید گوگل‌بوک (Googlebook) با سخت‌افزاری جذاب به بازار عرضه شده‌اند، اما محدودیت‌های سیستم‌عامل و کمبود اپلیکیشن‌های دسکتاپ باعث شده است تا کارشناسان درباره توانایی آن‌ها در جایگزینی کامل با مک‌بوک (MacBook) یا لپ‌تاپ‌های ویندوزی تردید داشته باشند."
+    },
+    {
+      "key": "url:b94890f78a65e5da11d1b247f6b48ae7095f0ba2ad6e366102ba0ace7bdd6791",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "title": "FCC grants second approval for an orbital AI data center",
+      "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+      "display_title": "کمیسیون ارتباطات فدرال (FCC) دومین مجوز را برای ساخت مرکز داده هوش مصنوعی فضایی صادر کرد",
+      "display_summary": "کمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود.",
+      "message": "<b>📰 کمیسیون ارتباطات فدرال (FCC) دومین مجوز را برای ساخت مرکز داده هوش مصنوعی فضایی صادر کرد</b>\n\nکمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کمیسیون ارتباطات فدرال آمریکا (FCC) در ادامه تحولات مربوط به فناوری‌های فضایی و پردازشی، دومین مجوز رسمی خود را برای استقرار یک مرکز داده مبتنی بر هوش مصنوعی در مدار زمین صادر کرد. بر اساس این اطلاعیه، شرکت استارکلود (Starcloud) موفق شده است تاییدیه لازم برای پرتاب حداکثر ۸۸ هزار ماهواره را به منظور ایجاد یک شبکه و مرکز داده مداری دریافت کند. نهاد رگولاتوری ایالات متحده اعلام کرده است که این خوشه ماهواره‌ای برای پاسخگویی به تقاضای به سرعت در حال رشد برای توان محاسباتی هوش مصنوعی طراحی شده است. مطابق با این مصوبه، شرکت استارکلود (Starcloud) که در زمینه طراحی فناوری‌های اختصاصی برای مراکز داده مستقر در فضا فعالیت می‌کند، مجاز است تا تاریخ ۳۰ دسامبر ۲۰۳۳ فرآیند پرتاب ماهواره‌های خود را آغاز کند. این شرکت همچنین موظف است تا پیش از ۳۰ دسامبر ۲۰۴۰، استقرار کامل این ۸۸ هزار ماهواره را به پایان برساند. برندن کار (Brendan Carr)، رئیس کمیسیون ارتباطات فدرال (FCC)، ضمن اشاره به دستاوردهای اداره فضایی این کمیسیون اظهار داشت که صدور دومین مجوز برای مراکز داده فضایی گامی مهم در جهت تثبیت رهبری ایالات متحده در حوزه فضا و هوش مصنوعی پیشرفته محسوب می‌شود. پیش از این نیز در اواخر نوامبر، کمیسیون ارتباطات فدرال (FCC) نخستین مجوز ساخت مرکز داده فضایی را به پروژه استارمیند (Starmind) متعلق به شرکت اسپیس‌اکس (SpaceX) اعطا کرده بود. پروژه شرکت اسپیس‌اکس (SpaceX) بسیار وسیع‌تر بوده و شامل پرتاب یک میلیون ماهواره می‌شود که نخستین نمونه‌های آن باید تا نوامبر ۲۰۳۳ در مدار قرار گیرند. شرکت‌های فعال در این حوزه استدلال می‌کنند که مراکز داده مداری به دلیل دسترسی مستقیم به انرژی خورشیدی و هزینه‌های نگهداری پایین‌تر، کارآمدترین روش برای تامین تقاضای رو به رشد پردازش هوش مصنوعی هستند و نیاز به مصرف منابع زمینی نظیر آب و انرژی الکتریکی را کاهش می‌دهند. با این حال، منتقدان و کارشناسان نسبت به این پروژه‌ها ابراز نگرانی کرده‌اند. به اعتقاد منتقدان، خلاء موجود در فضا می‌تواند گرما را در داخل تجهیزات به دام بیندازد و برخلاف تصور عمومی، خنک‌سازی سخت‌افزارها را دشوارتر کند؛ به‌طوری‌که ماهواره‌ها ممکن است به پنل‌های بزرگ تابشی برای دفع حرارت نیازمند باشند. از سوی دیگر، ازدحام ماهواره‌ها در مدارهای پایین زمین خطرات برخورد با دیگر فضاپیماها را افزایش داده، به انباشت زباله‌های فضایی دامن می‌زند و آلودگی نوری ناشی از آن‌ها می‌تواند الگوهای رفتاری و مهاجرت حیات وحش را مختل کند. در مجموع، توسعه مراکز داده فضایی نشان‌دهنده فصل جدیدی در تلاقی صنعت فضا و هوش مصنوعی (AI) است، اما چالش‌های فنی و زیست‌محیطی فراوانی را پیش روی صنعتگران و نهادهای نظارتی قرار داده است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+      "status": "sent"
     }
   ],
   "pending_news": [
     {
-      "item_id": "b94890f78a65e5da11d1b247f6b48ae7095f0ba2ad6e366102ba0ace7bdd6791",
-      "title": "FCC grants second approval for an orbital AI data center",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
-      "source": "Engadget",
-      "image_url": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
-      "published_at": "2027-01-01T03:39:33+00:00",
+      "item_id": "c1ca948909b8fca271daf76c4e4fad0b953f0793ada025aed9e8ffdc0dacc87f",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all",
+      "published_at": "2027-01-01T14:00:00+00:00",
       "categories": [
-        "Space"
+        "Copyright",
+        "Entertainment",
+        "Law",
+        "Music",
+        "Policy"
+      ]
+    },
+    {
+      "item_id": "32657481b1ac1c211419e6013c501201f2dc0c16370546bef9ab8c335da73e59",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all",
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "categories": [
+        "AI",
+        "Policy",
+        "Politics",
+        "Report",
+        "Social Media",
+        "Tech"
+      ]
+    },
+    {
+      "item_id": "3dee6a569e58661c9057e986b4281a1edd1f7476f25b6378957099673e45a973",
+      "title": "What to expect at CES 2027",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all",
+      "published_at": "2027-01-01T13:00:00+00:00",
+      "categories": [
+        "CES",
+        "Tech"
       ]
     }
   ]
