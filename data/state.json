@@ -1,20 +1,6 @@
 {
   "schema_version": 7,
   "seen": [
-    "https://www.engadget.com/2287154/linkedin-is-adding-new-tools-to-help-people-with-their-side-hustles/",
-    "https://www.engadget.com/2287955/amazon-alexa-tablet-12-pro-review/",
-    "https://www.engadget.com/2287985/riot-will-sunset-league-of-legends-classic-in-january-2027/",
-    "https://www.engadget.com/2288006/e-ink-kaleido-4-could-inch-us-closer-to-the-perfect-color-e-reader/",
-    "https://www.engadget.com/2288104/ftc-subpoenas-open-ai-and-anthropic-following-safety-failures/",
-    "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-    "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-    "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
-    "20a6c93b8383108210f12530ac469c235cb78e4471ed7fee2c4a495b37a236e5",
-    "23748a78917dea8eaf4d638a4f4fcb2330f6223b1ab6e1c9b9c2ee90cc288554",
-    "2661f4b27660c36c82580cec85a66c14cbd36c7b1a8132a86d51f7fb89dff4f8",
-    "27da9d8621b8343196dc352aa44f64fc62ee9a5559489ddcfbbed277148f0824",
-    "2c488cbbb91dbd97446c2a9e35d41cadaa848bfe9726c272457e3c5b656c2e4e",
-    "3456154bf96b71b5b8377dbeca2dc431356a53c57d7d11c6180d6310f0f809fd",
     "3c75bcaf39ae128e26e8707338d421b6522808199dcb769e74880eb04a4c7e2f",
     "3d4f8e8ac7007b3b0fbee84ca02347839b3f2bd810a263aa7826c83aad101ee5",
     "3f04ecb71d15d5c3fdd2d7d756db5603834006a1de71c5ffc70f065df6f8cf12",
@@ -5000,23 +4986,23 @@
     "b94890f78a65e5da11d1b247f6b48ae7095f0ba2ad6e366102ba0ace7bdd6791",
     "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
     "https://techcrunch.com/2026/11/18/david-ellison-says-hbo-will-air-critical-elon-musk-documentary-despite-1b-investment-in-skydance/",
-    "https://techcrunch.com/2026/11/20/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/"
+    "https://techcrunch.com/2026/11/20/a-transcription-firm-used-by-police-prosecutors-and-tech-giants-exposed-customer-data-online/",
+    "c1ca948909b8fca271daf76c4e4fad0b953f0793ada025aed9e8ffdc0dacc87f",
+    "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "https://www.engadget.com/2287154/linkedin-is-adding-new-tools-to-help-people-with-their-side-hustles/",
+    "https://www.engadget.com/2287955/amazon-alexa-tablet-12-pro-review/",
+    "32657481b1ac1c211419e6013c501201f2dc0c16370546bef9ab8c335da73e59",
+    "https://www.engadget.com/2287985/riot-will-sunset-league-of-legends-classic-in-january-2027/",
+    "https://www.engadget.com/2288006/e-ink-kaleido-4-could-inch-us-closer-to-the-perfect-color-e-reader/",
+    "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "3dee6a569e58661c9057e986b4281a1edd1f7476f25b6378957099673e45a973",
+    "https://www.engadget.com/2288104/ftc-subpoenas-open-ai-and-anthropic-following-safety-failures/",
+    "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+    "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+    "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+    "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect"
   ],
   "published_stories": [
-    {
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "display_title": "سرمایه‌گذاری ۲۰۰ میلیون دلاری چاماث پالاهپیتییا در زیرساخت‌های هوش مصنوعی آریزونا",
-      "display_summary": "چاماث پالاهپیتییا (Chamath Palihapitiya)، سرمایه‌گذار میلیاردر، و آنیتا ورما-لالین (Anita Verma-Lallian)، توسعه‌دهنده املاک، صدها میلیون دلار برای تبدیل آریزونا به قطب جدید مراکز داده هوش مصنوعی هزینه کرده‌اند. این پروژه در حالی دنبال می‌شود که چالش‌های مربوط به تامین انرژی و مخالفت‌های محلی در مناطق دیگر افزایش یافته است."
-    },
-    {
-      "title": "The first Sonic the Hedgehog 4 trailer is filled with time travel shenanigans",
-      "summary": "Interestingly, there are barely any humans in the footage.",
-      "url": "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/",
-      "display_title": "انتشار اولین تریلر فیلم «سونیک خارپشت ۴ (Sonic the Hedgehog 4)» با محوریت سفر در زمان",
-      "display_summary": "شرکت پارامونت پیکچرز (Paramount Pictures) اولین تریلر فیلم «سونیک خارپشت ۴ (Sonic the Hedgehog 4)» را منتشر کرد که بر ماجراجویی‌های سفر در زمان و نبرد با دکتر اگمن (Dr. Robotnik) تمرکز دارد. این فیلم قرار است در تاریخ ۱۹ مارس (29 اسفند) راهی سینماها شود و برخلاف قسمت‌های قبلی، حضور شخصیت‌های انسانی در آن بسیار کمرنگ‌تر است."
-    },
     {
       "title": "Rivian’s new point-to-point driving assistant surprised me with its confidence",
       "summary": "Next year, Rivian plans on rolling out a point-to-point, hands-free (but eyes-on) assisted driving feature, marking the biggest test yet of its in-house autonomy push. The system is designed to handle local roads and complex urban environments, including traffic lights, stop signs, and unprotected left turns - without explicit driver inputs. In addition to point-to-point, [&#8230;]",
@@ -8502,31 +8488,23 @@
       "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
       "display_title": "کمیسیون ارتباطات فدرال (FCC) دومین مجوز را برای ساخت مرکز داده هوش مصنوعی فضایی صادر کرد",
       "display_summary": "کمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود."
+    },
+    {
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is [&#8230;]",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "display_title": "ورود فیلم‌های ماندگار «دراکولا» با بازی بلا لوگوسی و «فرانکنشتاین» با بازی بوریس کارلوف به مالکیت عمومی",
+      "display_summary": "با آغاز سال جدید میلادی، آثار هنری و ادبی متعددی از سال ۱۹۳۱ میلادی از جمله فیلم‌های کلاسیک «دراکولا» (Dracula) و «فرانکنشتاین» (Frankenstein) رسماً وارد حوزه مالکیت عمومی در ایالات متحده آمریکا شدند. این تغییر وضعیت به هنرمندان و عموم مردم اجازه می‌دهد تا بدون نگرانی از نقض قوانین کپی‌رایت، از این آثار برجسته استفاده کرده یا نسخه‌های جدیدی از آن‌ها خلق کنند."
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "display_title": "قوانین جدید فناوری در سال ۲۰۲۷؛ از محدودیت‌های هوش مصنوعی تا حمایت از کودکان در فضای مجازی",
+      "display_summary": "با آغاز سال ۲۰۲۷، مجموعه‌ای از قوانین جدید و سخت‌گیرانه در زمینه هوش مصنوعی و شبکه‌های اجتماعی در ایالت‌های مختلف آمریکا از جمله کالیفرنیا و نیویورک به اجرا درآمده است. این قوانین با هدف مقابله با خطرات سلامت روان آنلاین، مدیریت مصرف انرژی مراکز داده و شفافیت بیشتر در ابزارهای هوش مصنوعی تدوین شده‌اند."
     }
   ],
   "outbox": [
-    {
-      "key": "url:3873f3d4b604e6cee440c8b1fbea5ae0f78ebbd5427be2de6259f9220b0557a8",
-      "url": "https://www.engadget.com/2352447/best-small-ereaders/",
-      "message": "<b>📰 بهترین کتاب‌خوان‌های الکترونیکی کوچکی که کیندل نیستند</b>\n\nبسیاری از کاربران به دلیل سیاست‌های آمازون به دنبال جایگزین‌هایی برای کتاب‌خوان‌های کیندل هستند. بررسی جدیدی از وب‌سایت انگجت (Engadget) گزینه‌های برتر بازار مانند محصولات شرکت‌های کوبو (Kobo) و بوکس (Boox) را با صفحه‌نمایش‌های کوچک و قابلیت‌های متنوع معرفی می‌کند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>در ماه‌های اخیر، بسیاری از کاربران به دلایل مختلفی همچون سیاست‌های انحصارطلبانه، قراردادهای سخت‌گیرانه لایسنس کتاب‌های خریداری‌شده، ردیابی‌های تهاجمی و نمایش تبلیغات، تصمیم گرفته‌اند از دستگاه‌های کیندل (Kindle) شرکت آمازون (Amazon) فاصله بگیرند. اگرچه کیندل سال‌ها بازار کتاب‌خوان‌های الکترونیکی را در انحصار خود داشت، اما ظهور گزینه‌های جایگز جوامع کتاب‌خوانی را به سمت محصولات متنوع‌تری هدایت کرده است. برای کسانی که به دنبال دستگاه‌هایی با ابعاد کوچک (صفحه‌نمایش ۶ اینچ یا کمتر) و هم‌سایز با کیندل استاندارد هستند، گزینه‌های جذابی در بازار وجود دارد. نخستین گزینه برجسته، دستگاه «کوبو کلارا کالر» (Kobo Clara Colour) است که عنوان بهترین کتاب‌خوان کلی سال ۲۰۲۶ را از وب‌سایت «انگجت» (Engadget) دریافت کرده است. این دستگاه با صفحه‌نمایش ۶ اینچی «ئی‌اینک کالتیدو ۳» (E Ink Kaleido 3) توانایی نمایش بیش از ۴۰۰۰ رنگ را دارد و بدون درخشش خیره‌کننده تبلت‌ها، تصاویر و جلد کتاب‌ها را به نمایش می‌گذارد. برخورداری از تراشه دو هسته‌ای ۲.۰ گیگاهرتزی، قابلیت ضدآب و چراغ گرم صفحه از ویژگی‌های مثبت آن است، هرچند دسترسی محدودتر به کتاب‌های مستقل از معایب آن به شمار می‌رود. سری محصولات «بوکس پالما» (Boox Palma) شامل مدل‌های «پالما ۲ پرو» (Palma 2 Pro) و «پالما ۳» (Palma 3) گزینه‌های دیگری هستند که مرز میان کتاب‌خوان الکترونیکی، یادداشت‌بردار دیجیتال و گوشی هوشمند را کم‌رنگ کرده‌اند. این دستگاه‌ها با صفحه‌نمایش‌های ۶.۱۳ اینچی، سیستم‌عامل اندروید (Android) و دسترسی به «گوگل پلی استور» (Google Play Store)، امکان استفاده از نرم‌افزارهای مختلف مطالعه را فراهم می‌کنند. مدل پالما ۳ با پردازنده قوی‌تر و اندروید ۱۶ عرضه شده، در حالی که مدل پالما ۲ پرو از درگاه سیم‌کارت و اتصال ۵ جی (5G) پشتیبانی می‌کند. برای کاربرانی که اندازه ۶ اینچ نیز برایشان بزرگ است، شرکت «بوکس» (Boox) مدل فوق‌العاده کوچک «بوکس پیکو» (Boox Picco) را از سری «تایلز» (Tiles) عرضه کرده است. این دستگاه با صفحه‌نمایش ۳.۹۷ اینچی، وزنی حدود ۲ اونس دارد و به اندازه یک دسته کارت است. پیکو فاقد سیستم‌عامل اندروید است و از اپلیکیشن‌های جانبی پشتیبانی نمی‌کند، اما به لطف قابلیت حمل بالا، دکمه‌های کناری و پشتیبانی از کارت حافظه میکرو اس‌دی (microSD)، همراهی ایده‌آل برای مطالعه در سفر و لحظات روزمره محسوب می‌شود. در مجموع، گذر از اکوسیستم آمازون و انتخاب کتاب‌خوان‌های جایگزین از برندهایی نظیر کوبو (Kobo) و بوکس (Boox) اکنون بیش از هر زمان دیگری آسان‌تر شده است و کاربران می‌توانند بسته به بودجه و نیاز خود، دستگاه مناسبی را تهیه کنند.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/the-best-small-ereaders-that-arent-a-kindle/l-intro-1797503762.jpg",
-      "status": "sent",
-      "title": "The best small ereaders that aren't a Kindle",
-      "summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
-      "display_title": "بهترین کتاب‌خوان‌های الکترونیکی کوچکی که کیندل نیستند",
-      "display_summary": "بسیاری از کاربران به دلیل سیاست‌های آمازون به دنبال جایگزین‌هایی برای کتاب‌خوان‌های کیندل هستند. بررسی جدیدی از وب‌سایت انگجت (Engadget) گزینه‌های برتر بازار مانند محصولات شرکت‌های کوبو (Kobo) و بوکس (Boox) را با صفحه‌نمایش‌های کوچک و قابلیت‌های متنوع معرفی می‌کند."
-    },
-    {
-      "key": "url:2c9946260f8bbe2068a160c2a54c1ca121c7f5a0811a5fbc66cb5fc758277530",
-      "url": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
-      "message": "<b>📰 مزایا و معایب استفاده از دو سیم‌کارت (Dual SIM) به جای دو گوشی مجزا</b>\n\nاستفاده از قابلیت دو سیم‌کارت (Dual SIM) روی یک گوشی هوشمند می‌تواند حمل دستگاه‌ها را ساده‌تر کند، اما چالش‌هایی نظیر پیچیدگی‌های راه‌اندازی، مدیریت اعلان‌ها و مصرف بیشتر باتری به همراه دارد. این گزارش به بررسی ابعاد مثبت و منفی ادغام دو خط مخابراتی در یک دستگاه می‌پردازد.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>استفاده از قابلیت دو سیم‌کارت (Dual SIM) روی یک گوشی هوشمند به جای حمل دو دستگاه مجزا، تصمیمی است که روزبه‌روز طرفداران بیشتری پیدا می‌کند. پیش‌تر در ایالات متحده و بسیاری از نقاط دیگر، داشتن گوشی دو سیم‌کارت یک ویژگی نادر بود و کاربران مجبور بودند برای دسترسی به این قابلیت، دستگاه‌های خاصی را تهیه کنند. با فراگیر شدن درگاه‌های ترکیبی در گوشی‌های اندرویدی (Android) در اواسط دهه ۲۰۱۰ و سپس معرفی فناوری سیم‌کارت الکترونیکی یا همان ایسیم (eSIM) توسط شرکت اپل (Apple) در سری آیفون ایکس‌اس (iPhone XS) در سال ۲۰۱۸، استفاده از دو سیم‌کارت به امری عادی تبدیل شد. داده‌های شرکت نظرسنجی اوپن‌سیگنال (Opensignal) نشان می‌دهد که اگرچه استفاده فعال از دو اشتراک مخابراتی روی یک دستگاه هنوز در میان کاربران آمریکایی فراگیر نشده، اما به لطف گسترش ایسیم‌های پیش‌پرداخت مسافرتی این روند رو به رشد است. مزایای بالقوه استفاده از یک گوشی با دو سیم‌کارت مدیریت دو سیم‌کارت روی یک گوشی هوشمند اگرچه فرآیند «تنظیم کن و فراموش کن» نیست، اما مزایای مشخصی دارد. چه از سیستم‌عامل اندروید (Android) استفاده کنید و چه از آی‌اواس (iOS)، تنظیمات اصلی سیستم به شما اجازه می‌دهد یک سیم‌کارت پیش‌فرض مشخص را برای تبادل داده، تماس‌های خروجی و پیامک‌ها انتخاب کنید. برنامه‌های ارتباطی پیش‌فرض همیشه این امکان را به شما می‌دهند که در هنگام ارسال پیام، سیم‌کارت مورد نظر خود را انتخاب کنید یا حتی یک سیم‌کارت خاص را به مخاطبین معین اختصاص دهید. علاوه بر این، در مواردی که خارج از برنامه‌های پیام‌رسان قصد برقراری تماس دارید، سیستم از شما می‌پرسد که مایلید از کدام خط استفاده کنید. یکی دیگر از ویژگی‌های مفید، امکان تغییر خودکار سیم‌کارت داده (Data SIM switching) است؛ به این معنا که اگر شبکه پیش‌فرض شما از دسترس خارج شود، گوشی به‌طور موقت به اتصال داده سیم‌کارت دوم متصل شده و پس از بازگشت سیگنال اصلی، دوباره به خط اول بازمی‌گردد. معایب و چالش‌های آشکار در کنار مزایا، استفاده از گوشی‌های دو سیم‌کارت معایب محسوب‌شدنی نیز دارد. بیشتر گوشی‌های دو سیم‌کارت تنها دارای یک مودم سلولی هستند و از فناوری انتظار دوگانه یا همان دی‌اس‌دی‌اس (DSDS) پشتیبانی می‌کنند. هنگامی که گوشی در حالت آماده‌باش است، مودم می‌تواند تماس‌های ورودی هر دو سیم‌کارت را بررسی کند؛ اما زمانی که یک سیم‌کارت درگیر مکالمه یا استفاده سنگین از داده است، ممکن است منابع کافی برای بررسی خط دوم را نداشته باشد و در نتیجه تماس مهمی از دست برود. از سوی دیگر، این عملیات پیچیده مودم معمولاً انرژی بیشتری نسبت به گوشی‌های تک‌سیم‌کارت مصرف می‌کند. جستجوی مداوم برای دکل‌های مخابراتی هر دو سیم‌کارت، به‌ویژه در نقاطی که سیگنال ضعیف است، به تخلیه سریع‌تر باتری منجر می‌شود. موانع راه‌اندازی و مراحل اولیه ورود به دنیای دو سیم‌کارت مستلزم داشتن یک گوشی آنلاک‌شده (Unlocked) است. اگر دستگاه خود را از طریق اپراتورها خریداری و اقساط آن را پرداخت می‌کنید، احتمالاً با محدودیت مواجه خواهید شد. همچنین شرکت‌هایی نظیر ای‌تی اند تی (AT&amp;T) و ورایزن (Verizon) قوانین سخت‌گیرانه‌ای برای تأیید اصالت دستگاه‌ها اعمال می‌کنند و برای فعال‌سازی خطوط روی شبکه خود، نیازمند بررسی شماره شناسایی بین‌المللی تجهیزات موبایل یا همان آی‌ام‌ئی‌آی (IMEI) هستند. با این حال، اگر بتوانید از تمامی این موانع عبور کنید و چالش‌های مدیریت اعلان‌های کاری و شخصی را بپذیرید، استفاده از یک گوشی با دو سیم‌کارت می‌تواند بار همراهی با دستگاه‌های متعدد را از دوش شما بردارد.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-dual-sim-instead-of-two-separate-phones/l-intro-1797014008.jpg",
-      "status": "sent",
-      "title": "The pros and cons of using dual SIM instead of two separate phones",
-      "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
-      "display_title": "مزایا و معایب استفاده از دو سیم‌کارت (Dual SIM) به جای دو گوشی مجزا",
-      "display_summary": "استفاده از قابلیت دو سیم‌کارت (Dual SIM) روی یک گوشی هوشمند می‌تواند حمل دستگاه‌ها را ساده‌تر کند، اما چالش‌هایی نظیر پیچیدگی‌های راه‌اندازی، مدیریت اعلان‌ها و مصرف بیشتر باتری به همراه دارد. این گزارش به بررسی ابعاد مثبت و منفی ادغام دو خط مخابراتی در یک دستگاه می‌پردازد."
-    },
     {
       "key": "url:764e796b0427f2df69c2b628fe0a98d96b531577f9791d19751d4e02e9b576f9",
       "url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop/",
@@ -9597,60 +9575,134 @@
     {
       "key": "url:b94890f78a65e5da11d1b247f6b48ae7095f0ba2ad6e366102ba0ace7bdd6791",
       "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "message": "<b>📰 کمیسیون ارتباطات فدرال (FCC) دومین مجوز را برای ساخت مرکز داده هوش مصنوعی فضایی صادر کرد</b>\n\nکمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کمیسیون ارتباطات فدرال آمریکا (FCC) در ادامه تحولات مربوط به فناوری‌های فضایی و پردازشی، دومین مجوز رسمی خود را برای استقرار یک مرکز داده مبتنی بر هوش مصنوعی در مدار زمین صادر کرد. بر اساس این اطلاعیه، شرکت استارکلود (Starcloud) موفق شده است تاییدیه لازم برای پرتاب حداکثر ۸۸ هزار ماهواره را به منظور ایجاد یک شبکه و مرکز داده مداری دریافت کند. نهاد رگولاتوری ایالات متحده اعلام کرده است که این خوشه ماهواره‌ای برای پاسخگویی به تقاضای به سرعت در حال رشد برای توان محاسباتی هوش مصنوعی طراحی شده است. مطابق با این مصوبه، شرکت استارکلود (Starcloud) که در زمینه طراحی فناوری‌های اختصاصی برای مراکز داده مستقر در فضا فعالیت می‌کند، مجاز است تا تاریخ ۳۰ دسامبر ۲۰۳۳ فرآیند پرتاب ماهواره‌های خود را آغاز کند. این شرکت همچنین موظف است تا پیش از ۳۰ دسامبر ۲۰۴۰، استقرار کامل این ۸۸ هزار ماهواره را به پایان برساند. برندن کار (Brendan Carr)، رئیس کمیسیون ارتباطات فدرال (FCC)، ضمن اشاره به دستاوردهای اداره فضایی این کمیسیون اظهار داشت که صدور دومین مجوز برای مراکز داده فضایی گامی مهم در جهت تثبیت رهبری ایالات متحده در حوزه فضا و هوش مصنوعی پیشرفته محسوب می‌شود. پیش از این نیز در اواخر نوامبر، کمیسیون ارتباطات فدرال (FCC) نخستین مجوز ساخت مرکز داده فضایی را به پروژه استارمیند (Starmind) متعلق به شرکت اسپیس‌اکس (SpaceX) اعطا کرده بود. پروژه شرکت اسپیس‌اکس (SpaceX) بسیار وسیع‌تر بوده و شامل پرتاب یک میلیون ماهواره می‌شود که نخستین نمونه‌های آن باید تا نوامبر ۲۰۳۳ در مدار قرار گیرند. شرکت‌های فعال در این حوزه استدلال می‌کنند که مراکز داده مداری به دلیل دسترسی مستقیم به انرژی خورشیدی و هزینه‌های نگهداری پایین‌تر، کارآمدترین روش برای تامین تقاضای رو به رشد پردازش هوش مصنوعی هستند و نیاز به مصرف منابع زمینی نظیر آب و انرژی الکتریکی را کاهش می‌دهند. با این حال، منتقدان و کارشناسان نسبت به این پروژه‌ها ابراز نگرانی کرده‌اند. به اعتقاد منتقدان، خلاء موجود در فضا می‌تواند گرما را در داخل تجهیزات به دام بیندازد و برخلاف تصور عمومی، خنک‌سازی سخت‌افزارها را دشوارتر کند؛ به‌طوری‌که ماهواره‌ها ممکن است به پنل‌های بزرگ تابشی برای دفع حرارت نیازمند باشند. از سوی دیگر، ازدحام ماهواره‌ها در مدارهای پایین زمین خطرات برخورد با دیگر فضاپیماها را افزایش داده، به انباشت زباله‌های فضایی دامن می‌زند و آلودگی نوری ناشی از آن‌ها می‌تواند الگوهای رفتاری و مهاجرت حیات وحش را مختل کند. در مجموع، توسعه مراکز داده فضایی نشان‌دهنده فصل جدیدی در تلاقی صنعت فضا و هوش مصنوعی (AI) است، اما چالش‌های فنی و زیست‌محیطی فراوانی را پیش روی صنعتگران و نهادهای نظارتی قرار داده است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+      "status": "sent",
       "title": "FCC grants second approval for an orbital AI data center",
       "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
       "display_title": "کمیسیون ارتباطات فدرال (FCC) دومین مجوز را برای ساخت مرکز داده هوش مصنوعی فضایی صادر کرد",
-      "display_summary": "کمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود.",
-      "message": "<b>📰 کمیسیون ارتباطات فدرال (FCC) دومین مجوز را برای ساخت مرکز داده هوش مصنوعی فضایی صادر کرد</b>\n\nکمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>کمیسیون ارتباطات فدرال آمریکا (FCC) در ادامه تحولات مربوط به فناوری‌های فضایی و پردازشی، دومین مجوز رسمی خود را برای استقرار یک مرکز داده مبتنی بر هوش مصنوعی در مدار زمین صادر کرد. بر اساس این اطلاعیه، شرکت استارکلود (Starcloud) موفق شده است تاییدیه لازم برای پرتاب حداکثر ۸۸ هزار ماهواره را به منظور ایجاد یک شبکه و مرکز داده مداری دریافت کند. نهاد رگولاتوری ایالات متحده اعلام کرده است که این خوشه ماهواره‌ای برای پاسخگویی به تقاضای به سرعت در حال رشد برای توان محاسباتی هوش مصنوعی طراحی شده است. مطابق با این مصوبه، شرکت استارکلود (Starcloud) که در زمینه طراحی فناوری‌های اختصاصی برای مراکز داده مستقر در فضا فعالیت می‌کند، مجاز است تا تاریخ ۳۰ دسامبر ۲۰۳۳ فرآیند پرتاب ماهواره‌های خود را آغاز کند. این شرکت همچنین موظف است تا پیش از ۳۰ دسامبر ۲۰۴۰، استقرار کامل این ۸۸ هزار ماهواره را به پایان برساند. برندن کار (Brendan Carr)، رئیس کمیسیون ارتباطات فدرال (FCC)، ضمن اشاره به دستاوردهای اداره فضایی این کمیسیون اظهار داشت که صدور دومین مجوز برای مراکز داده فضایی گامی مهم در جهت تثبیت رهبری ایالات متحده در حوزه فضا و هوش مصنوعی پیشرفته محسوب می‌شود. پیش از این نیز در اواخر نوامبر، کمیسیون ارتباطات فدرال (FCC) نخستین مجوز ساخت مرکز داده فضایی را به پروژه استارمیند (Starmind) متعلق به شرکت اسپیس‌اکس (SpaceX) اعطا کرده بود. پروژه شرکت اسپیس‌اکس (SpaceX) بسیار وسیع‌تر بوده و شامل پرتاب یک میلیون ماهواره می‌شود که نخستین نمونه‌های آن باید تا نوامبر ۲۰۳۳ در مدار قرار گیرند. شرکت‌های فعال در این حوزه استدلال می‌کنند که مراکز داده مداری به دلیل دسترسی مستقیم به انرژی خورشیدی و هزینه‌های نگهداری پایین‌تر، کارآمدترین روش برای تامین تقاضای رو به رشد پردازش هوش مصنوعی هستند و نیاز به مصرف منابع زمینی نظیر آب و انرژی الکتریکی را کاهش می‌دهند. با این حال، منتقدان و کارشناسان نسبت به این پروژه‌ها ابراز نگرانی کرده‌اند. به اعتقاد منتقدان، خلاء موجود در فضا می‌تواند گرما را در داخل تجهیزات به دام بیندازد و برخلاف تصور عمومی، خنک‌سازی سخت‌افزارها را دشوارتر کند؛ به‌طوری‌که ماهواره‌ها ممکن است به پنل‌های بزرگ تابشی برای دفع حرارت نیازمند باشند. از سوی دیگر، ازدحام ماهواره‌ها در مدارهای پایین زمین خطرات برخورد با دیگر فضاپیماها را افزایش داده، به انباشت زباله‌های فضایی دامن می‌زند و آلودگی نوری ناشی از آن‌ها می‌تواند الگوهای رفتاری و مهاجرت حیات وحش را مختل کند. در مجموع، توسعه مراکز داده فضایی نشان‌دهنده فصل جدیدی در تلاقی صنعت فضا و هوش مصنوعی (AI) است، اما چالش‌های فنی و زیست‌محیطی فراوانی را پیش روی صنعتگران و نهادهای نظارتی قرار داده است.</p></details>\n\n📡 منبع: Engadget<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
-      "image_url": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
+      "display_summary": "کمیسیون ارتباطات فدرال آمریکا (FCC) با درخواست شرکت استارکلود (Starcloud) برای پرتاب ۸۸ هزار ماهواره جهت راه‌اندازی یک مرکز داده هوش مصنوعی در مدار زمین موافقت کرد. این دومین تاییدیه رسمی برای ایجاد زیرساخت‌های پردازشی هوش مصنوعی در فضاست که با هدف پاسخگویی به تقاضای فزاینده برای توان محاسباتی صادر می‌شود."
+    },
+    {
+      "key": "url:218057cd2064188df29e76c47cc499e458d1270d17cdf971db332b1609237b64",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is [&#8230;]",
+      "display_title": "ورود فیلم‌های ماندگار «دراکولا» با بازی بلا لوگوسی و «فرانکنشتاین» با بازی بوریس کارلوف به مالکیت عمومی",
+      "display_summary": "با آغاز سال جدید میلادی، آثار هنری و ادبی متعددی از سال ۱۹۳۱ میلادی از جمله فیلم‌های کلاسیک «دراکولا» (Dracula) و «فرانکنشتاین» (Frankenstein) رسماً وارد حوزه مالکیت عمومی در ایالات متحده آمریکا شدند. این تغییر وضعیت به هنرمندان و عموم مردم اجازه می‌دهد تا بدون نگرانی از نقض قوانین کپی‌رایت، از این آثار برجسته استفاده کرده یا نسخه‌های جدیدی از آن‌ها خلق کنند.",
+      "message": "<b>📰 ورود فیلم‌های ماندگار «دراکولا» با بازی بلا لوگوسی و «فرانکنشتاین» با بازی بوریس کارلوف به مالکیت عمومی</b>\n\nبا آغاز سال جدید میلادی، آثار هنری و ادبی متعددی از سال ۱۹۳۱ میلادی از جمله فیلم‌های کلاسیک «دراکولا» (Dracula) و «فرانکنشتاین» (Frankenstein) رسماً وارد حوزه مالکیت عمومی در ایالات متحده آمریکا شدند. این تغییر وضعیت به هنرمندان و عموم مردم اجازه می‌دهد تا بدون نگرانی از نقض قوانین کپی‌رایت، از این آثار برجسته استفاده کرده یا نسخه‌های جدیدی از آن‌ها خلق کنند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با آغاز سال نو میلادی، شمار قابل توجهی از آثار هنری، ادبی و سینمایی خلق‌شده در سال ۱۹۳۱ میلادی به همراه ضبط‌های صوتی سال ۱۹۲۶، رسماً وارد حوزه مالکیت عمومی (Public Domain) در ایالات متحده آمریکا شدند. این رویداد سالانه که توجه بسیاری از حقوقدانان و اهالی فرهنگ را به خود جلب می‌کند، امسال میزبان آثار بسیار شاخصی در دنیای سینما و ادبیات است. بر اساس گزارش‌های منتشرشده توسط مرکز مطالعات مالکیت عمومی در دانشکده حقوق دانشگاه دوک (Duke University School of Law) و آرون ماس (Aaron Moss)، وکیل متخصص حقوق کپی‌رایت، امسال سال بزرگی برای آثار ژانر وحشت به شمار می‌رود. فیلم‌های سینمایی مشهوری همچون «دراکولا» (Dracula) به کارگردانی تاد براونینگ (Tod Browning) با نقش‌آفرینی ماندگار بلا لوگوسی (Bela Lugosi) در نقش خون‌آشام اصلی، و فیلم «فرانکنشتاین» (Frankenstein) به کارگردانی جیمز ویل (James Whale) با بازی بوریس کارلوف (Boris Karloff)، اکنون در اختیار عموم قرار گرفته‌اند. همچنین اقتباس سینمایی داستان «دراکولا»، «فرانکنشتاین» و «دکتر جکیل و آقای هاید» (Strange Case of Dr Jekyll and Mr Hyde) اگرچه پیش‌تر از طریق رمان‌های اصلی خود در مالکیت عمومی بودند، اما این نسخه‎های سینمایی جزئیات و ویژگی‌های بصری تازه‌ای را برای بازآفرینی در اختیار علاقه‌مندان قرار می‌دهند. علاوه بر این آثار، فهرست بلندبالایی از شاهکارهای دیگر نیز امسال آزاد شده‌اند. فیلم صامت «روشنایی‌های شهر» (City Lights) به کارگردانی و بازی چارلی چاپلین (Charlie Chaplin)، فیلم گانگستری «دشمن مردم» (The Public Enemy) ساخته ویلیام ایکس ولمن (William A. Wellman)، رمان «امواج» (The Waves) نوشته ویرجینیا وولف (Virginia Woolf)، رمان «زمین خوب» (The Good Earth) اثر پرل اس. باک (Pearl S. Buck)، و رمان «پناهگاه» (Sanctuary) نوشته ویلیام فاکنر (William Faulkner) از جمله این موارد هستند. در حوزه هنر تجسمی نیز نقاشی معروف «پایداری حافظه» (The Persistence of Memory) اثر سالوادور دالی (Salvador Dalí) و تمجیدشده‌ترین اثر معماری مذهبی ریودوژانیرو یعنی مجسمه «مسیح منجی» (Christ the Redeemer) ساخته پل لاندرسکی (Paul Landowski) وارد مالکیت عمومی شده‌اند. قوانین مربوط به کپی‌رایت در ایالات متحده آمریکا در طول تاریخ دستخوش تغییرات زیادی شده است. در گذشته، مدت زمان حمایت از حق نشر محدودتر بود، اما با تصویب قانون کپی‌رایت در سال ۱۹۷۶ (Copyright Act of 1976) و سپس قانون تمدید مدت کپی‌رایت سونی بونو (Sonny Bono Copyright Term Extension Act) در سال ۱۹۹۸، این مدت‌زمان به‌طور چشمگیری افزایش یافت و باعث شد آثار تولیدشده در دهه‌های پیشین برای سال‌ها در حصار کپی‌رایت باقی بمانند. سرانجام از سال ۲۰۱۹ بود که روند ورود مجدد آثار قدیمی‌تر به مالکیت عمومی پس از یک وقفه طولانی از سر گرفته شد. کارشناسان حقوقی خاطرنشان می‌کنند که اگرچه شرکت‌هایی نظیر یونیورسال پیکچرز (Universal Pictures) همچنان ممکن است مالک علائم تجاری (Trademarks) مرتبط با شخصیت‌هایی چون دراکولا و فرانکنشتاین باشند، اما این مالکیت تجاری نمی‌تواند مانع از آن شود که سازندگان مستقل، آثار و اقتباس‌های جدید خود را بر اساس این شخصیت‌های آزادشده بسازند؛ مشروط بر اینکه از ایجاد گمراهی در میان مصرف‌کنندگان درباره سازنده اثر جلوگیری کنند. آزادی این آثار نویدبخش خلق اقتباس‌های هنری نوآورانه و متنوع توسط خالقان سراسر جهان خواهد بود.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all",
+      "status": "sent"
+    },
+    {
+      "key": "url:739a2bee42024203329b9ec63e34dde6b544c0208ebfb582715d12029535baf4",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+      "display_title": "قوانین جدید فناوری در سال ۲۰۲۷؛ از محدودیت‌های هوش مصنوعی تا حمایت از کودکان در فضای مجازی",
+      "display_summary": "با آغاز سال ۲۰۲۷، مجموعه‌ای از قوانین جدید و سخت‌گیرانه در زمینه هوش مصنوعی و شبکه‌های اجتماعی در ایالت‌های مختلف آمریکا از جمله کالیفرنیا و نیویورک به اجرا درآمده است. این قوانین با هدف مقابله با خطرات سلامت روان آنلاین، مدیریت مصرف انرژی مراکز داده و شفافیت بیشتر در ابزارهای هوش مصنوعی تدوین شده‌اند.",
+      "message": "<b>📰 قوانین جدید فناوری در سال ۲۰۲۷؛ از محدودیت‌های هوش مصنوعی تا حمایت از کودکان در فضای مجازی</b>\n\nبا آغاز سال ۲۰۲۷، مجموعه‌ای از قوانین جدید و سخت‌گیرانه در زمینه هوش مصنوعی و شبکه‌های اجتماعی در ایالت‌های مختلف آمریکا از جمله کالیفرنیا و نیویورک به اجرا درآمده است. این قوانین با هدف مقابله با خطرات سلامت روان آنلاین، مدیریت مصرف انرژی مراکز داده و شفافیت بیشتر در ابزارهای هوش مصنوعی تدوین شده‌اند.\n\n<details><summary>&nbsp;&nbsp;✨ مشاهده متن کامل خبر ✨&nbsp;&nbsp;</summary><p>با شروع سال ۲۰۲۷ میلادی، کاربران هوش مصنوعی و شبکه‌های اجتماعی در بسیاری از ایالت‌های ایالات متحده آمریکا تحت پوشش قوانین کاملاً جدیدی قرار گرفته‌اند که هدف اصلی آن‌ها محدود کردن خطرات سلامت روان در فضای آنلاین، کنترل هزینه‌های رو به رشد انرژی، و الزام به شفافیت در خصوص محتواهای دستکاری‌شده با هوش مصنوعی (دیپ‌فیک) است. این مقررات جدید که از ایالت کالیفرنیا (California) تا نیویورک (New York) به اجرا درآمده‌اند، نحوه تعامل کاربران و شرکت‌های فناوری با فضای دیجیتال را به طور چشمگیری تغییر می‌دهند. یکی از مهم‌ترین این تحولات، قوانین مرتبط با هوش مصنوعی پیشرفته (Frontier AI) و شبکه‌های اجتماعی است. در ایالت نیویورک، قانون موسوم به «رییس» (RAISE Act) توسعه‌دهندگان مدل‌های پیشرفته هوش مصنوعی نظیر شرکت‌های «اوپن‌ای‌آی» (OpenAI)، «آنتروپیک» (Anthropic)، «گوگل» (Google)، و «متا» (Meta) را ملزم می‌کند تا چارچوب‌های ایمنی مشخصی را تدوین کرده و حوادث امنیتی مهم را به دادستان کل گزارش دهند. نسخه نهایی این قانون پس از اصلاحات متعدد، شرکت‌هایی با درآمد ناخالص سالانه کمتر از ۵۰۰ میلیون دلار را معاف کرده و جریمه‌های نقدی تخلفات را تعدیل نموده است تا با استانداردهای فدرال و قوانین مشابه در کالیفرنیا هماهنگ‌تر شود. در حوزه شبکه‌های اجتماعی و حفاظت از کودکان، قانون «امن برای کودکان» (SAFE for Kids Act) در نیویورک پلتفرم‌هایی نظیر «اینستاگرام» (Instagram) و «تیک‌تاک» (TikTok) را ملزم می‌کند تا برای ارائه فیدهای الگوریتمی یا ارسال اعلان‌های شبانه به کاربران، سن آن‌ها را راستی‌آزمایی کنند. همزمان، ایالت کالیفرنیا با تصویب «قانون تضمین سن دیجیتال» (Digital Age Assurance Act) که توسط شرکت «گوگل» (Google) حمایت شده است، ارائه‌دهندگان سیستم‌عامل نظیر «اپل» (Apple) و «گوگل» (Google) را موظف می‌کند تا سن کاربران را در حساب‌های کاربری دریافت کرده و سیگنالی متناسب با محدوده سنی به اپلیکیشن‌ها ارسال کنند تا از نمایش محتوای نامناسب جلوگیری شود. علاوه بر این، قوانین جدیدی برای محدودسازی ربات‌های گفتگوگر (Chatbots) هوش مصنوعی که به عنوان همراه یا همدم دیجیتال با کودکان گفتگو می‌کنند، وضع شده است. این قوانین شرکت‌های عرضه‌کننده ربات‌های گفتگو را از ادعای داشتن احساسات انسانی، برقراری روابط عاطفی یا تشویق به پنهان‌کاری با کودکان منع کرده و تدابیری برای جلوگیری از افکار خودکشی یا القای وابستگی عاطفی در نظر گرفته‌اند. بخش دیگری از این بسته‌های قانونی به چالش مصرف انرژی مراکز داده (Data Centers) اختصاص دارد. فرماندار کالیفرنیا، «گوین نیوسام» (Gavin Newsom)، بسته قوانینی را امضا کرده است که مراکز داده را ملزم به شفافیت بیشتر درباره مصرف آب و برق، تقبل هزینه‌های ارتقای زیرساخت‌های الکتریکی و رعایت استانداردهای زیست‌محیطی می‌کند. در ایالت ویرجینیا (Virginia) نیز که میزبان متمرکزترین مراکز داده است، کمیسیون شرکت‌های دولتی تعرفه انرژی ویژه‌ای را برای مصرف‌کنندگان بزرگ اعمال کرده است تا هزینه‌های انتقال و توزیع برق به عهده خود این مراکز باشد. در پایان، اجرای این قوانین جامع در سال ۲۰۲۷ نشان‌دهنده تلاش جدی دولت‌های محلی در ایالات متحده برای نظارت ساختاریافته بر فناوری‌های نوین، حفاظت از اقشار آسیب‌پذیر به ویژه کودکان و مدیریت چالش‌های زیرساختی ناشی از توسعه هوش مصنوعی است که می‌تواند الگویی برای سایر مناطق جهان باشد.</p></details>\n\n📡 منبع: The Verge<br>\nآخرین اخبار تکنولوژی | @MyNewsTechnology",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all",
       "status": "sent"
     }
   ],
   "pending_news": [
     {
-      "item_id": "c1ca948909b8fca271daf76c4e4fad0b953f0793ada025aed9e8ffdc0dacc87f",
-      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
-      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
-      "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is [&#8230;]",
+      "item_id": "ef5d821be8b69e7d938eeeed7d6a563ec95e6c4977357964bda917a175533fda",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
       "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all",
-      "published_at": "2027-01-01T14:00:00+00:00",
-      "categories": [
-        "Copyright",
-        "Entertainment",
-        "Law",
-        "Music",
-        "Policy"
-      ]
-    },
-    {
-      "item_id": "32657481b1ac1c211419e6013c501201f2dc0c16370546bef9ab8c335da73e59",
-      "title": "Meet the new tech laws of 2027",
-      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
-      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all",
-      "published_at": "2027-01-01T13:00:00+00:00",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all",
+      "published_at": "2027-01-01T21:08:31+00:00",
       "categories": [
         "AI",
-        "Policy",
-        "Politics",
-        "Report",
-        "Social Media",
+        "Gadgets",
+        "News",
+        "Privacy",
+        "Security",
+        "Tech",
+        "Wearable"
+      ]
+    },
+    {
+      "item_id": "a234adab0f7792c88af7dc4fe63057e1d3ec59e47af0fad3ec8a715c73d5f9a3",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all",
+      "published_at": "2027-01-01T18:03:32+00:00",
+      "categories": [
+        "Google",
+        "Google Pixel",
+        "Mobile",
         "Tech"
       ]
     },
     {
-      "item_id": "3dee6a569e58661c9057e986b4281a1edd1f7476f25b6378957099673e45a973",
-      "title": "What to expect at CES 2027",
-      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope [&#8230;]",
-      "source": "The Verge",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all",
-      "published_at": "2027-01-01T13:00:00+00:00",
+      "item_id": "e77f3373db9342703f13aa92740b6903c79957f10b92705a29c8ca520f97b3a4",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2027-01-01T18:00:00+00:00",
       "categories": [
-        "CES",
+        "AI",
+        "Apps",
+        "Social",
+        "social media",
+        "Instagram",
+        "TikTok",
+        "Meta",
+        "evergreens",
+        "evergreen"
+      ]
+    },
+    {
+      "item_id": "c6511cd55161f369b8fa8cb04efb17a16091d1f2b09d801be92e7449d7d21ec8",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "source": "TechCrunch",
+      "image_url": "",
+      "published_at": "2027-01-01T17:00:00+00:00",
+      "categories": [
+        "Transportation",
+        "Robotics",
+        "robotics",
+        "autonomous vehicles",
+        "agility robotics"
+      ]
+    },
+    {
+      "item_id": "e6e286450e702c393f26772d049f869169144daef57141916cc53f02de708eb8",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+      "source": "The Verge",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all",
+      "published_at": "2027-01-01T16:56:47+00:00",
+      "categories": [
+        "AI",
+        "Anthropic",
+        "News",
+        "Security",
         "Tech"
+      ]
+    },
+    {
+      "item_id": "355df487512958624ae0f03d1723d8760b3d57c9a5df1d08fcdb57fb44b2939b",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "summary": "The breach was discovered on December 15.",
+      "source": "Engadget",
+      "image_url": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
+      "published_at": "2027-01-01T16:50:29+00:00",
+      "categories": [
+        "News",
+        "AI"
       ]
     }
   ]
